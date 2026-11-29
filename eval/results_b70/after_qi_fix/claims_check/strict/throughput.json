@@ -1,0 +1,8 @@
+{
+ "pages": 28,
+ "failed": 0,
+ "workers": 8,
+ "wall_seconds": 143.4613868612796,
+ "pages_per_minute": 11.71046813889009,
+ "hardware": "2x Intel Arc Pro B70, vLLM XPU 0.33 (accuracy mode)"
+}

@@ -1,0 +1,44 @@
+[1/36] discharge_summary_en_02: 21 findings in 12.2s
+[2/36] discharge_summary_en_00: 21 findings in 16.3s
+[3/36] medical_certificate_zh_01: 15 findings in 18.8s
+[4/36] medical_certificate_zh_02: 16 findings in 11.3s
+[5/36] medical_certificate_zh_04: 16 findings in 8.2s
+[6/36] medical_certificate_zh_03: 17 findings in 16.0s
+[7/36] discharge_summary_en_04: 21 findings in 32.4s
+[8/36] discharge_summary_en_05: 20 findings in 34.6s
+[9/36] medical_certificate_zh_05: 16 findings in 12.6s
+loop-guard: cancelled a looping completion after 2016 chunks (temperature 0.0)
+[10/36] lease_agreement_en_00: 15 findings in 11.1s
+[11/36] discharge_summary_en_03: 21 findings in 44.8s
+[12/36] medical_certificate_zh_00: 14 findings in 45.6s
+loop-guard: cancelled a looping completion after 2624 chunks (temperature 0.0)
+[13/36] lease_agreement_en_01: 16 findings in 16.4s
+[14/36] lease_agreement_en_02: 16 findings in 21.9s
+[15/36] lease_agreement_en_05: 17 findings in 16.6s
+[16/36] accident_report_zh_01: 23 findings in 12.3s
+[17/36] lease_agreement_en_04: 17 findings in 22.2s
+[18/36] discharge_summary_en_01: 20 findings in 58.4s
+[19/36] accident_report_zh_00: 24 findings in 14.5s
+[20/36] lease_agreement_en_03: 17 findings in 30.4s
+[21/36] accident_report_zh_03: 24 findings in 13.5s
+[22/36] insurance_claim_en_01: 12 findings in 10.2s
+[23/36] accident_report_zh_04: 23 findings in 15.2s
+[24/36] insurance_claim_en_00: 12 findings in 12.1s
+[25/36] insurance_claim_en_02: 12 findings in 13.7s
+[26/36] accident_report_zh_02: 22 findings in 26.8s
+[27/36] insurance_claim_en_04: 12 findings in 9.2s
+[28/36] insurance_claim_en_05: 13 findings in 9.1s
+[29/36] employee_form_zh_00: 16 findings in 7.9s
+[30/36] employee_form_zh_03: 16 findings in 7.1s
+[31/36] employee_form_zh_01: 15 findings in 12.1s
+[32/36] employee_form_zh_02: 16 findings in 11.9s
+[33/36] employee_form_zh_04: 16 findings in 8.1s
+[34/36] employee_form_zh_05: 16 findings in 9.3s
+[35/36] insurance_claim_en_03: 13 findings in 25.4s
+loop-guard: cancelled a looping completion after 2016 chunks (temperature 0.0)
+[36/36] accident_report_zh_05: 23 findings in 40.9s
+36 pages in 99.0s with 8 workers -> 21.8 pages/min
+A_deterministic  recall 0.754  precision 0.986  clean 0.000
+B_plus_llm       recall 0.954  precision 0.989  clean 0.528
+C_full           recall 0.976  precision 0.984  clean 0.694
+D_agentic        recall 0.990  precision 0.978  clean 0.833

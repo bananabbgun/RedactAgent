@@ -1,0 +1,36 @@
+[1/30] lab_report_en_01: 12 findings in 12.2s
+[2/30] prescription_label_zh_00: 13 findings in 13.0s
+[3/30] lab_report_en_03: 14 findings in 15.3s
+[4/30] prescription_label_zh_02: 11 findings in 5.7s
+[5/30] lab_report_en_00: 12 findings in 19.4s
+[6/30] prescription_label_zh_01: 14 findings in 20.8s
+[7/30] prescription_label_zh_04: 10 findings in 10.1s
+[8/30] lab_report_en_02: 14 findings in 26.2s
+[9/30] lab_report_en_05: 14 findings in 26.5s
+[10/30] prescription_label_zh_05: 11 findings in 8.9s
+[11/30] bank_statement_en_00: 16 findings in 9.2s
+[12/30] bank_statement_en_01: 16 findings in 8.3s
+[13/30] lab_report_en_04: 14 findings in 29.8s
+[14/30] bank_statement_en_02: 16 findings in 10.5s
+[15/30] bank_statement_en_05: 17 findings in 10.8s
+[16/30] bank_statement_en_04: 17 findings in 12.8s
+[17/30] court_judgment_zh_00: 14 findings in 12.0s
+[18/30] bank_statement_en_03: 16 findings in 18.2s
+[19/30] court_judgment_zh_01: 12 findings in 17.5s
+[20/30] court_judgment_zh_02: 13 findings in 17.0s
+[21/30] court_judgment_zh_04: 14 findings in 11.2s
+[22/30] prescription_label_zh_03: 10 findings in 38.5s
+[23/30] court_judgment_zh_03: 14 findings in 16.0s
+[24/30] referral_letter_en_00: 16 findings in 13.0s
+[25/30] court_judgment_zh_05: 15 findings in 17.9s
+[26/30] referral_letter_en_02: 14 findings in 15.7s
+[27/30] referral_letter_en_05: 14 findings in 14.9s
+[28/30] referral_letter_en_01: 16 findings in 31.0s
+loop-guard: cancelled a looping completion after 2016 chunks (temperature 0.0)
+[29/30] referral_letter_en_04: 16 findings in 36.2s
+[30/30] referral_letter_en_03: 15 findings in 45.5s
+30 pages in 92.5s with 8 workers -> 19.5 pages/min
+A_deterministic  recall 0.596  precision 0.927  clean 0.000
+B_plus_llm       recall 0.944  precision 0.953  clean 0.533
+C_full           recall 0.952  precision 0.956  clean 0.600
+D_agentic        recall 0.960  precision 0.940  clean 0.600

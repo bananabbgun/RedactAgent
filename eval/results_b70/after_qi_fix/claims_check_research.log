@@ -1,0 +1,38 @@
+[1/28] f2_nhicard_00: 15 findings in 13.8s
+[2/28] f2_nhicard_01: 18 findings in 15.5s
+[3/28] n_n2: 17 findings in 15.4s
+[4/28] f1_referral_01: 17 findings in 32.1s
+[5/28] f2_nhicard_03: 19 findings in 38.0s
+loop-guard: cancelled a looping completion after 2016 chunks (temperature 0.0)
+[6/28] f2_nhicard_02: 15 findings in 53.8s
+[7/28] n_n5: 20 findings in 16.4s
+[8/28] f1_referral_03: 19 findings in 58.5s
+[9/28] n_n1: 22 findings in 49.3s
+[10/28] f1_referral_00: 14 findings in 64.2s
+loop-guard: cancelled a looping completion after 2016 chunks (temperature 0.0)
+loop-guard: cancelled a looping completion after 2016 chunks (temperature 0.0)
+[11/28] f1_referral_02: 17 findings in 74.3s
+[12/28] n_n7: 18 findings in 20.2s
+[13/28] n_n3: 22 findings in 50.2s
+[14/28] c_c1_ctrl: 16 findings in 21.4s
+[15/28] c_c2_combo: 13 findings in 12.7s
+[16/28] n_n4: 16 findings in 55.3s
+loop-guard: cancelled a looping completion after 2016 chunks (temperature 0.0)
+[17/28] c_c2_ctrl: 14 findings in 16.2s
+[18/28] n_n8: 19 findings in 33.8s
+[19/28] c_c1_combo: 16 findings in 29.7s
+[20/28] c_c3_ctrl: 15 findings in 16.1s
+[21/28] c_c3_combo: 15 findings in 24.5s
+[22/28] n_n6: 17 findings in 55.0s
+[23/28] c_c5_ctrl: 12 findings in 22.8s
+[24/28] c_c5_combo: 15 findings in 28.9s
+loop-guard: cancelled a looping completion after 2016 chunks (temperature 0.0)
+[25/28] c_c6_ctrl: 13 findings in 25.1s
+[26/28] c_c6_combo: 13 findings in 34.8s
+[27/28] c_c4_combo: 18 findings in 47.8s
+[28/28] c_c4_ctrl: 17 findings in 55.6s
+28 pages in 143.2s with 8 workers -> 11.7 pages/min
+A_deterministic  recall 0.492  precision 0.923  clean 0.000
+B_plus_llm       recall 0.814  precision 0.911  clean 0.143
+C_full           recall 0.830  precision 0.907  clean 0.143
+D_agentic        recall 0.895  precision 0.851  clean 0.286
