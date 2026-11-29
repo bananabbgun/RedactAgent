@@ -1,7 +1,7 @@
 """Final video, story cut: one idea per screen, the live demo in the middle, details left to the deck.
 
 Structure (chapters shown on every card): 1 problem, 2 idea, 3 live demo on the organiser's B70 instance,
-4 proof (live evaluation, hospital numbers, degraded scans), 5 built on the B70 (dual-card host, model choice,
+4 proof (live evaluation, hospital numbers, degraded scans, hospital test pages), 5 built on the B70 (dual-card host, model choice,
 measured bottlenecks, reasoning loops, cost), 6 ready. Cards come from deck/video_cards.html.j2 (1920x1080, bottom band
 kept free for captions); footage is the same recordings as scripts/make_final_video.py, cut per narration
 segment, with zoomed crops where the narration points at something small.
@@ -118,6 +118,22 @@ def story_context(nums: dict) -> dict:
     ctx["tri_flag_spoken"] = ctx["tri_flag"].replace("%", " percent")
     ctx["tri_caught_spoken"] = ctx["tri_caught"].replace("%", " percent")
     ctx["tri_pages"], ctx["tri_missed"] = r["pages"], r["missed_items"]
+    cc = json.loads((b70 / "claims_check" / "summary.json").read_text())  # hospital pages written to test each claim
+    d, cs = cc["detection_strict"], cc["combinations"]["summary"]
+    words = {i: w for i, w in enumerate("zero one two three four five six seven eight nine ten".split())}
+    ctx["cc_pages"] = cc["corpus"]["pages"]
+    ctx["cc_prose_rules"] = f"{d['A_deterministic']['ctx_prose']['pct']:.0f}%"
+    ctx["cc_prose_rules_spoken"] = ctx["cc_prose_rules"].replace("%", " percent")
+    ctx["cc_prose"] = f"{d['D_agentic']['ctx_prose']['pct']:.1f}%"
+    ctx["cc_prose_spoken"] = spoken_pct(d["D_agentic"]["ctx_prose"]["pct"])
+    qi = d["D_agentic"]["cat_QUASI_IDENTIFIER"]
+    ctx["cc_qi"], ctx["cc_qi_n"] = qi["caught"], qi["n"]
+    ctx["cc_qi_spoken"], ctx["cc_qi_n_spoken"] = words[qi["caught"]], words[qi["n"]]
+    ctx["cc_combo"], ctx["cc_pairs"] = cs["broken_in_export"], cs["pairs"]
+    ctx["cc_combo_spoken"] = "all six" if cs["broken_in_export"] == cs["pairs"] == 6 else f"{words[cs['broken_in_export']]} of {words[cs['pairs']]}"
+    ctx["cc_combo_text"] = "all six" if cs["broken_in_export"] == cs["pairs"] == 6 else f"{cs['broken_in_export']} of {cs['pairs']}"
+    over = sum(1 for pr in cc["combinations"]["pairs"] if pr["ctrl"]["broken_in_export"])
+    ctx["cc_over"], ctx["cc_over_spoken"] = over, words[over]
     ctx["best_ppm"] = f"{best['pages_per_min']:.0f}"
     return ctx
 
@@ -260,7 +276,7 @@ def main():
             "4 · PROOF  —  live evaluation on the B70, unseen test set",
             extra=[(7.5 + 8.0 + 4.8 + 0.3, "verify_result")])
 
-    for k in ("proof", "layers", "robust", "hardware", "model", "ocr", "loops", "cost", "ready", "triage", "audit", "business", "expand", "next"):
+    for k in ("proof", "layers", "robust", "claims", "hardware", "model", "ocr", "loops", "cost", "ready", "audit", "business", "expand", "next"):
         card(k)
     card("outro", hold=2.0)
 

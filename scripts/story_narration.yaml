@@ -114,6 +114,18 @@ robust:
   - ["Blur and low resolution cost the most, and pages the OCR could not fully read are flagged for review.",
      "Blur and low resolution cost the most, and pages the O C R could not fully read are flagged for review."]
 
+claims:
+  - ["We also wrote {cc_pages} hospital pages to test what makes RedactAgent different.",
+     "We also wrote {cc_pages} hospital pages to test what makes Redact Agent different."]
+  - ["Inside sentences, where rules find {cc_prose_rules}, it finds {cc_prose} of the personal data.",
+     "Inside sentences, where rules find {cc_prose_rules_spoken}, it finds {cc_prose_spoken} of the personal data."]
+  - ["It removes {cc_qi} of {cc_qi_n} phrases that point to one person, like the pitcher who struck out all twelve batters in a county final,",
+     "It removes {cc_qi_spoken} of {cc_qi_n_spoken} phrases that point to one person, like the pitcher who struck out all twelve batters in a county final,"]
+  - ["and it breaks {cc_combo_text} combinations of harmless facts that together identify someone.",
+     "and it breaks {cc_combo_spoken} combinations of harmless facts that together identify someone."]
+  - ["On {cc_over} pages it also hid ordinary facts, and the risk score did not show which pages held the misses, so every page is approved by a person.",
+     "On {cc_over_spoken} pages it also hid ordinary facts, and the risk score did not show which pages held the misses, so every page is approved by a person."]
+
 hardware:
   - ["How does this run on the B70? The organisers proposed a dual-card agent host. We built it and measured it.",
      "How does this run on the B seventy? The organisers proposed a dual-card agent host. We built it and measured it."]
@@ -160,12 +172,6 @@ audit:
   - ["RedactAgent burns the redaction into the image itself, so nothing is left to copy.",
      "Redact Agent burns the redaction into the image itself, so nothing is left to copy."]
   - ["Every submission, decision and export is chained with hashes, so any later edit to the log is detected."]
-
-triage:
-  - ["The attacker's risk score also tells reviewers where to start."]
-  - ["On our development pages, the {tri_flag} of pages it flags hold {tri_caught} of everything the system missed.",
-     "On our development pages, the {tri_flag_spoken} of pages it flags hold {tri_caught_spoken} of everything the system missed."]
-  - ["So reviewers read the risky pages first, and every page is still checked."]
 
 business:
   - ["How is it sold? As an appliance: an ASUS workstation with two B70 cards and RedactAgent installed,",

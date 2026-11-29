@@ -723,7 +723,8 @@
     "cat": "PERSON_NAME",
     "text": "Ms.Hsu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -739,8 +740,7 @@
     "cat": "PERSON_NAME",
     "text": "Mr. Tsai",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -764,19 +764,13 @@
     "cat": "PERSON_NAME",
     "text": "Mr. Lai",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    }
   ]
  },
  "B_plus_llm": {
   "missed": [
-   {
-    "doc": "discharge_summary_en_01",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the only licensed ferry captain on Green Island"
-   },
    {
     "doc": "discharge_summary_en_01",
     "cat": "DATE",
@@ -788,24 +782,34 @@
     "text": "Wu Pei-chia"
    },
    {
-    "doc": "discharge_summary_en_02",
-    "cat": "SIGNATURE",
-    "text": "Cheng Chih-kuan"
-   },
-   {
     "doc": "discharge_summary_en_05",
     "cat": "DATE",
     "text": "2024-04-07"
    },
    {
-    "doc": "medical_certificate_zh_03",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "是蘭嶼唯一的牙醫師"
+    "doc": "discharge_summary_en_05",
+    "cat": "SIGNATURE",
+    "text": "Yang Tzu-ming"
    },
    {
     "doc": "lease_agreement_en_00",
     "cat": "PHONE",
     "text": "0932-990-389"
+   },
+   {
+    "doc": "lease_agreement_en_00",
+    "cat": "ADDRESS",
+    "text": "No. 122, Heping E. Rd., Lingya Dist., Kaohsiung City"
+   },
+   {
+    "doc": "lease_agreement_en_00",
+    "cat": "SIGNATURE",
+    "text": "Lee Ting-ting"
+   },
+   {
+    "doc": "lease_agreement_en_00",
+    "cat": "SIGNATURE",
+    "text": "Kyle Cummings"
    },
    {
     "doc": "lease_agreement_en_01",
@@ -828,19 +832,14 @@
     "text": "0947-678-324"
    },
    {
-    "doc": "lease_agreement_en_02",
-    "cat": "ADDRESS",
-    "text": "5F., No. 54, Ziyou Rd., Nantun Dist., Taichung City"
-   },
-   {
     "doc": "lease_agreement_en_03",
     "cat": "PHONE",
     "text": "0912-867-652"
    },
    {
     "doc": "lease_agreement_en_03",
-    "cat": "SIGNATURE",
-    "text": "Wu Ting-chia"
+    "cat": "ADDRESS",
+    "text": "No. 202, Wenhua Rd., Banqiao Dist., New Taipei City"
    },
    {
     "doc": "lease_agreement_en_04",
@@ -851,11 +850,6 @@
     "doc": "lease_agreement_en_05",
     "cat": "PHONE",
     "text": "0912-799-710"
-   },
-   {
-    "doc": "lease_agreement_en_05",
-    "cat": "SIGNATURE",
-    "text": "Tsai Jung-hao"
    },
    {
     "doc": "accident_report_zh_02",
@@ -883,9 +877,19 @@
     "text": "portrait"
    },
    {
+    "doc": "employee_form_zh_01",
+    "cat": "SIGNATURE",
+    "text": "Tsai Ming-hao"
+   },
+   {
     "doc": "employee_form_zh_02",
     "cat": "FACE_PHOTO",
     "text": "portrait"
+   },
+   {
+    "doc": "employee_form_zh_02",
+    "cat": "SIGNATURE",
+    "text": "Huang Wei-wei"
    },
    {
     "doc": "employee_form_zh_03",
@@ -909,7 +913,8 @@
     "cat": "PERSON_NAME",
     "text": "Ms.Hsu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -925,8 +930,7 @@
     "cat": "PERSON_NAME",
     "text": "Mr. Tsai",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -950,8 +954,7 @@
     "cat": "PERSON_NAME",
     "text": "Mr. Lai",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    }
   ]
@@ -960,18 +963,8 @@
   "missed": [
    {
     "doc": "discharge_summary_en_01",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the only licensed ferry captain on Green Island"
-   },
-   {
-    "doc": "discharge_summary_en_01",
     "cat": "DATE",
     "text": "2026-04-28"
-   },
-   {
-    "doc": "discharge_summary_en_02",
-    "cat": "SIGNATURE",
-    "text": "Cheng Chih-kuan"
    },
    {
     "doc": "discharge_summary_en_05",
@@ -979,14 +972,14 @@
     "text": "2024-04-07"
    },
    {
-    "doc": "medical_certificate_zh_03",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "是蘭嶼唯一的牙醫師"
-   },
-   {
     "doc": "lease_agreement_en_00",
     "cat": "PHONE",
     "text": "0932-990-389"
+   },
+   {
+    "doc": "lease_agreement_en_00",
+    "cat": "ADDRESS",
+    "text": "No. 122, Heping E. Rd., Lingya Dist., Kaohsiung City"
    },
    {
     "doc": "lease_agreement_en_01",
@@ -1004,14 +997,14 @@
     "text": "0947-678-324"
    },
    {
-    "doc": "lease_agreement_en_02",
-    "cat": "ADDRESS",
-    "text": "5F., No. 54, Ziyou Rd., Nantun Dist., Taichung City"
-   },
-   {
     "doc": "lease_agreement_en_03",
     "cat": "PHONE",
     "text": "0912-867-652"
+   },
+   {
+    "doc": "lease_agreement_en_03",
+    "cat": "ADDRESS",
+    "text": "No. 202, Wenhua Rd., Banqiao Dist., New Taipei City"
    },
    {
     "doc": "lease_agreement_en_04",
@@ -1045,7 +1038,8 @@
     "cat": "PERSON_NAME",
     "text": "Ms.Hsu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1061,8 +1055,7 @@
     "cat": "PERSON_NAME",
     "text": "Mr. Tsai",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1094,14 +1087,21 @@
     "cat": "PERSON_NAME",
     "text": "Mr. Lai",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
     "doc": "lease_agreement_en_04",
     "cat": "SIGNATURE",
     "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "insurance_claim_en_03",
+    "cat": "SEAL_STAMP",
+    "text": "seal_stamp",
     "sources": [
      "vlm"
     ]
@@ -1120,18 +1120,8 @@
   "missed": [
    {
     "doc": "discharge_summary_en_01",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the only licensed ferry captain on Green Island"
-   },
-   {
-    "doc": "discharge_summary_en_01",
     "cat": "DATE",
     "text": "2026-04-28"
-   },
-   {
-    "doc": "discharge_summary_en_02",
-    "cat": "SIGNATURE",
-    "text": "Cheng Chih-kuan"
    },
    {
     "doc": "discharge_summary_en_05",
@@ -1142,11 +1132,6 @@
     "doc": "lease_agreement_en_02",
     "cat": "PHONE",
     "text": "0947-678-324"
-   },
-   {
-    "doc": "lease_agreement_en_02",
-    "cat": "ADDRESS",
-    "text": "5F., No. 54, Ziyou Rd., Nantun Dist., Taichung City"
    },
    {
     "doc": "lease_agreement_en_04",
@@ -1170,7 +1155,8 @@
     "cat": "PERSON_NAME",
     "text": "Ms.Hsu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1186,8 +1172,7 @@
     "cat": "PERSON_NAME",
     "text": "Mr. Tsai",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1219,8 +1204,7 @@
     "cat": "PERSON_NAME",
     "text": "Mr. Lai",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1232,9 +1216,41 @@
     ]
    },
    {
+    "doc": "lease_agreement_en_03",
+    "cat": "PHONE",
+    "text": "phone 0912-867-652",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
     "doc": "lease_agreement_en_04",
     "cat": "SIGNATURE",
     "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "lease_agreement_en_05",
+    "cat": "PHONE",
+    "text": "phone 0912-799-710",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "accident_report_zh_00",
+    "cat": "ADDRESS",
+    "text": "忠孝东路與復興南路交岔路口",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "insurance_claim_en_03",
+    "cat": "SEAL_STAMP",
+    "text": "seal_stamp",
     "sources": [
      "vlm"
     ]

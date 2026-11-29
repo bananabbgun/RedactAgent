@@ -3,10 +3,10 @@
   {
    "doc": "accident_report_zh_00",
    "missed": 0,
-   "risk": 0,
+   "risk": 70,
    "warn": 0,
    "pending": 0,
-   "agent": 0,
+   "agent": 1,
    "retries": 0
   },
   {
@@ -21,19 +21,19 @@
   {
    "doc": "accident_report_zh_02",
    "missed": 1,
-   "risk": 90,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
-   "agent": 2,
+   "agent": 0,
    "retries": 0
   },
   {
    "doc": "accident_report_zh_03",
    "missed": 0,
-   "risk": 80,
+   "risk": 90,
    "warn": 0,
    "pending": 0,
-   "agent": 3,
+   "agent": 1,
    "retries": 0
   },
   {
@@ -47,30 +47,30 @@
   },
   {
    "doc": "accident_report_zh_05",
-   "missed": 0,
-   "risk": 85,
+   "missed": 1,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
-   "agent": 3,
-   "retries": 0
+   "agent": 0,
+   "retries": 1
   },
   {
    "doc": "discharge_summary_en_00",
    "missed": 0,
-   "risk": 80,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
-   "agent": 1,
+   "agent": 0,
    "retries": 0
   },
   {
    "doc": "discharge_summary_en_01",
    "missed": 1,
-   "risk": 20,
+   "risk": 10,
    "warn": 2,
    "pending": 0,
    "agent": 0,
-   "retries": 0
+   "retries": 1
   },
   {
    "doc": "discharge_summary_en_02",
@@ -79,7 +79,7 @@
    "warn": 0,
    "pending": 0,
    "agent": 0,
-   "retries": 1
+   "retries": 0
   },
   {
    "doc": "discharge_summary_en_03",
@@ -93,19 +93,19 @@
   {
    "doc": "discharge_summary_en_04",
    "missed": 0,
-   "risk": 10,
+   "risk": 0,
    "warn": 0,
-   "pending": 2,
-   "agent": 2,
-   "retries": 1
+   "pending": 0,
+   "agent": 0,
+   "retries": 0
   },
   {
    "doc": "discharge_summary_en_05",
    "missed": 1,
-   "risk": 0,
+   "risk": 80,
    "warn": 1,
    "pending": 0,
-   "agent": 0,
+   "agent": 1,
    "retries": 0
   },
   {
@@ -132,25 +132,25 @@
    "risk": 90,
    "warn": 0,
    "pending": 0,
-   "agent": 0,
+   "agent": 1,
    "retries": 0
   },
   {
    "doc": "employee_form_zh_03",
    "missed": 0,
-   "risk": 85,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
-   "agent": 1,
+   "agent": 0,
    "retries": 0
   },
   {
    "doc": "employee_form_zh_04",
    "missed": 0,
-   "risk": 10,
+   "risk": 0,
    "warn": 0,
-   "pending": 1,
-   "agent": 1,
+   "pending": 0,
+   "agent": 0,
    "retries": 0
   },
   {
@@ -236,29 +236,29 @@
   },
   {
    "doc": "lease_agreement_en_02",
-   "missed": 0,
+   "missed": 1,
    "risk": 90,
    "warn": 0,
    "pending": 0,
-   "agent": 2,
+   "agent": 0,
    "retries": 0
   },
   {
    "doc": "lease_agreement_en_03",
    "missed": 0,
-   "risk": 90,
+   "risk": 95,
    "warn": 0,
    "pending": 0,
-   "agent": 1,
+   "agent": 2,
    "retries": 0
   },
   {
    "doc": "lease_agreement_en_04",
-   "missed": 0,
-   "risk": 80,
+   "missed": 1,
+   "risk": 90,
    "warn": 0,
    "pending": 0,
-   "agent": 2,
+   "agent": 0,
    "retries": 0
   },
   {
@@ -277,7 +277,7 @@
    "warn": 0,
    "pending": 0,
    "agent": 0,
-   "retries": 0
+   "retries": 1
   },
   {
    "doc": "medical_certificate_zh_01",
@@ -300,7 +300,7 @@
   {
    "doc": "medical_certificate_zh_03",
    "missed": 0,
-   "risk": 80,
+   "risk": 90,
    "warn": 0,
    "pending": 0,
    "agent": 3,
@@ -309,10 +309,10 @@
   {
    "doc": "medical_certificate_zh_04",
    "missed": 0,
-   "risk": 10,
+   "risk": 0,
    "warn": 0,
-   "pending": 1,
-   "agent": 1,
+   "pending": 0,
+   "agent": 0,
    "retries": 0
   },
   {
@@ -327,24 +327,15 @@
   {
    "doc": "bank_statement_en_00",
    "missed": 1,
-   "risk": 85,
+   "risk": 10,
    "warn": 0,
    "pending": 0,
-   "agent": 1,
+   "agent": 0,
    "retries": 0
   },
   {
    "doc": "bank_statement_en_01",
-   "missed": 1,
-   "risk": 95,
-   "warn": 0,
-   "pending": 0,
-   "agent": 2,
-   "retries": 0
-  },
-  {
-   "doc": "bank_statement_en_02",
-   "missed": 0,
+   "missed": 2,
    "risk": 90,
    "warn": 0,
    "pending": 0,
@@ -352,9 +343,18 @@
    "retries": 0
   },
   {
+   "doc": "bank_statement_en_02",
+   "missed": 1,
+   "risk": 0,
+   "warn": 0,
+   "pending": 0,
+   "agent": 0,
+   "retries": 0
+  },
+  {
    "doc": "bank_statement_en_03",
    "missed": 1,
-   "risk": 5,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
    "agent": 0,
@@ -363,19 +363,19 @@
   {
    "doc": "bank_statement_en_04",
    "missed": 0,
-   "risk": 90,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
-   "agent": 2,
+   "agent": 0,
    "retries": 0
   },
   {
    "doc": "bank_statement_en_05",
    "missed": 2,
-   "risk": 90,
+   "risk": 95,
    "warn": 0,
-   "pending": 0,
-   "agent": 1,
+   "pending": 1,
+   "agent": 2,
    "retries": 0
   },
   {
@@ -389,7 +389,7 @@
   },
   {
    "doc": "court_judgment_zh_01",
-   "missed": 0,
+   "missed": 1,
    "risk": 0,
    "warn": 0,
    "pending": 0,
@@ -426,16 +426,16 @@
   {
    "doc": "court_judgment_zh_05",
    "missed": 1,
-   "risk": 0,
+   "risk": 85,
    "warn": 0,
    "pending": 0,
-   "agent": 0,
+   "agent": 2,
    "retries": 0
   },
   {
    "doc": "lab_report_en_00",
    "missed": 2,
-   "risk": 0,
+   "risk": 10,
    "warn": 1,
    "pending": 0,
    "agent": 0,
@@ -444,7 +444,7 @@
   {
    "doc": "lab_report_en_01",
    "missed": 2,
-   "risk": 95,
+   "risk": 85,
    "warn": 2,
    "pending": 0,
    "agent": 0,
@@ -453,7 +453,7 @@
   {
    "doc": "lab_report_en_02",
    "missed": 0,
-   "risk": 95,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
    "agent": 0,
@@ -471,7 +471,7 @@
   {
    "doc": "lab_report_en_04",
    "missed": 0,
-   "risk": 85,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
    "agent": 0,
@@ -489,19 +489,19 @@
   {
    "doc": "prescription_label_zh_00",
    "missed": 0,
-   "risk": 0,
+   "risk": 85,
    "warn": 0,
    "pending": 0,
-   "agent": 0,
+   "agent": 1,
    "retries": 0
   },
   {
    "doc": "prescription_label_zh_01",
    "missed": 0,
-   "risk": 45,
+   "risk": 80,
    "warn": 1,
    "pending": 0,
-   "agent": 1,
+   "agent": 2,
    "retries": 0
   },
   {
@@ -516,10 +516,10 @@
   {
    "doc": "prescription_label_zh_03",
    "missed": 1,
-   "risk": 80,
+   "risk": 90,
    "warn": 0,
    "pending": 0,
-   "agent": 1,
+   "agent": 0,
    "retries": 0
   },
   {
@@ -534,7 +534,7 @@
   {
    "doc": "prescription_label_zh_05",
    "missed": 0,
-   "risk": 80,
+   "risk": 10,
    "warn": 0,
    "pending": 0,
    "agent": 1,
@@ -542,19 +542,19 @@
   },
   {
    "doc": "referral_letter_en_00",
-   "missed": 1,
-   "risk": 90,
+   "missed": 0,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
-   "agent": 1,
+   "agent": 0,
    "retries": 0
   },
   {
    "doc": "referral_letter_en_01",
-   "missed": 0,
-   "risk": 90,
+   "missed": 1,
+   "risk": 45,
    "warn": 0,
-   "pending": 0,
+   "pending": 1,
    "agent": 1,
    "retries": 0
   },
@@ -570,11 +570,11 @@
   {
    "doc": "referral_letter_en_03",
    "missed": 0,
-   "risk": 95,
+   "risk": 0,
    "warn": 0,
    "pending": 0,
-   "agent": 2,
-   "retries": 0
+   "agent": 0,
+   "retries": 1
   },
   {
    "doc": "referral_letter_en_04",
@@ -582,17 +582,17 @@
    "risk": 80,
    "warn": 0,
    "pending": 0,
-   "agent": 2,
+   "agent": 1,
    "retries": 0
   },
   {
    "doc": "referral_letter_en_05",
-   "missed": 2,
-   "risk": 90,
+   "missed": 1,
+   "risk": 95,
    "warn": 0,
    "pending": 0,
-   "agent": 1,
-   "retries": 1
+   "agent": 2,
+   "retries": 0
   }
  ],
  "rules": [
@@ -604,11 +604,11 @@
     false,
     false
    ],
-   "flagged": 3,
+   "flagged": 4,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 1,
-   "missed_items": 17,
+   "leaky": 18,
+   "leaky_flagged": 2,
+   "missed_items": 22,
    "missed_in_flagged": 2
   },
   {
@@ -619,12 +619,12 @@
     true,
     false
    ],
-   "flagged": 5,
+   "flagged": 6,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 1,
-   "missed_items": 17,
-   "missed_in_flagged": 2
+   "leaky": 18,
+   "leaky_flagged": 4,
+   "missed_items": 22,
+   "missed_in_flagged": 5
   },
   {
    "rule": "risk>=101 or unread ink or retried call",
@@ -636,10 +636,10 @@
    ],
    "flagged": 11,
    "pages": 66,
-   "leaky": 13,
+   "leaky": 18,
    "leaky_flagged": 5,
-   "missed_items": 17,
-   "missed_in_flagged": 8
+   "missed_items": 22,
+   "missed_in_flagged": 7
   },
   {
    "rule": "risk>=101 or unread ink or unconfirmed suggestion or retried call",
@@ -651,10 +651,10 @@
    ],
    "flagged": 13,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 5,
-   "missed_items": 17,
-   "missed_in_flagged": 8
+   "leaky": 18,
+   "leaky_flagged": 7,
+   "missed_items": 22,
+   "missed_in_flagged": 10
   },
   {
    "rule": "risk>=101 or agent added a finding or retried call",
@@ -664,12 +664,12 @@
     false,
     true
    ],
-   "flagged": 30,
+   "flagged": 23,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 7,
-   "missed_items": 17,
-   "missed_in_flagged": 9
+   "leaky": 18,
+   "leaky_flagged": 8,
+   "missed_items": 22,
+   "missed_in_flagged": 10
   },
   {
    "rule": "risk>=101 or unconfirmed suggestion or agent added a finding or retried call",
@@ -679,12 +679,12 @@
     true,
     true
    ],
-   "flagged": 30,
+   "flagged": 23,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 7,
-   "missed_items": 17,
-   "missed_in_flagged": 9
+   "leaky": 18,
+   "leaky_flagged": 8,
+   "missed_items": 22,
+   "missed_in_flagged": 10
   },
   {
    "rule": "risk>=70 or retried call",
@@ -694,12 +694,12 @@
     false,
     false
    ],
-   "flagged": 32,
+   "flagged": 26,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
+   "leaky": 18,
+   "leaky_flagged": 11,
+   "missed_items": 22,
+   "missed_in_flagged": 14
   },
   {
    "rule": "risk>=50 or retried call",
@@ -709,57 +709,12 @@
     false,
     false
    ],
-   "flagged": 32,
+   "flagged": 26,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=40 or retried call",
-   "params": [
-    40,
-    false,
-    false,
-    false
-   ],
-   "flagged": 33,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=30 or retried call",
-   "params": [
-    30,
-    false,
-    false,
-    false
-   ],
-   "flagged": 33,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=20 or retried call",
-   "params": [
-    20,
-    false,
-    false,
-    false
-   ],
-   "flagged": 34,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 9,
-   "missed_items": 17,
-   "missed_in_flagged": 12
+   "leaky": 18,
+   "leaky_flagged": 11,
+   "missed_items": 22,
+   "missed_in_flagged": 14
   },
   {
    "rule": "risk>=70 or unconfirmed suggestion or retried call",
@@ -769,12 +724,12 @@
     true,
     false
    ],
-   "flagged": 34,
+   "flagged": 27,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
    "rule": "risk>=50 or unconfirmed suggestion or retried call",
@@ -784,87 +739,27 @@
     true,
     false
    ],
-   "flagged": 34,
+   "flagged": 27,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
-   "rule": "risk>=70 or agent added a finding or retried call",
-   "params": [
-    70,
-    false,
-    false,
-    true
-   ],
-   "flagged": 35,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=70 or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    70,
-    false,
-    true,
-    true
-   ],
-   "flagged": 35,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=50 or agent added a finding or retried call",
-   "params": [
-    50,
-    false,
-    false,
-    true
-   ],
-   "flagged": 35,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=50 or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    50,
-    false,
-    true,
-    true
-   ],
-   "flagged": 35,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=40 or agent added a finding or retried call",
+   "rule": "risk>=40 or retried call",
    "params": [
     40,
     false,
     false,
-    true
+    false
    ],
-   "flagged": 35,
+   "flagged": 27,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
    "rule": "risk>=40 or unconfirmed suggestion or retried call",
@@ -874,42 +769,27 @@
     true,
     false
    ],
-   "flagged": 35,
+   "flagged": 27,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
-   "rule": "risk>=40 or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    40,
-    false,
-    true,
-    true
-   ],
-   "flagged": 35,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=30 or agent added a finding or retried call",
+   "rule": "risk>=30 or retried call",
    "params": [
     30,
     false,
     false,
-    true
+    false
    ],
-   "flagged": 35,
+   "flagged": 27,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
    "rule": "risk>=30 or unconfirmed suggestion or retried call",
@@ -919,42 +799,27 @@
     true,
     false
    ],
-   "flagged": 35,
+   "flagged": 27,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
-   "rule": "risk>=30 or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    30,
-    false,
-    true,
-    true
-   ],
-   "flagged": 35,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 8,
-   "missed_items": 17,
-   "missed_in_flagged": 11
-  },
-  {
-   "rule": "risk>=20 or agent added a finding or retried call",
+   "rule": "risk>=20 or retried call",
    "params": [
     20,
     false,
     false,
-    true
+    false
    ],
-   "flagged": 36,
+   "flagged": 27,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 9,
-   "missed_items": 17,
-   "missed_in_flagged": 12
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
    "rule": "risk>=20 or unconfirmed suggestion or retried call",
@@ -964,12 +829,147 @@
     true,
     false
    ],
-   "flagged": 36,
+   "flagged": 27,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 9,
-   "missed_items": 17,
-   "missed_in_flagged": 12
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=70 or agent added a finding or retried call",
+   "params": [
+    70,
+    false,
+    false,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=70 or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    70,
+    false,
+    true,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=50 or agent added a finding or retried call",
+   "params": [
+    50,
+    false,
+    false,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=50 or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    50,
+    false,
+    true,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=40 or agent added a finding or retried call",
+   "params": [
+    40,
+    false,
+    false,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=40 or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    40,
+    false,
+    true,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=30 or agent added a finding or retried call",
+   "params": [
+    30,
+    false,
+    false,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=30 or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    30,
+    false,
+    true,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
+  },
+  {
+   "rule": "risk>=20 or agent added a finding or retried call",
+   "params": [
+    20,
+    false,
+    false,
+    true
+   ],
+   "flagged": 28,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
    "rule": "risk>=20 or unconfirmed suggestion or agent added a finding or retried call",
@@ -979,72 +979,12 @@
     true,
     true
    ],
-   "flagged": 36,
+   "flagged": 28,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 9,
-   "missed_items": 17,
-   "missed_in_flagged": 12
-  },
-  {
-   "rule": "risk>=10 or retried call",
-   "params": [
-    10,
-    false,
-    false,
-    false
-   ],
-   "flagged": 36,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 9,
-   "missed_items": 17,
-   "missed_in_flagged": 12
-  },
-  {
-   "rule": "risk>=10 or agent added a finding or retried call",
-   "params": [
-    10,
-    false,
-    false,
-    true
-   ],
-   "flagged": 36,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 9,
-   "missed_items": 17,
-   "missed_in_flagged": 12
-  },
-  {
-   "rule": "risk>=10 or unconfirmed suggestion or retried call",
-   "params": [
-    10,
-    false,
-    true,
-    false
-   ],
-   "flagged": 36,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 9,
-   "missed_items": 17,
-   "missed_in_flagged": 12
-  },
-  {
-   "rule": "risk>=10 or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    10,
-    false,
-    true,
-    true
-   ],
-   "flagged": 36,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 9,
-   "missed_items": 17,
-   "missed_in_flagged": 12
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 15
   },
   {
    "rule": "risk>=101 or unread ink or agent added a finding or retried call",
@@ -1054,12 +994,12 @@
     false,
     true
    ],
-   "flagged": 37,
+   "flagged": 28,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 10,
+   "missed_items": 22,
+   "missed_in_flagged": 14
   },
   {
    "rule": "risk>=101 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
@@ -1069,12 +1009,72 @@
     true,
     true
    ],
-   "flagged": 37,
+   "flagged": 28,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 10,
+   "missed_items": 22,
+   "missed_in_flagged": 14
+  },
+  {
+   "rule": "risk>=10 or retried call",
+   "params": [
+    10,
+    false,
+    false,
+    false
+   ],
+   "flagged": 30,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 14,
+   "missed_items": 22,
+   "missed_in_flagged": 18
+  },
+  {
+   "rule": "risk>=10 or agent added a finding or retried call",
+   "params": [
+    10,
+    false,
+    false,
+    true
+   ],
+   "flagged": 30,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 14,
+   "missed_items": 22,
+   "missed_in_flagged": 18
+  },
+  {
+   "rule": "risk>=10 or unconfirmed suggestion or retried call",
+   "params": [
+    10,
+    false,
+    true,
+    false
+   ],
+   "flagged": 30,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 14,
+   "missed_items": 22,
+   "missed_in_flagged": 18
+  },
+  {
+   "rule": "risk>=10 or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    10,
+    false,
+    true,
+    true
+   ],
+   "flagged": 30,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 14,
+   "missed_items": 22,
+   "missed_in_flagged": 18
   },
   {
    "rule": "risk>=70 or unread ink or retried call",
@@ -1084,12 +1084,12 @@
     false,
     false
    ],
-   "flagged": 39,
+   "flagged": 30,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 16
   },
   {
    "rule": "risk>=50 or unread ink or retried call",
@@ -1099,72 +1099,12 @@
     false,
     false
    ],
-   "flagged": 39,
+   "flagged": 30,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=40 or unread ink or retried call",
-   "params": [
-    40,
-    true,
-    false,
-    false
-   ],
-   "flagged": 39,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=30 or unread ink or retried call",
-   "params": [
-    30,
-    true,
-    false,
-    false
-   ],
-   "flagged": 39,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=20 or unread ink or retried call",
-   "params": [
-    20,
-    true,
-    false,
-    false
-   ],
-   "flagged": 39,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=70 or unread ink or agent added a finding or retried call",
-   "params": [
-    70,
-    true,
-    false,
-    true
-   ],
-   "flagged": 41,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 12,
+   "missed_items": 22,
+   "missed_in_flagged": 16
   },
   {
    "rule": "risk>=70 or unread ink or unconfirmed suggestion or retried call",
@@ -1174,42 +1114,12 @@
     true,
     false
    ],
-   "flagged": 41,
+   "flagged": 31,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=70 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    70,
-    true,
-    true,
-    true
-   ],
-   "flagged": 41,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=50 or unread ink or agent added a finding or retried call",
-   "params": [
-    50,
-    true,
-    false,
-    true
-   ],
-   "flagged": 41,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
    "rule": "risk>=50 or unread ink or unconfirmed suggestion or retried call",
@@ -1219,42 +1129,27 @@
     true,
     false
    ],
-   "flagged": 41,
+   "flagged": 31,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
-   "rule": "risk>=50 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    50,
-    true,
-    true,
-    true
-   ],
-   "flagged": 41,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=40 or unread ink or agent added a finding or retried call",
+   "rule": "risk>=40 or unread ink or retried call",
    "params": [
     40,
     true,
     false,
-    true
+    false
    ],
-   "flagged": 41,
+   "flagged": 31,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
    "rule": "risk>=40 or unread ink or unconfirmed suggestion or retried call",
@@ -1264,42 +1159,27 @@
     true,
     false
    ],
-   "flagged": 41,
+   "flagged": 31,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
-   "rule": "risk>=40 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    40,
-    true,
-    true,
-    true
-   ],
-   "flagged": 41,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=30 or unread ink or agent added a finding or retried call",
+   "rule": "risk>=30 or unread ink or retried call",
    "params": [
     30,
     true,
     false,
-    true
+    false
    ],
-   "flagged": 41,
+   "flagged": 31,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
    "rule": "risk>=30 or unread ink or unconfirmed suggestion or retried call",
@@ -1309,42 +1189,27 @@
     true,
     false
    ],
-   "flagged": 41,
+   "flagged": 31,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
-   "rule": "risk>=30 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
-   "params": [
-    30,
-    true,
-    true,
-    true
-   ],
-   "flagged": 41,
-   "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
-  },
-  {
-   "rule": "risk>=20 or unread ink or agent added a finding or retried call",
+   "rule": "risk>=20 or unread ink or retried call",
    "params": [
     20,
     true,
     false,
-    true
+    false
    ],
-   "flagged": 41,
+   "flagged": 31,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
    "rule": "risk>=20 or unread ink or unconfirmed suggestion or retried call",
@@ -1354,12 +1219,147 @@
     true,
     false
    ],
-   "flagged": 41,
+   "flagged": 31,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=70 or unread ink or agent added a finding or retried call",
+   "params": [
+    70,
+    true,
+    false,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=70 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    70,
+    true,
+    true,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=50 or unread ink or agent added a finding or retried call",
+   "params": [
+    50,
+    true,
+    false,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=50 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    50,
+    true,
+    true,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=40 or unread ink or agent added a finding or retried call",
+   "params": [
+    40,
+    true,
+    false,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=40 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    40,
+    true,
+    true,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=30 or unread ink or agent added a finding or retried call",
+   "params": [
+    30,
+    true,
+    false,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=30 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
+   "params": [
+    30,
+    true,
+    true,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
+  },
+  {
+   "rule": "risk>=20 or unread ink or agent added a finding or retried call",
+   "params": [
+    20,
+    true,
+    false,
+    true
+   ],
+   "flagged": 32,
+   "pages": 66,
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
    "rule": "risk>=20 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
@@ -1369,12 +1369,12 @@
     true,
     true
    ],
-   "flagged": 41,
+   "flagged": 32,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 13,
+   "missed_items": 22,
+   "missed_in_flagged": 17
   },
   {
    "rule": "risk>=10 or unread ink or retried call",
@@ -1384,12 +1384,12 @@
     false,
     false
    ],
-   "flagged": 41,
+   "flagged": 33,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 14,
+   "missed_items": 22,
+   "missed_in_flagged": 18
   },
   {
    "rule": "risk>=10 or unread ink or agent added a finding or retried call",
@@ -1399,12 +1399,12 @@
     false,
     true
    ],
-   "flagged": 41,
+   "flagged": 33,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 14,
+   "missed_items": 22,
+   "missed_in_flagged": 18
   },
   {
    "rule": "risk>=10 or unread ink or unconfirmed suggestion or retried call",
@@ -1414,12 +1414,12 @@
     true,
     false
    ],
-   "flagged": 41,
+   "flagged": 33,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 14,
+   "missed_items": 22,
+   "missed_in_flagged": 18
   },
   {
    "rule": "risk>=10 or unread ink or unconfirmed suggestion or agent added a finding or retried call",
@@ -1429,12 +1429,12 @@
     true,
     true
    ],
-   "flagged": 41,
+   "flagged": 33,
    "pages": 66,
-   "leaky": 13,
-   "leaky_flagged": 11,
-   "missed_items": 17,
-   "missed_in_flagged": 15
+   "leaky": 18,
+   "leaky_flagged": 14,
+   "missed_items": 22,
+   "missed_in_flagged": 18
   }
  ]
 }

@@ -29,7 +29,7 @@
         <h3>Scoring</h3>
         <ul><li>Pixel-level: an item is removed when &ge;50&nbsp;% of its area is covered; a box is correct when &ge;30&nbsp;% overlaps PII.</li>
           <li>A page that fails to process counts as <b>fully leaked</b>, never skipped.</li>
-          <li>v3 was run three times in total, each with a configuration fixed on v1/v2: 96.7 / 94.8, 96.2 / 95.0, then the numbers shown. The live run recorded for the video: 97.0 / 95.2.</li>
+          <li>v3 was run four times in total, never to choose a setting: 96.7 / 94.8, 96.2 / 95.0, 96.7 / 96.0, then the numbers shown (final code). The live run recorded for the video: 97.0 / 95.2.</li>
           <li>Strict policy; full pipeline as deployed on the B70.</li></ul>
       </div>
     </div>
@@ -100,6 +100,40 @@
     </div>
   </div>
   <div class="src">30 pages &times; 10 degraded copies of v2 (v3 untouched), accuracy mode on 2&times; Arc Pro B70. Script: scripts/make_degraded.py; results: eval/robustness/.</div>
+  <div class="foot"><span>RedactAgent &middot; ASUS UGen AI League 2026 &middot; Final</span><span></span></div>
+</section>
+{% endif %}
+
+<!-- 12c Claim check: hospital pages written to test each claim -->
+{% if claims %}{% set d = claims.detection_strict %}{% set cs = claims.combinations.summary %}{% set p = claims.policy %}
+<section class="slide">
+  <div class="kicker">4 &middot; Proof &middot; hospital test pages</div>
+  <h1>Hospital pages written to test what makes RedactAgent different</h1>
+  <p class="lead">{{ claims.corpus.pages }} pages: Taiwan NHI referral and card-application forms, and discharge, outpatient and emergency
+    summaries in Chinese and in English-dominant charts with Chinese names. Synthetic patients, {{ claims.corpus['items'] }} personal-data items,
+    {{ claims.corpus.clinical_items }} clinical items that must stay readable.</p>
+  <div class="grid2" style="grid-template-columns:1.6fr 1fr;align-items:start">
+    <table class="t tight" style="font-size:13px">
+      <tr><th style="width:36%">What we claim</th><th>Result</th></tr>
+      <tr><td>The language model finds personal data <b>written inside sentences</b>, with no fixed format</td>
+        <td>Items in prose: rules {{ "%.0f"|format(claims.detection_strict.A_deterministic.ctx_prose.pct) }}&nbsp;% &rarr; full system <b>{{ "%.1f"|format(d.D_agentic.ctx_prose.pct) }}&nbsp;%</b>.
+          All items: {{ "%.1f"|format(d.D_agentic.all.pct) }}&nbsp;% recall, {{ "%.1f"|format(d.D_agentic._boxes.pct) }}&nbsp;% precision</td></tr>
+      <tr><td>A phrase that <b>by itself points to one person</b> is removed</td>
+        <td><b>{{ d.D_agentic.cat_QUASI_IDENTIFIER.caught }} of {{ d.D_agentic.cat_QUASI_IDENTIFIER.n }}</b>, e.g. &ldquo;the pitcher who struck out all twelve batters in this year&rsquo;s Chiayi County U12 final&rdquo;</td></tr>
+      <tr><td>The attacker sees when <b>harmless facts together</b> identify someone</td>
+        <td><b>{{ cs.broken_in_export }} of {{ cs.pairs }}</b> combinations broken in the export (rare job + small island + distinctive event).
+          Risk score {{ "%.0f"|format(cs.mean_risk_combination) }} vs. {{ "%.0f"|format(cs.mean_risk_control) }} on the same page with ordinary facts</td></tr>
+      <tr><td>A <b>research extract</b> keeps the clinical content</td>
+        <td><b>{{ "%.1f"|format(p.clinical_visible_research.pct) }}&nbsp;%</b> of diagnoses, drugs, doses, lab values and ages stay visible;
+          names become role pseudonyms (PERSON / STAFF / RELATIVE), {{ "%.0f"|format(p.role_prefix.pct) }}&nbsp;% with the right role</td></tr>
+    </table>
+    <div class="card"><h3>Where it still falls short</h3><ul>
+      <li>One phrase missed: &ldquo;the lifeguard who saved three children on a typhoon night and was on the news&rdquo;.</li>
+      <li>On {{ claims.combinations.pairs | selectattr('ctrl.broken_in_export') | list | length }} of {{ cs.pairs }} ordinary pages, a common job and district were also redacted.</li>
+      <li>The same person written in Chinese and in English gets two different pseudonyms.</li>
+      <li>The risk score did not single out the pages with misses here ({{ claims.triage.flagged }} of {{ claims.triage.pages }} flagged), so every page is still approved by a person.</li></ul></div>
+  </div>
+  <div class="src">data/claims_check/ (pages and answer key: scripts/make_claims_check.py), eval/results_b70/claims_check/, eval/claims_check_summary.py. Strict and research policy, accuracy mode on 2&times; Arc Pro B70.</div>
   <div class="foot"><span>RedactAgent &middot; ASUS UGen AI League 2026 &middot; Final</span><span></span></div>
 </section>
 {% endif %}

@@ -187,6 +187,17 @@ h1 { font-size: 68px; line-height: 1.12; margin: 40px 0 0; color: var(--navy); l
   <div class="leg"><i style="background:#d5dae4"></i>rules only<i style="background:var(--brand)"></i>RedactAgent (recall, worst setting of each kind)</div>
 </section>
 
+<section class="card" data-key="claims">
+  {{ chap(4) }}
+  <h1 style="margin-top:90px">Hospital pages written to test what makes it different</h1>
+  <div class="row" style="margin-top:80px">
+    <div class="stat"><div class="v" style="color:var(--brand)">{{ cc_prose }}</div><div class="l">of personal data inside sentences<br>(rules alone: {{ cc_prose_rules }})</div></div>
+    <div class="stat"><div class="v" style="color:var(--pink)">{{ cc_qi }} of {{ cc_qi_n }}</div><div class="l">phrases that point<br>to one person</div></div>
+    <div class="stat"><div class="v" style="color:var(--pink)">{{ cc_combo }} of {{ cc_pairs }}</div><div class="l">identifying combinations<br>of harmless facts broken</div></div>
+  </div>
+  <div class="src">{{ cc_pages }} synthetic hospital pages: NHI forms, discharge, outpatient and emergency summaries in Chinese and English (data/claims_check/).</div>
+</section>
+
 <section class="card" data-key="hardware">
   {{ chap(5) }}
   <h1 style="margin-top:80px">The dual-card agent host, built and measured</h1>
@@ -270,17 +281,6 @@ h1 { font-size: 68px; line-height: 1.12; margin: 40px 0 0; color: var(--navy); l
     <div class="box"><h3>Burned into the pixels</h3><p>Black boxes drawn over a PDF often leave the text underneath &mdash; copy and paste reveals it. RedactAgent rewrites the page image: nothing is left to copy.</p></div>
     <div class="box"><h3>Tamper-evident log</h3><p>Every submission, review decision and export is chained with SHA-256 hashes. Any later edit breaks the chain.</p></div>
   </div>
-</section>
-
-<section class="card" data-key="triage">
-  {{ chap(6) }}
-  <h1 style="margin-top:80px">Reviewers start where the risk is</h1>
-  <div class="cols3">
-    <div class="col"><div class="t">Flagged</div><div class="v">{{ tri_flag }}</div><p>of pages: the attacker's risk score is high, or ink was not read</p></div>
-    <div class="col" style="border-color:var(--pink)"><div class="t" style="color:var(--pink)">They hold</div><div class="v" style="color:var(--pink)">{{ tri_caught }}</div><p>of everything the system missed</p></div>
-    <div class="col" style="border-color:var(--green)"><div class="t" style="color:var(--green)">Still</div><div class="v" style="color:var(--green)">100%</div><p>of pages reviewed &mdash; the score sets the order, not what gets skipped</p></div>
-  </div>
-  <div class="src">Development pages v1 + v2 ({{ tri_pages }} pages, {{ tri_missed }} missed items); rule: risk &ge; 70 or unread ink (eval/triage.py).</div>
 </section>
 
 <section class="card" data-key="business">

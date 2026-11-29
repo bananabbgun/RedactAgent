@@ -86,16 +86,16 @@ Recall / precision in %, pixel-level scoring, before human review; a page that f
 
 | Corpus | Pages / PII items | Rules only (regex/DLP baseline) | **RedactAgent (all layers + agentic check)** | Pages with zero leaks |
 |---|---|---|---|---|
-| v1 development | 36 / 582 | 75.4 / 98.6 | **98.5 / 98.4** | 81 % |
-| v2 held-out (used for error analysis) | 30 / 396 | 59.6 / 92.3 | **96.7 / 92.9** | 70 % |
-| **v3 never used for development** | 30 / 396 | 59.3 / 93.4 | **96.7 / 96.0** | 63 % |
-| v3 hospital documents only | 18 / 216 | 65.3 / 89.3 | **98.1 / 92.9** | 83 % |
-| v3 other documents (bank statements, court judgments) | 12 / 180 | 52.2 / 100 | **95.0 / 100** | 33 % |
+| v1 development | 36 / 582 | 75.4 / 98.6 | **99.0 / 97.8** | 83 % |
+| v2 held-out (used for error analysis) | 30 / 396 | 59.6 / 92.7 | **96.0 / 94.0** | 60 % |
+| **v3 never used for development** | 30 / 396 | 59.3 / 93.9 | **96.7 / 95.0** | 63 % |
+| v3 hospital documents only | 18 / 216 | 65.3 / 89.9 | **97.2 / 91.6** | 72 % |
+| v3 other documents (bank statements, court judgments) | 12 / 180 | 52.2 / 100 | **96.1 / 99.5** | 50 % |
 
-- **Against people**: on unseen hospital pages RedactAgent removes 98.1 % of the personal data before review;
+- **Against people**: on unseen hospital pages RedactAgent removes 97.2 % of the personal data before review;
   a single human reviewer found 81 % in the study above.
-- **Combination clues**: quasi-identifiers on v3 go from 0 % with rules to 96 % with the full system.
-- **Every layer earns its place** (v3 recall): rules 59.3 % → + language model 94.4 % → + vision model 95.5 % →
+- **Combination clues**: quasi-identifiers on v3 go from 0 % with rules to 88 % with the full system.
+- **Every layer earns its place** (v3 recall): rules 59.3 % → + language model 93.4 % → + vision model 94.2 % →
   + attacking agent 96.7 %.
 - **Real scan quality**: on held-out pages degraded by blur, low resolution, JPEG, skew and fax, recall stays at
   91.9–97.0 %, while rules alone find 54–60 %. Blur and low resolution cost the most
@@ -111,10 +111,25 @@ Recall / precision in %, pixel-level scoring, before human review; a page that f
   [`eval/results_b70/real_layouts_rescored/`](eval/results_b70/real_layouts_rescored/); the answer key for split
   dates was corrected after the run, precision with the original key: 66.3 %).
 
-v3 has been evaluated three times in total, each time once with a configuration fixed on v1/v2 and never for
-tuning: 96.7 / 94.8 (final run 1), 96.2 / 95.0 (run 2), 96.7 / 96.0 (run 3, above). The live run recorded for the
-video gave 97.0 / 95.2. All runs are in [`eval/results_b70/`](eval/results_b70/) and
-[`docs/STAGE2_LOG.md`](docs/STAGE2_LOG.md); the hospital / other split is computed by [`eval/subset.py`](eval/subset.py).
+- **Hospital pages written to test each claim** ([`data/claims_check/`](data/claims_check/)): 28 pages – Taiwan
+  NHI referral and card-application forms, and discharge, outpatient and emergency summaries in Chinese and in
+  English-dominant charts with Chinese names; synthetic patients, 429 personal-data items, 161 clinical items.
+  - Personal data inside sentences: rules 35.8 % → full system **87.4 %**; all items 89.7 % recall, 87.6 % precision.
+  - A phrase that by itself points to one person: **7 of 8** removed (missed: a lifeguard "who saved three
+    children on a typhoon night and was on the news").
+  - Harmless facts that identify together (rare job + small island + distinctive event): **6 of 6** broken in the
+    export; the attacker's risk score is 88 on these pages vs. 50 on the same pages with ordinary facts. On 2 of
+    the 6 ordinary pages a common job and district were redacted as well.
+  - Research extract: 96.9 % of diagnoses, drugs, doses, lab values and ages stay visible; names become role
+    pseudonyms (PERSON / STAFF / RELATIVE), 92 % with the right role. The same person written in Chinese and in
+    English gets two different pseudonyms.
+  - The risk score did not separate the pages with misses here (21 of 28 flagged), so it orders the queue but every
+    page is still approved by a person.
+
+v3 has been evaluated four times in total, never to choose a setting: 96.7 / 94.8 (final run 1), 96.2 / 95.0
+(run 2), 96.7 / 96.0 (run 3) and 96.7 / 95.0 with the final code (above). The live run recorded for the video gave
+97.0 / 95.2. All runs are in [`eval/results_b70/`](eval/results_b70/) and [`docs/STAGE2_LOG.md`](docs/STAGE2_LOG.md);
+the hospital / other split is computed by [`eval/subset.py`](eval/subset.py).
 
 ## 5 · Built on the B70
 
@@ -129,7 +144,7 @@ Xeon host.
 
 | Mode | Pages in flight | Pages / min | Latency p50 / p95 | GPU power | v3 recall / precision |
 |---|---|---|---|---|---|
-| Accuracy (default: greedy + loop guard) | 8 | 21.0 | 15.2 / 39.6 s | 362 W | 96.7 / 96.0 |
+| Accuracy (default: greedy + loop guard) | 8 | 21.0 | 15.2 / 39.6 s | 362 W | 96.7 / 95.0 |
 | Accuracy | 16 | 25.5 | 23.4 / 58.2 s | 347 W | |
 | Accuracy | 32 | 25.9 | 36.0 s (p50) | 337 W | |
 | Throughput (`RA_TEMPERATURE=1.0`) | 8 | 34.7 | 11.6 / 21.2 s | 382 W | 96.0 / 94.5 |
@@ -163,18 +178,19 @@ Every measurement and what it changed: [`docs/STAGE2_LOG.md`](docs/STAGE2_LOG.md
 - **Deploys with one command** on a 2x B70 host (see Quick start below); nothing leaves the machine.
 - **Fits hospital IT**: REST API and a hot folder that releases documents only after a recorded human review
   ([`docs/INTEGRATION.md`](docs/INTEGRATION.md)).
-- **Review triage, measured**: pages with a re-identification risk ≥ 70 or ink the OCR did not read (59 % of the
-  development pages) contain 88 % of the remaining misses ([`eval/triage.py`](eval/triage.py)). The review queue is
-  ordered by this; every page is still reviewed.
+- **Review queue ordered by risk**: pages with a re-identification risk ≥ 70 or ink the OCR did not read (45 % of
+  the development pages) contain 73 % of the remaining misses ([`eval/triage.py`](eval/triage.py)); on the hospital
+  test pages it did not separate the pages with misses. Every page is reviewed by a person, and the attacker's
+  reason for a risky page is shown in the review screen.
 - **Provable redaction**: the redaction is burned into the pixels, so no hidden text can be copied out, and every
   submission, decision and export is chained with SHA-256 hashes, so any later edit to the log is detected.
 - **How it is sold**: an ASUS workstation with two B70 cards and RedactAgent installed, plus yearly model, rule and
   policy-pack updates, through ASUS's existing hospital channel – starting with the 96 medical centres and regional
   hospitals, then 292 district hospitals.
-- **Beyond hospitals**: the same engine has court-filing and public-release policies and already finds 95.0 % of the
+- **Beyond hospitals**: the same engine has court-filing and public-release policies and already finds 96.1 % of the
   personal data on unseen bank statements and court judgments (table above).
 - **Stage I promises, delivered**: up to 25.9 pages / min on the B70 vs. about 2 on the Stage I laptop (13x), and v1
-  recall 98.5 % vs. 97.8 % in Stage I.
+  recall 99.0 % vs. 97.8 % in Stage I.
 
 ## Quick start
 
@@ -202,9 +218,13 @@ python -m redactagent.server        # http://127.0.0.1:8080
 | `data/synthetic` (v1) | development: six document types used while writing prompts and rules | 36 / 582 |
 | `data/synthetic_v2` | held-out: five new document types, unseen quasi-identifiers, half phone photos; used for error analysis | 30 / 396 |
 | `data/synthetic_v3` | final check: v2 document types with a fresh seed, generated before any result was seen | 30 / 396 |
+| `data/claims_check` | hospital pages written to test each claim (prose, identifying phrases and combinations, research policy) | 28 / 429 |
 
 ```bash
 python eval/evaluate.py --workers 8 --data data/synthetic_v3 --out eval/results_b70/v3   # recall / precision, ablations A-D
+python eval/evaluate.py --workers 8 --data data/claims_check/corpus --out eval/results_b70/claims_check/strict
+python eval/evaluate.py --workers 8 --data data/claims_check/corpus --out eval/results_b70/claims_check/research --policy research
+python eval/claims_check_summary.py                                                       # claim-by-claim summary
 python eval/benchmark.py --levels 1,4,8,16 --out eval/results_b70/bench                    # throughput, latency, power
 python -m pytest -q tests                                                                 # unit tests (no models needed)
 ```
@@ -246,4 +266,6 @@ account was randomly generated. No real personal data was used.
 - All evaluation uses synthetic content (held-out, phone photos, degraded scans, real public form layouts); accuracy on real documents has not been measured.
 - Unfamiliar form layouts are clearly harder (73.9 % recall on four public government forms vs. 96.7 % on our own layouts); review stays essential there.
 - Human review stays mandatory: RedactAgent pre-marks, a person approves.
+- The risk score is not a reliable guide to which pages hold the misses on new kinds of pages; it orders the review queue but does not replace reviewing every page.
+- On the hospital test pages, an ordinary job and district were sometimes redacted as an identifying combination, and the same person written in Chinese and in English received two different pseudonyms in research extracts.
 - XPU graph mode could not be used on this software stack (graph capture ran out of resources); all numbers are eager mode.

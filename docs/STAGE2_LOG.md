@@ -349,3 +349,24 @@ whole-date convention of the other corpora and the stored run re-scored (precisi
 General rule changes for the conventions behind the misses (split dates, one-character-per-box fields, ROC slash
 dates, landline formats, institution contact fields) were written and unit-tested, but not evaluated on the B70;
 they live on branch `rules-v1.1` so that `main` stays exactly the system that was evaluated and shown in the video.
+
+## 2026-11-29 / 30 — Hospital claim check, and the quasi-identifier keyword filter removed
+
+**Claim check** (`data/claims_check/`, protocol committed before the run): 28 hospital pages written to test the
+claims that set RedactAgent apart – personal data inside prose, phrases that by themselves point to one person,
+combinations of harmless facts (each combination page paired with an identical page carrying ordinary facts),
+review triage, and the research policy. First run (code 641d547): prose recall 79.9 %, but only 3 of 8 identifying
+phrases and 1 of 6 combinations removed, and triage flagged 24 of 28 pages (no better than chance).
+
+**Cause and change.** Both the language model and the attacker reported most of the missed phrases, and the code
+dropped them: a quasi-identifier was kept only if it contained a word from a keyword list (`UNIQUE_CUE`, added
+2026-11-07 against over-flagging). A keyword list cannot cover how people describe someone, so it was removed
+(e7892d6): the language model decides whether a phrase singles out a person, and the attacker's own confidence
+decides between automatic redaction (high) and a suggestion for the reviewer (medium / low).
+
+**Re-run with the final code** (all on the B70, accuracy mode): v1 99.0 / 97.8, v2 96.0 / 94.0, v3 96.7 / 95.0
+(earlier final run 3: 98.5 / 98.4, 96.7 / 92.9, 96.7 / 96.0, kept in `eval/results_b70/run3/`); claim check 7 of 8
+phrases, 6 of 6 combinations, prose recall 87.4 %, with ordinary facts also redacted on 2 of 6 control pages;
+triage still flagged 21 of 28 pages, so it is reported as a limitation and not refitted. Degraded scans and the
+development-data triage figures were re-run / recomputed with the final code. The deck, README and video report
+the final code.

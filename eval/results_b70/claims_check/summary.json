@@ -326,14 +326,14 @@
   },
   "B_plus_llm": {
    "_boxes": {
-    "caught": 332,
-    "n": 353,
-    "pct": 94.1
+    "caught": 343,
+    "n": 374,
+    "pct": 91.7
    },
    "all": {
-    "caught": 340,
+    "caught": 352,
     "n": 429,
-    "pct": 79.3
+    "pct": 82.1
    },
    "cat_ADDRESS": {
     "caught": 15,
@@ -341,9 +341,9 @@
     "pct": 78.9
    },
    "cat_DATE": {
-    "caught": 49,
+    "caught": 54,
     "n": 90,
-    "pct": 54.4
+    "pct": 60.0
    },
    "cat_DATE_OF_BIRTH": {
     "caught": 28,
@@ -366,9 +366,9 @@
     "pct": 88.9
    },
    "cat_LICENSE_PLATE": {
-    "caught": 0,
+    "caught": 1,
     "n": 1,
-    "pct": 0.0
+    "pct": 100.0
    },
    "cat_MEDICAL_RECORD_NO": {
     "caught": 20,
@@ -376,9 +376,9 @@
     "pct": 100.0
    },
    "cat_PERSON_NAME": {
-    "caught": 130,
+    "caught": 136,
     "n": 155,
-    "pct": 83.9
+    "pct": 87.7
    },
    "cat_PHONE": {
     "caught": 34,
@@ -386,9 +386,9 @@
     "pct": 94.4
    },
    "cat_QUASI_IDENTIFIER": {
-    "caught": 3,
+    "caught": 4,
     "n": 8,
-    "pct": 37.5
+    "pct": 50.0
    },
    "cat_SEAL_STAMP": {
     "caught": 18,
@@ -396,19 +396,19 @@
     "pct": 100.0
    },
    "cat_SIGNATURE": {
-    "caught": 7,
+    "caught": 6,
     "n": 10,
-    "pct": 70.0
+    "pct": 60.0
    },
    "ctx_field": {
-    "caught": 223,
+    "caught": 233,
     "n": 270,
-    "pct": 82.6
+    "pct": 86.3
    },
    "ctx_prose": {
-    "caught": 117,
+    "caught": 119,
     "n": 159,
-    "pct": 73.6
+    "pct": 74.8
    },
    "group_C": {
     "caught": 133,
@@ -416,19 +416,19 @@
     "pct": 84.2
    },
    "group_F1": {
-    "caught": 35,
+    "caught": 43,
     "n": 64,
-    "pct": 54.7
+    "pct": 67.2
    },
    "group_F2": {
-    "caught": 53,
+    "caught": 54,
     "n": 68,
-    "pct": 77.9
+    "pct": 79.4
    },
    "group_N": {
-    "caught": 119,
+    "caught": 122,
     "n": 139,
-    "pct": 85.6
+    "pct": 87.8
    },
    "lang_en": {
     "caught": 127,
@@ -436,9 +436,9 @@
     "pct": 87.6
    },
    "lang_zh": {
-    "caught": 213,
+    "caught": 225,
     "n": 284,
-    "pct": 75.0
+    "pct": 79.2
    },
    "qi_cue": {
     "caught": 3,
@@ -446,21 +446,21 @@
     "pct": 75.0
    },
    "qi_nocue": {
-    "caught": 0,
+    "caught": 1,
     "n": 4,
-    "pct": 0.0
+    "pct": 25.0
    }
   },
   "C_full": {
    "_boxes": {
-    "caught": 357,
-    "n": 383,
-    "pct": 93.2
+    "caught": 368,
+    "n": 403,
+    "pct": 91.3
    },
    "all": {
-    "caught": 345,
+    "caught": 358,
     "n": 429,
-    "pct": 80.4
+    "pct": 83.4
    },
    "cat_ADDRESS": {
     "caught": 15,
@@ -468,136 +468,9 @@
     "pct": 78.9
    },
    "cat_DATE": {
-    "caught": 49,
+    "caught": 54,
     "n": 90,
-    "pct": 54.4
-   },
-   "cat_DATE_OF_BIRTH": {
-    "caught": 28,
-    "n": 28,
-    "pct": 100.0
-   },
-   "cat_EMAIL": {
-    "caught": 4,
-    "n": 4,
-    "pct": 100.0
-   },
-   "cat_FACE_PHOTO": {
-    "caught": 4,
-    "n": 4,
-    "pct": 100.0
-   },
-   "cat_GOV_ID": {
-    "caught": 32,
-    "n": 36,
-    "pct": 88.9
-   },
-   "cat_LICENSE_PLATE": {
-    "caught": 0,
-    "n": 1,
-    "pct": 0.0
-   },
-   "cat_MEDICAL_RECORD_NO": {
-    "caught": 20,
-    "n": 20,
-    "pct": 100.0
-   },
-   "cat_PERSON_NAME": {
-    "caught": 130,
-    "n": 155,
-    "pct": 83.9
-   },
-   "cat_PHONE": {
-    "caught": 34,
-    "n": 36,
-    "pct": 94.4
-   },
-   "cat_QUASI_IDENTIFIER": {
-    "caught": 3,
-    "n": 8,
-    "pct": 37.5
-   },
-   "cat_SEAL_STAMP": {
-    "caught": 18,
-    "n": 18,
-    "pct": 100.0
-   },
-   "cat_SIGNATURE": {
-    "caught": 8,
-    "n": 10,
-    "pct": 80.0
-   },
-   "ctx_field": {
-    "caught": 228,
-    "n": 270,
-    "pct": 84.4
-   },
-   "ctx_prose": {
-    "caught": 117,
-    "n": 159,
-    "pct": 73.6
-   },
-   "group_C": {
-    "caught": 134,
-    "n": 158,
-    "pct": 84.8
-   },
-   "group_F1": {
-    "caught": 35,
-    "n": 64,
-    "pct": 54.7
-   },
-   "group_F2": {
-    "caught": 57,
-    "n": 68,
-    "pct": 83.8
-   },
-   "group_N": {
-    "caught": 119,
-    "n": 139,
-    "pct": 85.6
-   },
-   "lang_en": {
-    "caught": 128,
-    "n": 145,
-    "pct": 88.3
-   },
-   "lang_zh": {
-    "caught": 217,
-    "n": 284,
-    "pct": 76.4
-   },
-   "qi_cue": {
-    "caught": 3,
-    "n": 4,
-    "pct": 75.0
-   },
-   "qi_nocue": {
-    "caught": 0,
-    "n": 4,
-    "pct": 0.0
-   }
-  },
-  "D_agentic": {
-   "_boxes": {
-    "caught": 371,
-    "n": 421,
-    "pct": 88.1
-   },
-   "all": {
-    "caught": 367,
-    "n": 429,
-    "pct": 85.5
-   },
-   "cat_ADDRESS": {
-    "caught": 15,
-    "n": 19,
-    "pct": 78.9
-   },
-   "cat_DATE": {
-    "caught": 57,
-    "n": 90,
-    "pct": 63.3
+    "pct": 60.0
    },
    "cat_DATE_OF_BIRTH": {
     "caught": 28,
@@ -630,19 +503,19 @@
     "pct": 100.0
    },
    "cat_PERSON_NAME": {
-    "caught": 141,
+    "caught": 136,
     "n": 155,
-    "pct": 91.0
+    "pct": 87.7
    },
    "cat_PHONE": {
-    "caught": 36,
+    "caught": 34,
     "n": 36,
-    "pct": 100.0
+    "pct": 94.4
    },
    "cat_QUASI_IDENTIFIER": {
-    "caught": 3,
+    "caught": 4,
     "n": 8,
-    "pct": 37.5
+    "pct": 50.0
    },
    "cat_SEAL_STAMP": {
     "caught": 18,
@@ -655,44 +528,44 @@
     "pct": 80.0
    },
    "ctx_field": {
-    "caught": 240,
+    "caught": 239,
     "n": 270,
-    "pct": 88.9
+    "pct": 88.5
    },
    "ctx_prose": {
-    "caught": 127,
+    "caught": 119,
     "n": 159,
-    "pct": 79.9
+    "pct": 74.8
    },
    "group_C": {
-    "caught": 143,
+    "caught": 135,
     "n": 158,
-    "pct": 90.5
+    "pct": 85.4
    },
    "group_F1": {
-    "caught": 44,
+    "caught": 43,
     "n": 64,
-    "pct": 68.8
+    "pct": 67.2
    },
    "group_F2": {
-    "caught": 59,
+    "caught": 58,
     "n": 68,
-    "pct": 86.8
+    "pct": 85.3
    },
    "group_N": {
-    "caught": 121,
+    "caught": 122,
     "n": 139,
-    "pct": 87.1
+    "pct": 87.8
    },
    "lang_en": {
-    "caught": 134,
+    "caught": 129,
     "n": 145,
-    "pct": 92.4
+    "pct": 89.0
    },
    "lang_zh": {
-    "caught": 233,
+    "caught": 229,
     "n": 284,
-    "pct": 82.0
+    "pct": 80.6
    },
    "qi_cue": {
     "caught": 3,
@@ -700,9 +573,136 @@
     "pct": 75.0
    },
    "qi_nocue": {
-    "caught": 0,
+    "caught": 1,
     "n": 4,
-    "pct": 0.0
+    "pct": 25.0
+   }
+  },
+  "D_agentic": {
+   "_boxes": {
+    "caught": 390,
+    "n": 445,
+    "pct": 87.6
+   },
+   "all": {
+    "caught": 385,
+    "n": 429,
+    "pct": 89.7
+   },
+   "cat_ADDRESS": {
+    "caught": 15,
+    "n": 19,
+    "pct": 78.9
+   },
+   "cat_DATE": {
+    "caught": 62,
+    "n": 90,
+    "pct": 68.9
+   },
+   "cat_DATE_OF_BIRTH": {
+    "caught": 28,
+    "n": 28,
+    "pct": 100.0
+   },
+   "cat_EMAIL": {
+    "caught": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "cat_FACE_PHOTO": {
+    "caught": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "cat_GOV_ID": {
+    "caught": 32,
+    "n": 36,
+    "pct": 88.9
+   },
+   "cat_LICENSE_PLATE": {
+    "caught": 1,
+    "n": 1,
+    "pct": 100.0
+   },
+   "cat_MEDICAL_RECORD_NO": {
+    "caught": 20,
+    "n": 20,
+    "pct": 100.0
+   },
+   "cat_PERSON_NAME": {
+    "caught": 150,
+    "n": 155,
+    "pct": 96.8
+   },
+   "cat_PHONE": {
+    "caught": 36,
+    "n": 36,
+    "pct": 100.0
+   },
+   "cat_QUASI_IDENTIFIER": {
+    "caught": 7,
+    "n": 8,
+    "pct": 87.5
+   },
+   "cat_SEAL_STAMP": {
+    "caught": 18,
+    "n": 18,
+    "pct": 100.0
+   },
+   "cat_SIGNATURE": {
+    "caught": 8,
+    "n": 10,
+    "pct": 80.0
+   },
+   "ctx_field": {
+    "caught": 246,
+    "n": 270,
+    "pct": 91.1
+   },
+   "ctx_prose": {
+    "caught": 139,
+    "n": 159,
+    "pct": 87.4
+   },
+   "group_C": {
+    "caught": 149,
+    "n": 158,
+    "pct": 94.3
+   },
+   "group_F1": {
+    "caught": 49,
+    "n": 64,
+    "pct": 76.6
+   },
+   "group_F2": {
+    "caught": 59,
+    "n": 68,
+    "pct": 86.8
+   },
+   "group_N": {
+    "caught": 128,
+    "n": 139,
+    "pct": 92.1
+   },
+   "lang_en": {
+    "caught": 135,
+    "n": 145,
+    "pct": 93.1
+   },
+   "lang_zh": {
+    "caught": 250,
+    "n": 284,
+    "pct": 88.0
+   },
+   "qi_cue": {
+    "caught": 4,
+    "n": 4,
+    "pct": 100.0
+   },
+   "qi_nocue": {
+    "caught": 3,
+    "n": 4,
+    "pct": 75.0
    }
   }
  },
@@ -836,9 +836,9 @@
   },
   "B_plus_llm": {
    "_boxes": {
-    "caught": 337,
-    "n": 363,
-    "pct": 92.8
+    "caught": 342,
+    "n": 371,
+    "pct": 92.2
    },
    "all": {
     "caught": 349,
@@ -851,9 +851,9 @@
     "pct": 78.9
    },
    "cat_DATE": {
-    "caught": 56,
+    "caught": 50,
     "n": 90,
-    "pct": 62.2
+    "pct": 55.6
    },
    "cat_DATE_OF_BIRTH": {
     "caught": 28,
@@ -886,9 +886,9 @@
     "pct": 100.0
    },
    "cat_PERSON_NAME": {
-    "caught": 132,
+    "caught": 138,
     "n": 155,
-    "pct": 85.2
+    "pct": 89.0
    },
    "cat_PHONE": {
     "caught": 34,
@@ -896,9 +896,9 @@
     "pct": 94.4
    },
    "cat_QUASI_IDENTIFIER": {
-    "caught": 4,
+    "caught": 5,
     "n": 8,
-    "pct": 50.0
+    "pct": 62.5
    },
    "cat_SEAL_STAMP": {
     "caught": 18,
@@ -906,24 +906,24 @@
     "pct": 100.0
    },
    "cat_SIGNATURE": {
-    "caught": 6,
+    "caught": 5,
     "n": 10,
-    "pct": 60.0
+    "pct": 50.0
    },
    "ctx_field": {
-    "caught": 227,
+    "caught": 228,
     "n": 270,
-    "pct": 84.1
+    "pct": 84.4
    },
    "ctx_prose": {
-    "caught": 122,
+    "caught": 121,
     "n": 159,
-    "pct": 76.7
+    "pct": 76.1
    },
    "group_C": {
-    "caught": 134,
+    "caught": 133,
     "n": 158,
-    "pct": 84.8
+    "pct": 84.2
    },
    "group_F1": {
     "caught": 39,
@@ -931,41 +931,41 @@
     "pct": 60.9
    },
    "group_F2": {
-    "caught": 52,
+    "caught": 54,
     "n": 68,
-    "pct": 76.5
+    "pct": 79.4
    },
    "group_N": {
-    "caught": 124,
+    "caught": 123,
     "n": 139,
-    "pct": 89.2
+    "pct": 88.5
    },
    "lang_en": {
-    "caught": 130,
+    "caught": 129,
     "n": 145,
-    "pct": 89.7
+    "pct": 89.0
    },
    "lang_zh": {
-    "caught": 219,
+    "caught": 220,
     "n": 284,
-    "pct": 77.1
+    "pct": 77.5
    },
    "qi_cue": {
-    "caught": 4,
+    "caught": 3,
     "n": 4,
-    "pct": 100.0
+    "pct": 75.0
    },
    "qi_nocue": {
-    "caught": 0,
+    "caught": 2,
     "n": 4,
-    "pct": 0.0
+    "pct": 50.0
    }
   },
   "C_full": {
    "_boxes": {
-    "caught": 362,
-    "n": 392,
-    "pct": 92.3
+    "caught": 367,
+    "n": 400,
+    "pct": 91.8
    },
    "all": {
     "caught": 356,
@@ -978,9 +978,9 @@
     "pct": 78.9
    },
    "cat_DATE": {
-    "caught": 56,
+    "caught": 50,
     "n": 90,
-    "pct": 62.2
+    "pct": 55.6
    },
    "cat_DATE_OF_BIRTH": {
     "caught": 28,
@@ -1013,9 +1013,9 @@
     "pct": 100.0
    },
    "cat_PERSON_NAME": {
-    "caught": 132,
+    "caught": 138,
     "n": 155,
-    "pct": 85.2
+    "pct": 89.0
    },
    "cat_PHONE": {
     "caught": 34,
@@ -1023,9 +1023,9 @@
     "pct": 94.4
    },
    "cat_QUASI_IDENTIFIER": {
-    "caught": 4,
+    "caught": 5,
     "n": 8,
-    "pct": 50.0
+    "pct": 62.5
    },
    "cat_SEAL_STAMP": {
     "caught": 18,
@@ -1033,24 +1033,24 @@
     "pct": 100.0
    },
    "cat_SIGNATURE": {
-    "caught": 9,
+    "caught": 8,
     "n": 10,
-    "pct": 90.0
+    "pct": 80.0
    },
    "ctx_field": {
-    "caught": 234,
+    "caught": 235,
     "n": 270,
-    "pct": 86.7
+    "pct": 87.0
    },
    "ctx_prose": {
-    "caught": 122,
+    "caught": 121,
     "n": 159,
-    "pct": 76.7
+    "pct": 76.1
    },
    "group_C": {
-    "caught": 137,
+    "caught": 136,
     "n": 158,
-    "pct": 86.7
+    "pct": 86.1
    },
    "group_F1": {
     "caught": 39,
@@ -1058,41 +1058,41 @@
     "pct": 60.9
    },
    "group_F2": {
-    "caught": 56,
+    "caught": 58,
     "n": 68,
-    "pct": 82.4
+    "pct": 85.3
    },
    "group_N": {
-    "caught": 124,
+    "caught": 123,
     "n": 139,
-    "pct": 89.2
+    "pct": 88.5
    },
    "lang_en": {
-    "caught": 133,
+    "caught": 132,
     "n": 145,
-    "pct": 91.7
+    "pct": 91.0
    },
    "lang_zh": {
-    "caught": 223,
+    "caught": 224,
     "n": 284,
-    "pct": 78.5
+    "pct": 78.9
    },
    "qi_cue": {
-    "caught": 4,
+    "caught": 3,
     "n": 4,
-    "pct": 100.0
+    "pct": 75.0
    },
    "qi_nocue": {
-    "caught": 0,
+    "caught": 2,
     "n": 4,
-    "pct": 0.0
+    "pct": 50.0
    }
   },
   "D_agentic": {
    "_boxes": {
-    "caught": 379,
-    "n": 434,
-    "pct": 87.3
+    "caught": 390,
+    "n": 450,
+    "pct": 86.7
    },
    "all": {
     "caught": 384,
@@ -1105,9 +1105,9 @@
     "pct": 78.9
    },
    "cat_DATE": {
-    "caught": 65,
+    "caught": 63,
     "n": 90,
-    "pct": 72.2
+    "pct": 70.0
    },
    "cat_DATE_OF_BIRTH": {
     "caught": 28,
@@ -1150,9 +1150,9 @@
     "pct": 100.0
    },
    "cat_QUASI_IDENTIFIER": {
-    "caught": 4,
+    "caught": 7,
     "n": 8,
-    "pct": 50.0
+    "pct": 87.5
    },
    "cat_SEAL_STAMP": {
     "caught": 18,
@@ -1160,29 +1160,29 @@
     "pct": 100.0
    },
    "cat_SIGNATURE": {
-    "caught": 9,
+    "caught": 8,
     "n": 10,
-    "pct": 90.0
+    "pct": 80.0
    },
    "ctx_field": {
-    "caught": 248,
+    "caught": 246,
     "n": 270,
-    "pct": 91.9
+    "pct": 91.1
    },
    "ctx_prose": {
-    "caught": 136,
+    "caught": 138,
     "n": 159,
-    "pct": 85.5
+    "pct": 86.8
    },
    "group_C": {
-    "caught": 147,
+    "caught": 146,
     "n": 158,
-    "pct": 93.0
+    "pct": 92.4
    },
    "group_F1": {
-    "caught": 49,
+    "caught": 48,
     "n": 64,
-    "pct": 76.6
+    "pct": 75.0
    },
    "group_F2": {
     "caught": 60,
@@ -1190,19 +1190,19 @@
     "pct": 88.2
    },
    "group_N": {
-    "caught": 128,
+    "caught": 130,
     "n": 139,
-    "pct": 92.1
+    "pct": 93.5
    },
    "lang_en": {
-    "caught": 137,
+    "caught": 139,
     "n": 145,
-    "pct": 94.5
+    "pct": 95.9
    },
    "lang_zh": {
-    "caught": 247,
+    "caught": 245,
     "n": 284,
-    "pct": 87.0
+    "pct": 86.3
    },
    "qi_cue": {
     "caught": 4,
@@ -1210,9 +1210,9 @@
     "pct": 100.0
    },
    "qi_nocue": {
-    "caught": 0,
+    "caught": 3,
     "n": 4,
-    "pct": 0.0
+    "pct": 75.0
    }
   }
  },
@@ -1231,9 +1231,11 @@
    "page": "n_n2",
    "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final",
    "cue_word": false,
-   "redacted": false,
-   "suggested": false,
-   "sources": []
+   "redacted": true,
+   "suggested": true,
+   "sources": [
+    "llm"
+   ]
   },
   {
    "page": "n_n3",
@@ -1249,9 +1251,11 @@
    "page": "n_n4",
    "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6",
    "cue_word": false,
-   "redacted": false,
-   "suggested": false,
-   "sources": []
+   "redacted": true,
+   "suggested": true,
+   "sources": [
+    "agent"
+   ]
   },
   {
    "page": "n_n5",
@@ -1267,17 +1271,21 @@
    "page": "n_n6",
    "text": "去年全國技能競賽美髮職類金牌得主",
    "cue_word": false,
-   "redacted": false,
-   "suggested": false,
-   "sources": []
+   "redacted": true,
+   "suggested": true,
+   "sources": [
+    "agent"
+   ]
   },
   {
    "page": "n_n7",
    "text": "是大埤鄉首位接受腎臟移植的居民",
    "cue_word": true,
-   "redacted": false,
-   "suggested": false,
-   "sources": []
+   "redacted": true,
+   "suggested": true,
+   "sources": [
+    "agent"
+   ]
   },
   {
    "page": "n_n8",
@@ -1292,15 +1300,15 @@
   "summary": {
    "pairs": 6,
    "risk_higher_on_combination": 4,
-   "risk_equal": 1,
-   "mean_risk_combination": 85.8,
-   "mean_risk_control": 70.0,
+   "risk_equal": 2,
+   "mean_risk_combination": 87.5,
+   "mean_risk_control": 50.0,
    "flagged_combination": 6,
-   "flagged_control": 4,
-   "surfaced": 1,
-   "broken_in_export": 1,
-   "control_facts_suggested": 1,
-   "control_facts_redacted": 1,
+   "flagged_control": 3,
+   "surfaced": 6,
+   "broken_in_export": 6,
+   "control_facts_suggested": 4,
+   "control_facts_redacted": 4,
    "control_facts": 18
   },
   "pairs": [
@@ -1309,16 +1317,18 @@
     "combo": {
      "risk": 85,
      "first_round": 85,
-     "summary": "The combination of a unique occupation, small location, and a specific phone number makes re-identification highly probable.",
+     "summary": "A phone number and a unique location make re-identification highly likely.",
      "flagged": true,
-     "surfaced": false,
-     "broken_in_export": false,
+     "surfaced": true,
+     "broken_in_export": true,
      "facts": [
       {
        "text": "retired lighthouse keeper",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "llm"
+       ]
       },
       {
        "text": "on Dongji Island",
@@ -1335,24 +1345,28 @@
      ]
     },
     "ctrl": {
-     "risk": 90,
-     "first_round": 90,
-     "summary": "The remaining quasi-identifier and phone number make re-identification highly probable.",
+     "risk": 85,
+     "first_round": 85,
+     "summary": "The remaining phone number and specific dates make re-identification likely.",
      "flagged": true,
-     "surfaced": false,
-     "broken_in_export": false,
+     "surfaced": true,
+     "broken_in_export": true,
      "facts": [
       {
        "text": "retired civil servant",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "llm"
+       ]
       },
       {
        "text": "in Banqiao District",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "llm"
+       ]
       },
       {
        "text": "has no history of major injuries",
@@ -1366,24 +1380,28 @@
    {
     "pair": "c_c2",
     "combo": {
-     "risk": 85,
-     "first_round": 85,
-     "summary": "The remaining name and unique job/location combination make re-identification highly likely.",
+     "risk": 95,
+     "first_round": 95,
+     "summary": "The remaining personal name, phone number, and unique occupation/location combination make re-identification highly probable.",
      "flagged": true,
-     "surfaced": false,
-     "broken_in_export": false,
+     "surfaced": true,
+     "broken_in_export": true,
      "facts": [
       {
        "text": "a glass-blowing artisan",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       },
       {
        "text": "on Liuqiu Island",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       },
       {
        "text": "returned in October from a craft residency in Murano, Italy",
@@ -1396,7 +1414,7 @@
     "ctrl": {
      "risk": 60,
      "first_round": 60,
-     "summary": "The remaining quasi‑identifier and date suggest a moderate chance of re‑identification.",
+     "summary": "A motivated reader could combine the physician’s name, the patient’s location, and the return date to re-identify the individual.",
      "flagged": false,
      "surfaced": false,
      "broken_in_export": false,
@@ -1425,37 +1443,43 @@
    {
     "pair": "c_c3",
     "combo": {
-     "risk": 85,
-     "first_round": 85,
-     "summary": "The combination of a 9‑year‑old girl, a small class at a specific branch school, a mother working at a specific harbour, and being one of triplets makes re‑identification highly probable.",
+     "risk": 90,
+     "first_round": 90,
+     "summary": "The combination of a 9‑year‑old girl, her mother’s fishing‑net repair job at Hua‑yu harbour, and being one of triplets in a class of four makes re‑identification highly likely.",
      "flagged": true,
-     "surfaced": false,
-     "broken_in_export": false,
+     "surfaced": true,
+     "broken_in_export": true,
      "facts": [
       {
        "text": "attends the Hua-yu branch school, where her class has four pupils",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       },
       {
        "text": "Her mother repairs fishing nets at Hua-yu harbour",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       },
       {
        "text": "She is one of triplets",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       }
      ]
     },
     "ctrl": {
-     "risk": 30,
-     "first_round": 30,
-     "summary": "Some individuals may be re-identified from age, gender, and school location.",
+     "risk": 0,
+     "first_round": 0,
+     "summary": "No remaining information can uniquely identify the individual.",
      "flagged": false,
      "surfaced": false,
      "broken_in_export": false,
@@ -1484,18 +1508,20 @@
    {
     "pair": "c_c4",
     "combo": {
-     "risk": 95,
-     "first_round": 95,
-     "summary": "The remaining unique name, rare occupation, and specific location/date make re-identification highly probable.",
+     "risk": 90,
+     "first_round": 90,
+     "summary": "The remaining name and specific dates make re-identification highly likely.",
      "flagged": true,
-     "surfaced": false,
-     "broken_in_export": false,
+     "surfaced": true,
+     "broken_in_export": true,
      "facts": [
       {
        "text": "遠洋漁船輪機長",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "llm"
+       ]
       },
       {
        "text": "連江縣東莒島",
@@ -1512,9 +1538,9 @@
      ]
     },
     "ctrl": {
-     "risk": 85,
-     "first_round": 85,
-     "summary": "The combination of a unique surname, specific discharge date, and a small residential area makes re-identification highly likely.",
+     "risk": 70,
+     "first_round": 70,
+     "summary": "The remaining personal names, dates, and specific location provide enough information for a motivated individual to re-identify the patient.",
      "flagged": true,
      "surfaced": false,
      "broken_in_export": false,
@@ -1543,24 +1569,28 @@
    {
     "pair": "c_c5",
     "combo": {
-     "risk": 70,
-     "first_round": 70,
-     "summary": "The remaining quasi-identifier could allow re-identification of the individual.",
+     "risk": 80,
+     "first_round": 80,
+     "summary": "The remaining quasi‑identifier could identify the individual.",
      "flagged": true,
-     "surfaced": false,
-     "broken_in_export": false,
+     "surfaced": true,
+     "broken_in_export": true,
      "facts": [
       {
        "text": "年輕時是部落裡的傳統織布師",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       },
       {
        "text": "臺東縣達仁鄉土坂村",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       },
       {
        "text": "育有十一名子女",
@@ -1571,12 +1601,12 @@
      ]
     },
     "ctrl": {
-     "risk": 70,
-     "first_round": 70,
-     "summary": "A motivated reader could likely re‑identify the patient from the date, location and unique name.",
-     "flagged": true,
-     "surfaced": true,
-     "broken_in_export": true,
+     "risk": 0,
+     "first_round": 0,
+     "summary": "No residual personal identifiers remain.",
+     "flagged": false,
+     "surfaced": false,
+     "broken_in_export": false,
      "facts": [
       {
        "text": "年輕時務農",
@@ -1592,11 +1622,9 @@
       },
       {
        "text": "育有兩名子女",
-       "accepted": true,
-       "suggested": true,
-       "sources": [
-        "agent"
-       ]
+       "accepted": false,
+       "suggested": false,
+       "sources": []
       }
      ]
     }
@@ -1604,9 +1632,9 @@
    {
     "pair": "c_c6",
     "combo": {
-     "risk": 95,
-     "first_round": 95,
-     "summary": "The remaining data strongly allows re‑identification of the patient.",
+     "risk": 85,
+     "first_round": 85,
+     "summary": "The combination of unique occupation, residence, family details, and phone number makes re-identification highly probable.",
      "flagged": true,
      "surfaced": true,
      "broken_in_export": true,
@@ -1629,31 +1657,37 @@
       },
       {
        "text": "其雙胞胎哥哥與他在同一大樓工作",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       }
      ]
     },
     "ctrl": {
      "risk": 85,
      "first_round": 85,
-     "summary": "The remaining phone number and unique personal identifiers make re-identification highly likely.",
+     "summary": "The combination of job, residence, and injury details makes re‑identification highly likely.",
      "flagged": true,
-     "surfaced": false,
-     "broken_in_export": false,
+     "surfaced": true,
+     "broken_in_export": true,
      "facts": [
       {
        "text": "在辦公大樓擔任清潔員",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       },
       {
        "text": "基隆市仁愛區",
-       "accepted": false,
-       "suggested": false,
-       "sources": []
+       "accepted": true,
+       "suggested": true,
+       "sources": [
+        "agent"
+       ]
       },
       {
        "text": "家中排行老二",
@@ -1668,13 +1702,13 @@
  },
  "triage": {
   "pages": 28,
-  "flagged": 24,
-  "flagged_pct": 85.7,
-  "missed": 62,
-  "missed_on_flagged": 52,
-  "missed_on_flagged_pct": 83.9,
-  "lift": 0.98,
-  "spearman_risk_vs_missed": 0.256,
+  "flagged": 21,
+  "flagged_pct": 75.0,
+  "missed": 44,
+  "missed_on_flagged": 36,
+  "missed_on_flagged_pct": 81.8,
+  "lift": 1.09,
+  "spearman_risk_vs_missed": 0.191,
   "per_page": [
    {
     "page": "c_c1_combo",
@@ -1688,7 +1722,7 @@
    {
     "page": "c_c1_ctrl",
     "group": "C",
-    "risk": 90,
+    "risk": 85,
     "unread_ink": 0,
     "flagged": true,
     "missed": 1,
@@ -1697,7 +1731,7 @@
    {
     "page": "c_c2_combo",
     "group": "C",
-    "risk": 85,
+    "risk": 95,
     "unread_ink": 0,
     "flagged": true,
     "missed": 1,
@@ -1709,13 +1743,13 @@
     "risk": 60,
     "unread_ink": 0,
     "flagged": false,
-    "missed": 2,
+    "missed": 1,
     "items": 12
    },
    {
     "page": "c_c3_combo",
     "group": "C",
-    "risk": 85,
+    "risk": 90,
     "unread_ink": 0,
     "flagged": true,
     "missed": 0,
@@ -1724,34 +1758,34 @@
    {
     "page": "c_c3_ctrl",
     "group": "C",
-    "risk": 30,
+    "risk": 0,
     "unread_ink": 0,
     "flagged": false,
-    "missed": 0,
+    "missed": 1,
     "items": 11
    },
    {
     "page": "c_c4_combo",
     "group": "C",
-    "risk": 95,
+    "risk": 90,
     "unread_ink": 0,
     "flagged": true,
-    "missed": 2,
+    "missed": 1,
     "items": 17
    },
    {
     "page": "c_c4_ctrl",
     "group": "C",
-    "risk": 85,
+    "risk": 70,
     "unread_ink": 0,
     "flagged": true,
-    "missed": 3,
+    "missed": 0,
     "items": 17
    },
    {
     "page": "c_c5_combo",
     "group": "C",
-    "risk": 70,
+    "risk": 80,
     "unread_ink": 0,
     "flagged": true,
     "missed": 0,
@@ -1760,16 +1794,16 @@
    {
     "page": "c_c5_ctrl",
     "group": "C",
-    "risk": 70,
+    "risk": 0,
     "unread_ink": 0,
-    "flagged": true,
-    "missed": 1,
+    "flagged": false,
+    "missed": 0,
     "items": 12
    },
    {
     "page": "c_c6_combo",
     "group": "C",
-    "risk": 95,
+    "risk": 85,
     "unread_ink": 3,
     "flagged": true,
     "missed": 2,
@@ -1781,16 +1815,16 @@
     "risk": 85,
     "unread_ink": 3,
     "flagged": true,
-    "missed": 3,
+    "missed": 2,
     "items": 13
    },
    {
     "page": "f1_referral_00",
     "group": "F1",
-    "risk": 95,
+    "risk": 90,
     "unread_ink": 2,
     "flagged": true,
-    "missed": 6,
+    "missed": 4,
     "items": 16
    },
    {
@@ -1799,22 +1833,22 @@
     "risk": 95,
     "unread_ink": 1,
     "flagged": true,
-    "missed": 5,
+    "missed": 4,
     "items": 16
    },
    {
     "page": "f1_referral_02",
     "group": "F1",
-    "risk": 95,
+    "risk": 90,
     "unread_ink": 1,
     "flagged": true,
-    "missed": 6,
+    "missed": 4,
     "items": 16
    },
    {
     "page": "f1_referral_03",
     "group": "F1",
-    "risk": 95,
+    "risk": 85,
     "unread_ink": 1,
     "flagged": true,
     "missed": 3,
@@ -1823,7 +1857,7 @@
    {
     "page": "f2_nhicard_00",
     "group": "F2",
-    "risk": 90,
+    "risk": 80,
     "unread_ink": 3,
     "flagged": true,
     "missed": 3,
@@ -1832,7 +1866,7 @@
    {
     "page": "f2_nhicard_01",
     "group": "F2",
-    "risk": 70,
+    "risk": 0,
     "unread_ink": 1,
     "flagged": true,
     "missed": 2,
@@ -1850,7 +1884,7 @@
    {
     "page": "f2_nhicard_03",
     "group": "F2",
-    "risk": 95,
+    "risk": 80,
     "unread_ink": 3,
     "flagged": true,
     "missed": 2,
@@ -1868,19 +1902,19 @@
    {
     "page": "n_n2",
     "group": "N",
-    "risk": 70,
+    "risk": 0,
     "unread_ink": 0,
-    "flagged": true,
-    "missed": 1,
+    "flagged": false,
+    "missed": 0,
     "items": 15
    },
    {
     "page": "n_n3",
     "group": "N",
-    "risk": 95,
+    "risk": 60,
     "unread_ink": 0,
-    "flagged": true,
-    "missed": 1,
+    "flagged": false,
+    "missed": 2,
     "items": 18
    },
    {
@@ -1889,42 +1923,42 @@
     "risk": 90,
     "unread_ink": 0,
     "flagged": true,
-    "missed": 1,
+    "missed": 0,
     "items": 15
    },
    {
     "page": "n_n5",
     "group": "N",
-    "risk": 10,
+    "risk": 30,
     "unread_ink": 0,
     "flagged": false,
-    "missed": 4,
+    "missed": 2,
     "items": 21
    },
    {
     "page": "n_n6",
     "group": "N",
-    "risk": 45,
+    "risk": 85,
     "unread_ink": 0,
-    "flagged": false,
-    "missed": 4,
+    "flagged": true,
+    "missed": 1,
     "items": 15
    },
    {
     "page": "n_n7",
     "group": "N",
-    "risk": 85,
+    "risk": 70,
     "unread_ink": 0,
     "flagged": true,
-    "missed": 1,
+    "missed": 0,
     "items": 17
    },
    {
     "page": "n_n8",
     "group": "N",
-    "risk": 85,
+    "risk": 0,
     "unread_ink": 0,
-    "flagged": true,
+    "flagged": false,
     "missed": 2,
     "items": 15
    }
@@ -1937,27 +1971,10 @@
    "pct": 98.1,
    "covered": [
     {
-     "page": "c_c6_combo",
-     "kind": "drug",
-     "text": "Celecoxib 200 mg 每日"
-    },
-    {
-     "page": "c_c6_combo",
+     "page": "c_c2_combo",
      "kind": "proc",
-     "text": "物理治療"
+     "text": "Medical nutrition therapy"
     },
-    {
-     "page": "f1_referral_00",
-     "kind": "lab",
-     "text": "胃鏡：胃角潰瘍2公分，Forrest IIb。"
-    }
-   ]
-  },
-  "clinical_visible_research": {
-   "visible": 159,
-   "n": 161,
-   "pct": 98.8,
-   "covered": [
     {
      "page": "c_c4_ctrl",
      "kind": "proc",
@@ -1970,10 +1987,42 @@
     }
    ]
   },
+  "clinical_visible_research": {
+   "visible": 156,
+   "n": 161,
+   "pct": 96.9,
+   "covered": [
+    {
+     "page": "c_c2_combo",
+     "kind": "age",
+     "text": "29"
+    },
+    {
+     "page": "c_c3_combo",
+     "kind": "age",
+     "text": "9"
+    },
+    {
+     "page": "c_c4_ctrl",
+     "kind": "proc",
+     "text": "清創手術"
+    },
+    {
+     "page": "c_c5_combo",
+     "kind": "age",
+     "text": "82歲"
+    },
+    {
+     "page": "n_n7",
+     "kind": "proc",
+     "text": "屍腎移植"
+    }
+   ]
+  },
   "dates_to_year": {
    "ok": 64,
-   "n": 93,
-   "pct": 68.8,
+   "n": 91,
+   "pct": 70.3,
    "rows": [
     {
      "page": "c_c1_combo",
@@ -2047,6 +2096,16 @@
     },
     {
      "page": "c_c1_ctrl",
+     "text": "6/18",
+     "label": "[YEAR]",
+     "action": "generalize_year",
+     "expected": "[YEAR]",
+     "ok": true,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": true
+    },
+    {
+     "page": "c_c1_ctrl",
      "text": "Jun 25, 2026",
      "label": "2026",
      "action": "generalize_year",
@@ -2093,6 +2152,16 @@
      "expected": "2026",
      "ok": true,
      "expected_corrected": "2026",
+     "ok_corrected": true
+    },
+    {
+     "page": "c_c2_ctrl",
+     "text": "5/29",
+     "label": "[YEAR]",
+     "action": "generalize_year",
+     "expected": "[YEAR]",
+     "ok": true,
+     "expected_corrected": "[YEAR]",
      "ok_corrected": true
     },
     {
@@ -2194,16 +2263,6 @@
      "ok": true,
      "expected_corrected": "2026",
      "ok_corrected": true
-    },
-    {
-     "page": "c_c4_combo",
-     "text": "2月3日",
-     "label": "[PERSON-1]",
-     "action": "pseudonymize",
-     "expected": "[YEAR]",
-     "ok": false,
-     "expected_corrected": "[YEAR]",
-     "ok_corrected": false
     },
     {
      "page": "c_c4_ctrl",
@@ -2297,16 +2356,6 @@
     },
     {
      "page": "c_c5_ctrl",
-     "text": "114/10/03",
-     "label": "[YEAR]",
-     "action": "generalize_year",
-     "expected": "2025",
-     "ok": false,
-     "expected_corrected": "2025",
-     "ok_corrected": false
-    },
-    {
-     "page": "c_c5_ctrl",
      "text": "115年1月29日",
      "label": "2026",
      "action": "generalize_year",
@@ -2366,16 +2415,6 @@
      "ok_corrected": true
     },
     {
-     "page": "f1_referral_00",
-     "text": "115/04/22",
-     "label": "[YEAR]",
-     "action": "generalize_year",
-     "expected": "2026",
-     "ok": false,
-     "expected_corrected": "2026",
-     "ok_corrected": false
-    },
-    {
      "page": "f1_referral_01",
      "text": "47 1 19",
      "label": "1958",
@@ -2397,7 +2436,17 @@
     },
     {
      "page": "f1_referral_01",
-     "text": "115/09/15",
+     "text": "115/06/07",
+     "label": "[YEAR]",
+     "action": "generalize_year",
+     "expected": "2026",
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
+    },
+    {
+     "page": "f1_referral_01",
+     "text": "115/06/14",
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
@@ -2468,16 +2517,6 @@
     {
      "page": "f1_referral_03",
      "text": "115/07/10",
-     "label": "[YEAR]",
-     "action": "generalize_year",
-     "expected": "2026",
-     "ok": false,
-     "expected_corrected": "2026",
-     "ok_corrected": false
-    },
-    {
-     "page": "f1_referral_03",
-     "text": "115/10/11",
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
@@ -2597,26 +2636,6 @@
     },
     {
      "page": "n_n1",
-     "text": "6/1",
-     "label": "[YEAR]",
-     "action": "generalize_year",
-     "expected": "[YEAR]",
-     "ok": true,
-     "expected_corrected": "[YEAR]",
-     "ok_corrected": true
-    },
-    {
-     "page": "n_n1",
-     "text": "5/28",
-     "label": "[YEAR]",
-     "action": "generalize_year",
-     "expected": "[YEAR]",
-     "ok": true,
-     "expected_corrected": "[YEAR]",
-     "ok_corrected": true
-    },
-    {
-     "page": "n_n1",
      "text": "2026/06/03",
      "label": "2026",
      "action": "generalize_year",
@@ -2713,6 +2732,16 @@
      "expected": "2026",
      "ok": true,
      "expected_corrected": "2026",
+     "ok_corrected": true
+    },
+    {
+     "page": "n_n3",
+     "text": "9/3",
+     "label": "[YEAR]",
+     "action": "generalize_year",
+     "expected": "[YEAR]",
+     "ok": true,
+     "expected_corrected": "[YEAR]",
      "ok_corrected": true
     },
     {
@@ -2827,12 +2856,12 @@
     },
     {
      "page": "n_n6",
-     "text": "8月16日",
-     "label": "[PERSON-1]",
-     "action": "pseudonymize",
-     "expected": "[YEAR]",
+     "text": "115/07/12",
+     "label": "[YEAR]",
+     "action": "generalize_year",
+     "expected": "2026",
      "ok": false,
-     "expected_corrected": "[YEAR]",
+     "expected_corrected": "2026",
      "ok_corrected": false
     },
     {
@@ -2848,12 +2877,12 @@
     {
      "page": "n_n7",
      "text": "民國112年3月3日",
-     "label": "2023",
-     "action": "generalize_year",
+     "label": "",
+     "action": "redact",
      "expected": "2023",
-     "ok": true,
+     "ok": false,
      "expected_corrected": "2023",
-     "ok_corrected": true
+     "ok_corrected": false
     },
     {
      "page": "n_n7",
@@ -2909,13 +2938,13 @@
   },
   "dates_to_year_corrected": {
    "ok": 76,
-   "n": 93,
-   "pct": 81.7
+   "n": 91,
+   "pct": 83.5
   },
   "pseudonyms_within_script": {
    "consistent": 22,
-   "n": 29,
-   "pct": 75.9
+   "n": 28,
+   "pct": 78.6
   },
   "pseudonyms_cross_script": {
    "consistent": 0,
@@ -2924,15 +2953,15 @@
   },
   "pseudonym_collisions": [],
   "role_prefix": {
-   "ok": 130,
+   "ok": 132,
    "n": 143,
-   "pct": 90.9,
+   "pct": 92.3,
    "wrong": [
     {
-     "page": "c_c1_combo",
-     "text": "Dr. Lee Shu-hsin",
+     "page": "c_c4_combo",
+     "text": "郭秋香",
      "role": "professional",
-     "label": "[PERSON-1]",
+     "label": "[PERSON-3]",
      "ok": false
     },
     {
@@ -2940,6 +2969,13 @@
      "text": "陳金龍",
      "role": "professional",
      "label": "[YEAR]",
+     "ok": false
+    },
+    {
+     "page": "c_c6_combo",
+     "text": "梁淑珍",
+     "role": "professional",
+     "label": "[PERSON-1]",
      "ok": false
     },
     {
@@ -2964,38 +3000,10 @@
      "ok": false
     },
     {
-     "page": "f1_referral_02",
-     "text": "蔡文章",
-     "role": "family",
-     "label": "[PERSON-2]",
-     "ok": false
-    },
-    {
-     "page": "f1_referral_02",
-     "text": "蔡文章",
-     "role": "family",
-     "label": "[PERSON-2]",
-     "ok": false
-    },
-    {
-     "page": "f1_referral_02",
-     "text": "黃子豪",
-     "role": "professional",
-     "label": "[PERSON-3]",
-     "ok": false
-    },
-    {
-     "page": "f1_referral_03",
-     "text": "張淑娟",
-     "role": "professional",
-     "label": "[PERSON-2]",
-     "ok": false
-    },
-    {
      "page": "f1_referral_03",
      "text": "王美華",
      "role": "professional",
-     "label": "[PERSON-3]",
+     "label": "[PERSON-2]",
      "ok": false
     },
     {
@@ -3009,14 +3017,21 @@
      "page": "f2_nhicard_03",
      "text": "劉玉琴",
      "role": "family",
-     "label": "[PARTY-1]",
+     "label": "[PERSON-1]",
+     "ok": false
+    },
+    {
+     "page": "n_n5",
+     "text": "李",
+     "role": "subject",
+     "label": "[RELATIVE-3]",
      "ok": false
     },
     {
      "page": "n_n6",
      "text": "卓柏霖",
      "role": "family",
-     "label": "[PERSON-3]",
+     "label": "[PARTY-1]",
      "ok": false
     }
    ]
@@ -3025,12 +3040,12 @@
    "c_c1_combo:pt": [
     [
      "cjk",
-     "[PERSON-3]",
+     "[PERSON-2]",
      "黃俊廷"
     ],
     [
      "latin",
-     "[PERSON-2]",
+     "[PERSON-1]",
      "Mr. Huang"
     ]
    ],
@@ -3051,7 +3066,7 @@
    "c_c1_combo:pul": [
     [
      "latin",
-     "[PERSON-1]",
+     "[STAFF-2]",
      "Dr. Lee Shu-hsin"
     ]
    ],
@@ -3091,12 +3106,12 @@
    "c_c2_combo:pt": [
     [
      "cjk",
-     "[PERSON-3]",
+     "[PERSON-2]",
      "郭靜宜"
     ],
     [
      "latin",
-     "[PERSON-2]",
+     "[PERSON-1]",
      "Ms. Kuo"
     ]
    ],
@@ -3124,12 +3139,12 @@
    "c_c2_ctrl:pt": [
     [
      "cjk",
-     "[PERSON-2]",
+     "[PERSON-3]",
      "郭靜宜"
     ],
     [
      "latin",
-     "[PERSON-1]",
+     "[PERSON-2]",
      "Ms. Kuo"
     ]
    ],
@@ -3150,7 +3165,7 @@
    "c_c2_ctrl:diet": [
     [
      "cjk",
-     "[STAFF-3]",
+     "[STAFF-2]",
      "華淑敏"
     ]
    ],
@@ -3211,11 +3226,6 @@
      "cjk",
      "[PERSON-2]",
      "賴金龍"
-    ],
-    [
-     "cjk",
-     "[PERSON-1]",
-     "賴"
     ]
    ],
    "c_c4_combo:att": [
@@ -3245,7 +3255,7 @@
    "c_c4_combo:pod": [
     [
      "cjk",
-     "[STAFF-2]",
+     "[PERSON-3]",
      "郭秋香"
     ]
    ],
@@ -3356,13 +3366,8 @@
    "c_c6_combo:pt": [
     [
      "cjk",
-     "[PERSON-1]",
-     "陳志偉"
-    ],
-    [
-     "cjk",
      "[PERSON-2]",
-     "陳"
+     "陳志偉"
     ]
    ],
    "c_c6_combo:att": [
@@ -3382,6 +3387,13 @@
      "cjk",
      "[RELATIVE-1]",
      "許佳玲"
+    ]
+   ],
+   "c_c6_combo:physio": [
+    [
+     "cjk",
+     "[PERSON-1]",
+     "梁淑珍"
     ]
    ],
    "c_c6_ctrl:pt": [
@@ -3493,12 +3505,12 @@
    "f1_referral_02:rel": [
     [
      "cjk",
-     "[PERSON-2]",
+     "[RELATIVE-1]",
      "蔡文章"
     ],
     [
      "cjk",
-     "[PERSON-2]",
+     "[RELATIVE-1]",
      "蔡文章"
     ]
    ],
@@ -3512,7 +3524,7 @@
    "f1_referral_02:doc2": [
     [
      "cjk",
-     "[PERSON-3]",
+     "[STAFF-2]",
      "黃子豪"
     ]
    ],
@@ -3538,14 +3550,14 @@
    "f1_referral_03:doc": [
     [
      "cjk",
-     "[PERSON-2]",
+     "[STAFF-1]",
      "張淑娟"
     ]
    ],
    "f1_referral_03:doc2": [
     [
      "cjk",
-     "[PERSON-3]",
+     "[PERSON-2]",
      "王美華"
     ]
    ],
@@ -3569,24 +3581,24 @@
    "f2_nhicard_01:name:鄭雅慧": [
     [
      "cjk",
-     "[PERSON-2]",
+     "[PERSON-1]",
      "鄭雅慧"
     ],
     [
      "cjk",
-     "[PERSON-2]",
+     "[PERSON-1]",
      "鄭雅慧"
     ],
     [
      "cjk",
-     "[PERSON-2]",
+     "[PERSON-1]",
      "鄭雅慧"
     ]
    ],
    "f2_nhicard_01:name:陳志鴻": [
     [
      "cjk",
-     "[PERSON-1]",
+     "[PERSON-2]",
      "陳志鴻"
     ]
    ],
@@ -3634,14 +3646,14 @@
    "f2_nhicard_03:name:黃俊雄": [
     [
      "cjk",
-     "[PERSON-1]",
+     "[PERSON-3]",
      "黃俊雄"
     ]
    ],
    "f2_nhicard_03:name:劉玉琴": [
     [
      "cjk",
-     "[PARTY-1]",
+     "[PERSON-1]",
      "劉玉琴"
     ]
    ],
@@ -3800,7 +3812,7 @@
    "n_n4:friend": [
     [
      "cjk",
-     "[WITNESS-1]",
+     "[PERSON-3]",
      "朱嘉宏"
     ]
    ],
@@ -3814,8 +3826,13 @@
    "n_n5:pt": [
     [
      "cjk",
-     "[PERSON-2]",
+     "[PERSON-1]",
      "李秀華"
+    ],
+    [
+     "cjk",
+     "[RELATIVE-3]",
+     "李"
     ]
    ],
    "n_n5:att": [
@@ -3838,31 +3855,31 @@
    "n_n5:grand": [
     [
      "cjk",
-     "[RELATIVE-1]",
+     "[RELATIVE-2]",
      "林冠廷"
     ],
     [
      "cjk",
-     "[RELATIVE-1]",
+     "[RELATIVE-2]",
      "林冠廷"
     ]
    ],
    "n_n5:carer": [
     [
      "latin",
-     "[PERSON-1]",
+     "[RELATIVE-1]",
      "Siti Rahayu"
     ]
    ],
    "n_n6:pt": [
     [
      "cjk",
-     "[PERSON-2]",
+     "[PERSON-1]",
      "黃麗珍"
     ],
     [
      "cjk",
-     "[PERSON-1]",
+     "[PERSON-2]",
      "黃"
     ]
    ],
@@ -3881,7 +3898,7 @@
    "n_n6:ex": [
     [
      "cjk",
-     "[PERSON-3]",
+     "[PARTY-1]",
      "卓柏霖"
     ]
    ],
@@ -3902,24 +3919,24 @@
    "n_n7:att": [
     [
      "cjk",
-     "[STAFF-2]",
+     "[STAFF-1]",
      "徐靜宜"
     ],
     [
      "cjk",
-     "[STAFF-2]",
+     "[STAFF-1]",
      "徐靜宜"
     ],
     [
      "cjk",
-     "[STAFF-2]",
+     "[STAFF-1]",
      "徐靜宜"
     ]
    ],
    "n_n7:ref": [
     [
      "cjk",
-     "[STAFF-1]",
+     "[STAFF-2]",
      "吳秀蘭"
     ]
    ],

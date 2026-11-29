@@ -9,16 +9,16 @@
     "items": 204
    },
    "C_full": {
-    "recall": 0.9754901960784313,
-    "precision": 0.9666666666666667,
-    "clean_pages": 0.6666666666666666,
+    "recall": 0.9901960784313726,
+    "precision": 0.9671361502347418,
+    "clean_pages": 0.8333333333333334,
     "pages": 12,
     "items": 204
    },
    "D_agentic": {
-    "recall": 0.9803921568627451,
-    "precision": 0.9672897196261683,
-    "clean_pages": 0.75,
+    "recall": 0.9901960784313726,
+    "precision": 0.9678899082568807,
+    "clean_pages": 0.8333333333333334,
     "pages": 12,
     "items": 204
    }
@@ -32,15 +32,15 @@
     "items": 378
    },
    "C_full": {
-    "recall": 0.9708994708994709,
-    "precision": 0.9949622166246851,
+    "recall": 0.9682539682539683,
+    "precision": 0.9924242424242424,
     "clean_pages": 0.625,
     "pages": 24,
     "items": 378
    },
    "D_agentic": {
-    "recall": 0.9867724867724867,
-    "precision": 0.9926289926289926,
+    "recall": 0.9894179894179894,
+    "precision": 0.9827586206896551,
     "clean_pages": 0.8333333333333334,
     "pages": 24,
     "items": 378
@@ -48,9 +48,9 @@
   },
   "types": {
    "discharge_summary_en": {
-    "recall": 0.9666666666666667,
-    "precision": 0.9426229508196722,
-    "clean_pages": 0.5,
+    "recall": 0.9833333333333333,
+    "precision": 0.9435483870967742,
+    "clean_pages": 0.6666666666666666,
     "pages": 6,
     "items": 120
    },
@@ -73,15 +73,15 @@
     "items": 216
    },
    "C_full": {
-    "recall": 0.9537037037037037,
-    "precision": 0.9347826086956522,
-    "clean_pages": 0.6666666666666666,
+    "recall": 0.9629629629629629,
+    "precision": 0.9353448275862069,
+    "clean_pages": 0.7222222222222222,
     "pages": 18,
     "items": 216
    },
    "D_agentic": {
     "recall": 0.9675925925925926,
-    "precision": 0.9045643153526971,
+    "precision": 0.9121338912133892,
     "clean_pages": 0.7222222222222222,
     "pages": 18,
     "items": 216
@@ -90,22 +90,22 @@
   "other": {
    "A_deterministic": {
     "recall": 0.5222222222222223,
-    "precision": 0.9583333333333334,
+    "precision": 0.96875,
     "clean_pages": 0.0,
     "pages": 12,
     "items": 180
    },
    "C_full": {
     "recall": 0.9388888888888889,
-    "precision": 0.9771428571428571,
-    "clean_pages": 0.5,
+    "precision": 0.9828571428571429,
+    "clean_pages": 0.4166666666666667,
     "pages": 12,
     "items": 180
    },
    "D_agentic": {
-    "recall": 0.9666666666666667,
-    "precision": 0.9611111111111111,
-    "clean_pages": 0.6666666666666666,
+    "recall": 0.95,
+    "precision": 0.9776536312849162,
+    "clean_pages": 0.4166666666666667,
     "pages": 12,
     "items": 180
    }
@@ -120,14 +120,14 @@
    },
    "prescription_label_zh": {
     "recall": 0.9814814814814815,
-    "precision": 0.855072463768116,
+    "precision": 0.8695652173913043,
     "clean_pages": 0.8333333333333334,
     "pages": 6,
     "items": 54
    },
    "referral_letter_en": {
     "recall": 0.9761904761904762,
-    "precision": 0.8602150537634409,
+    "precision": 0.8666666666666667,
     "clean_pages": 0.6666666666666666,
     "pages": 6,
     "items": 84
@@ -138,22 +138,22 @@
   "hospital": {
    "A_deterministic": {
     "recall": 0.6527777777777778,
-    "precision": 0.8926174496644296,
+    "precision": 0.8993288590604027,
     "clean_pages": 0.0,
     "pages": 18,
     "items": 216
    },
    "C_full": {
-    "recall": 0.9722222222222222,
-    "precision": 0.9310344827586207,
-    "clean_pages": 0.7777777777777778,
+    "recall": 0.9537037037037037,
+    "precision": 0.933920704845815,
+    "clean_pages": 0.5555555555555556,
     "pages": 18,
     "items": 216
    },
    "D_agentic": {
-    "recall": 0.9814814814814815,
-    "precision": 0.9285714285714286,
-    "clean_pages": 0.8333333333333334,
+    "recall": 0.9722222222222222,
+    "precision": 0.9156118143459916,
+    "clean_pages": 0.7222222222222222,
     "pages": 18,
     "items": 216
    }
@@ -167,39 +167,39 @@
     "items": 180
    },
    "C_full": {
-    "recall": 0.9333333333333333,
+    "recall": 0.9277777777777778,
     "precision": 1.0,
-    "clean_pages": 0.25,
+    "clean_pages": 0.3333333333333333,
     "pages": 12,
     "items": 180
    },
    "D_agentic": {
-    "recall": 0.95,
-    "precision": 1.0,
-    "clean_pages": 0.3333333333333333,
+    "recall": 0.9611111111111111,
+    "precision": 0.9945652173913043,
+    "clean_pages": 0.5,
     "pages": 12,
     "items": 180
    }
   },
   "types": {
    "lab_report_en": {
-    "recall": 1.0,
+    "recall": 0.9871794871794872,
     "precision": 1.0,
-    "clean_pages": 1.0,
+    "clean_pages": 0.8333333333333334,
     "pages": 6,
     "items": 78
    },
    "prescription_label_zh": {
-    "recall": 0.9444444444444444,
-    "precision": 0.9076923076923077,
-    "clean_pages": 0.6666666666666666,
+    "recall": 0.9814814814814815,
+    "precision": 0.8695652173913043,
+    "clean_pages": 0.8333333333333334,
     "pages": 6,
     "items": 54
    },
    "referral_letter_en": {
-    "recall": 0.9880952380952381,
-    "precision": 0.8777777777777778,
-    "clean_pages": 0.8333333333333334,
+    "recall": 0.9523809523809523,
+    "precision": 0.875,
+    "clean_pages": 0.5,
     "pages": 6,
     "items": 84
    }

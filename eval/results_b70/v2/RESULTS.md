@@ -4,16 +4,16 @@ Synthetic corpus: 30 scanned pages, 396 ground-truth PII items (6 templates, Eng
 
 | Configuration | Recall | Precision | Clean pages |
 |---|---|---|---|
-| A. Rules + colour (regex/DLP baseline) | 59.6% | 92.3% | 0.0% |
-| B. + contextual LLM | 93.9% | 95.1% | 53.3% |
-| C. + VLM | 94.7% | 95.3% | 60.0% |
-| D. + agentic re-identification check (RedactAgent) | 96.7% | 92.9% | 70.0% |
+| A. Rules + colour (regex/DLP baseline) | 59.6% | 92.7% | 0.0% |
+| B. + contextual LLM | 94.4% | 95.3% | 53.3% |
+| C. + VLM | 95.2% | 95.6% | 60.0% |
+| D. + agentic re-identification check (RedactAgent) | 96.0% | 94.0% | 60.0% |
 
 ## Recall by category
 
 | Category | n | A | B | C | D |
 |---|---|---|---|---|---|
-| Person name | 144 | 33% | 88% | 88% | 94% |
+| Person name | 144 | 33% | 90% | 90% | 92% |
 | Government ID / passport | 6 | 83% | 100% | 100% | 100% |
 | Date of birth | 18 | 100% | 100% | 100% | 100% |
 | Date (event) | 102 | 99% | 100% | 100% | 100% |
@@ -25,12 +25,12 @@ Synthetic corpus: 30 scanned pages, 396 ground-truth PII items (6 templates, Eng
 | Signature | 12 | 0% | 75% | 100% | 100% |
 | Seal / chop | 12 | 100% | 100% | 100% | 100% |
 
-## Latency per page (2x Arc Pro B70, vLLM 0.33, gpt-oss-20b accuracy (greedy + loop guard) + Qwen2.5-VL-7B)
+## Latency per page (2x Intel Arc Pro B70, vLLM XPU 0.33 (accuracy mode))
 
 | Stage | mean | p50 | max |
 |---|---|---|---|
-| ocr | 1.63 s | 0.84 s | 4.36 s |
-| rules | 0.00 s | 0.00 s | 0.00 s |
-| llm | 9.94 s | 7.39 s | 34.80 s |
-| vlm | 2.30 s | 1.90 s | 4.78 s |
-| total | 16.07 s | 13.53 s | 43.82 s |
+| ocr | 1.29 s | 0.86 s | 3.02 s |
+| rules | 0.00 s | 0.00 s | 0.01 s |
+| llm | 11.78 s | 8.99 s | 40.87 s |
+| vlm | 2.23 s | 1.87 s | 4.10 s |
+| total | 18.13 s | 15.46 s | 45.51 s |

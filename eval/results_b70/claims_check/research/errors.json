@@ -1146,7 +1146,8 @@
     "cat": "PHONE",
     "text": "(03)4261-7700",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1311,6 +1312,11 @@
     "text": "115 6 23"
    },
    {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/09/15"
+   },
+   {
     "doc": "f1_referral_02",
     "cat": "PERSON_NAME",
     "text": "Maria Santos"
@@ -1323,11 +1329,6 @@
    {
     "doc": "f1_referral_02",
     "cat": "DATE",
-    "text": "115/09/23"
-   },
-   {
-    "doc": "f1_referral_02",
-    "cat": "DATE",
     "text": "115 9 26"
    },
    {
@@ -1336,19 +1337,14 @@
     "text": "115 10 2"
    },
    {
-    "doc": "f1_referral_02",
-    "cat": "PERSON_NAME",
-    "text": "黃子豪"
-   },
-   {
-    "doc": "f1_referral_02",
+    "doc": "f1_referral_03",
     "cat": "DATE",
-    "text": "115/12/25"
+    "text": "115/07/03"
    },
    {
     "doc": "f1_referral_03",
-    "cat": "PERSON_NAME",
-    "text": "張淑娟"
+    "cat": "DATE",
+    "text": "115/07/10"
    },
    {
     "doc": "f1_referral_03",
@@ -1364,6 +1360,11 @@
     "doc": "f1_referral_03",
     "cat": "PERSON_NAME",
     "text": "王美華"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/10/11"
    },
    {
     "doc": "f2_nhicard_00",
@@ -1397,11 +1398,6 @@
    },
    {
     "doc": "f2_nhicard_01",
-    "cat": "PERSON_NAME",
-    "text": "陳志鴻"
-   },
-   {
-    "doc": "f2_nhicard_01",
     "cat": "ADDRESS",
     "text": "4 6 8 7 2"
    },
@@ -1432,11 +1428,6 @@
    },
    {
     "doc": "f2_nhicard_03",
-    "cat": "PERSON_NAME",
-    "text": "黃俊雄"
-   },
-   {
-    "doc": "f2_nhicard_03",
     "cat": "ADDRESS",
     "text": "7 6 8 7 5"
    },
@@ -1446,24 +1437,29 @@
     "text": "portrait"
    },
    {
-    "doc": "n_n2",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final"
+    "doc": "n_n1",
+    "cat": "DATE",
+    "text": "6/1"
    },
    {
-    "doc": "n_n3",
+    "doc": "n_n1",
     "cat": "DATE",
-    "text": "9/3"
+    "text": "5/28"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "DATE",
+    "text": "7/1"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "SIGNATURE",
+    "text": "Lai Yu-shu"
    },
    {
     "doc": "n_n3",
     "cat": "SIGNATURE",
     "text": "Hsu Shu-han"
-   },
-   {
-    "doc": "n_n4",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6"
    },
    {
     "doc": "n_n4",
@@ -1486,11 +1482,6 @@
     "text": "陳美蘭"
    },
    {
-    "doc": "n_n5",
-    "cat": "PERSON_NAME",
-    "text": "李"
-   },
-   {
     "doc": "n_n6",
     "cat": "QUASI_IDENTIFIER",
     "text": "去年全國技能競賽美髮職類金牌得主"
@@ -1502,13 +1493,18 @@
    },
    {
     "doc": "n_n6",
-    "cat": "PERSON_NAME",
-    "text": "黃"
-   },
-   {
-    "doc": "n_n6",
     "cat": "DATE",
     "text": "8月16日"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是大埤鄉首位接受腎臟移植的居民"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "DATE",
+    "text": "115/04/16"
    },
    {
     "doc": "n_n8",
@@ -1529,11 +1525,6 @@
     "doc": "c_c1_combo",
     "cat": "PHONE",
     "text": "0922-222-968"
-   },
-   {
-    "doc": "c_c1_combo",
-    "cat": "SIGNATURE",
-    "text": "Tsai Yi-ming"
    },
    {
     "doc": "c_c1_ctrl",
@@ -1571,6 +1562,11 @@
     "text": "5/29"
    },
    {
+    "doc": "c_c2_ctrl",
+    "cat": "SIGNATURE",
+    "text": "Lee Hao-wei"
+   },
+   {
     "doc": "c_c4_combo",
     "cat": "DATE",
     "text": "115/01/25"
@@ -1604,6 +1600,11 @@
     "doc": "c_c4_ctrl",
     "cat": "DATE",
     "text": "2月3日"
+   },
+   {
+    "doc": "c_c5_ctrl",
+    "cat": "DATE",
+    "text": "114/10/03"
    },
    {
     "doc": "c_c6_combo",
@@ -1683,14 +1684,6 @@
     ]
    },
    {
-    "doc": "f1_referral_01",
-    "cat": "DATE",
-    "text": "115/09/15",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
     "doc": "f1_referral_02",
     "cat": "PHONE",
     "text": "(03)4261-7799",
@@ -1703,7 +1696,8 @@
     "cat": "PHONE",
     "text": "(03)4261-7700",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1712,6 +1706,30 @@
     "text": "(04)2251-6600",
     "sources": [
      "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "ADDRESS",
+    "text": "桃園市中堰區中北路200号",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "ADDRESS",
+    "text": "中市南屯區公益路",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/23",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1728,30 +1746,6 @@
     "text": "(04)2251-6600",
     "sources": [
      "rule"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/07/03",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/07/10",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/10/11",
-    "sources": [
-     "llm"
     ]
    },
    {
@@ -1784,14 +1778,6 @@
     "doc": "f2_nhicard_01",
     "cat": "PHONE",
     "text": "07-27377536",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f2_nhicard_01",
-    "cat": "PERSON_NAME",
-    "text": "代辨人蘇碧雲",
     "sources": [
      "llm"
     ]
@@ -1831,11 +1817,67 @@
     ]
    },
    {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "代辨人劉玉琴",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "身分资料變更（請於下方填寫蓄身分證號、居留證號、姓名或出生日期）",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "李阿嬷",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "黄小姐",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "DATE",
+    "text": "1996",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "retired lighthouse keeper",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
     "doc": "c_c1_ctrl",
     "cat": "PERSON_NAME",
     "text": "Dr.Lee Shu-hsinforpulmonary",
     "sources": [
      "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "retired civil servant and lives alone in Banqiao District.",
+    "sources": [
      "llm"
     ]
    },
@@ -1854,6 +1896,22 @@
     "text": "Ms.Kuowill",
     "sources": [
      "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "職業為遠洋漁船輪機長",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c5_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "部落裡的傳統布師",
+    "sources": [
      "llm"
     ]
    }
@@ -1932,6 +1990,11 @@
     "text": "115 6 23"
    },
    {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/09/15"
+   },
+   {
     "doc": "f1_referral_02",
     "cat": "PERSON_NAME",
     "text": "Maria Santos"
@@ -1944,11 +2007,6 @@
    {
     "doc": "f1_referral_02",
     "cat": "DATE",
-    "text": "115/09/23"
-   },
-   {
-    "doc": "f1_referral_02",
-    "cat": "DATE",
     "text": "115 9 26"
    },
    {
@@ -1957,19 +2015,14 @@
     "text": "115 10 2"
    },
    {
-    "doc": "f1_referral_02",
-    "cat": "PERSON_NAME",
-    "text": "黃子豪"
-   },
-   {
-    "doc": "f1_referral_02",
+    "doc": "f1_referral_03",
     "cat": "DATE",
-    "text": "115/12/25"
+    "text": "115/07/03"
    },
    {
     "doc": "f1_referral_03",
-    "cat": "PERSON_NAME",
-    "text": "張淑娟"
+    "cat": "DATE",
+    "text": "115/07/10"
    },
    {
     "doc": "f1_referral_03",
@@ -1985,6 +2038,11 @@
     "doc": "f1_referral_03",
     "cat": "PERSON_NAME",
     "text": "王美華"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/10/11"
    },
    {
     "doc": "f2_nhicard_00",
@@ -2013,11 +2071,6 @@
    },
    {
     "doc": "f2_nhicard_01",
-    "cat": "PERSON_NAME",
-    "text": "陳志鴻"
-   },
-   {
-    "doc": "f2_nhicard_01",
     "cat": "ADDRESS",
     "text": "4 6 8 7 2"
    },
@@ -2038,33 +2091,33 @@
    },
    {
     "doc": "f2_nhicard_03",
-    "cat": "PERSON_NAME",
-    "text": "黃俊雄"
-   },
-   {
-    "doc": "f2_nhicard_03",
     "cat": "ADDRESS",
     "text": "7 6 8 7 5"
    },
    {
-    "doc": "n_n2",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final"
+    "doc": "n_n1",
+    "cat": "DATE",
+    "text": "6/1"
    },
    {
-    "doc": "n_n3",
+    "doc": "n_n1",
     "cat": "DATE",
-    "text": "9/3"
+    "text": "5/28"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "DATE",
+    "text": "7/1"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "SIGNATURE",
+    "text": "Lai Yu-shu"
    },
    {
     "doc": "n_n3",
     "cat": "SIGNATURE",
     "text": "Hsu Shu-han"
-   },
-   {
-    "doc": "n_n4",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6"
    },
    {
     "doc": "n_n4",
@@ -2087,11 +2140,6 @@
     "text": "陳美蘭"
    },
    {
-    "doc": "n_n5",
-    "cat": "PERSON_NAME",
-    "text": "李"
-   },
-   {
     "doc": "n_n6",
     "cat": "QUASI_IDENTIFIER",
     "text": "去年全國技能競賽美髮職類金牌得主"
@@ -2103,13 +2151,18 @@
    },
    {
     "doc": "n_n6",
-    "cat": "PERSON_NAME",
-    "text": "黃"
-   },
-   {
-    "doc": "n_n6",
     "cat": "DATE",
     "text": "8月16日"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是大埤鄉首位接受腎臟移植的居民"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "DATE",
+    "text": "115/04/16"
    },
    {
     "doc": "n_n8",
@@ -2192,6 +2245,11 @@
     "text": "2月3日"
    },
    {
+    "doc": "c_c5_ctrl",
+    "cat": "DATE",
+    "text": "114/10/03"
+   },
+   {
     "doc": "c_c6_combo",
     "cat": "DATE",
     "text": "115/05/15"
@@ -2277,14 +2335,6 @@
     ]
    },
    {
-    "doc": "f1_referral_01",
-    "cat": "DATE",
-    "text": "115/09/15",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
     "doc": "f1_referral_02",
     "cat": "PHONE",
     "text": "(03)4261-7799",
@@ -2297,7 +2347,8 @@
     "cat": "PHONE",
     "text": "(03)4261-7700",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2306,6 +2357,30 @@
     "text": "(04)2251-6600",
     "sources": [
      "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "ADDRESS",
+    "text": "桃園市中堰區中北路200号",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "ADDRESS",
+    "text": "中市南屯區公益路",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/23",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -2322,30 +2397,6 @@
     "text": "(04)2251-6600",
     "sources": [
      "rule"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/07/03",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/07/10",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/10/11",
-    "sources": [
-     "llm"
     ]
    },
    {
@@ -2378,14 +2429,6 @@
     "doc": "f2_nhicard_01",
     "cat": "PHONE",
     "text": "07-27377536",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f2_nhicard_01",
-    "cat": "PERSON_NAME",
-    "text": "代辨人蘇碧雲",
     "sources": [
      "llm"
     ]
@@ -2425,6 +2468,22 @@
     ]
    },
    {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "代辨人劉玉琴",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "身分资料變更（請於下方填寫蓄身分證號、居留證號、姓名或出生日期）",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
     "doc": "n_n1",
     "cat": "SIGNATURE",
     "text": "signature",
@@ -2449,11 +2508,51 @@
     ]
    },
    {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "李阿嬷",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "黄小姐",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "DATE",
+    "text": "1996",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "retired lighthouse keeper",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
     "doc": "c_c1_ctrl",
     "cat": "PERSON_NAME",
     "text": "Dr.Lee Shu-hsinforpulmonary",
     "sources": [
      "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "retired civil servant and lives alone in Banqiao District.",
+    "sources": [
      "llm"
     ]
    },
@@ -2474,6 +2573,22 @@
      "rule",
      "llm"
     ]
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "職業為遠洋漁船輪機長",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c5_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "部落裡的傳統布師",
+    "sources": [
+     "llm"
+    ]
    }
   ]
  },
@@ -2483,6 +2598,11 @@
     "doc": "f1_referral_00",
     "cat": "DATE",
     "text": "4月12日"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/04/22"
    },
    {
     "doc": "f1_referral_00",
@@ -2507,22 +2627,17 @@
    {
     "doc": "f1_referral_01",
     "cat": "DATE",
-    "text": "115/06/07"
-   },
-   {
-    "doc": "f1_referral_01",
-    "cat": "DATE",
-    "text": "115/06/14"
-   },
-   {
-    "doc": "f1_referral_01",
-    "cat": "DATE",
     "text": "115 6 17"
    },
    {
     "doc": "f1_referral_01",
     "cat": "DATE",
     "text": "115 6 23"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/09/15"
    },
    {
     "doc": "f1_referral_02",
@@ -2553,6 +2668,11 @@
     "doc": "f1_referral_03",
     "cat": "DATE",
     "text": "115 7 19"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/10/11"
    },
    {
     "doc": "f2_nhicard_00",
@@ -2595,24 +2715,24 @@
     "text": "7 6 8 7 5"
    },
    {
-    "doc": "n_n2",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final"
+    "doc": "n_n1",
+    "cat": "DATE",
+    "text": "6/1"
    },
    {
-    "doc": "n_n3",
+    "doc": "n_n1",
     "cat": "DATE",
-    "text": "9/3"
+    "text": "5/28"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "SIGNATURE",
+    "text": "Lai Yu-shu"
    },
    {
     "doc": "n_n3",
     "cat": "SIGNATURE",
     "text": "Hsu Shu-han"
-   },
-   {
-    "doc": "n_n4",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6"
    },
    {
     "doc": "n_n5",
@@ -2625,19 +2745,9 @@
     "text": "陳美蘭"
    },
    {
-    "doc": "n_n5",
-    "cat": "PERSON_NAME",
-    "text": "李"
-   },
-   {
-    "doc": "n_n6",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "去年全國技能競賽美髮職類金牌得主"
-   },
-   {
     "doc": "n_n6",
     "cat": "DATE",
-    "text": "115/07/12"
+    "text": "8月16日"
    },
    {
     "doc": "n_n8",
@@ -2655,17 +2765,7 @@
     "text": "6/18"
    },
    {
-    "doc": "c_c1_ctrl",
-    "cat": "DATE",
-    "text": "6/18"
-   },
-   {
     "doc": "c_c2_combo",
-    "cat": "DATE",
-    "text": "5/29"
-   },
-   {
-    "doc": "c_c2_ctrl",
     "cat": "DATE",
     "text": "5/29"
    },
@@ -2673,6 +2773,16 @@
     "doc": "c_c4_combo",
     "cat": "DATE",
     "text": "115/01/25"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "賴"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "DATE",
+    "text": "2月3日"
    },
    {
     "doc": "c_c4_ctrl",
@@ -2685,6 +2795,11 @@
     "text": "2月3日"
    },
    {
+    "doc": "c_c5_ctrl",
+    "cat": "DATE",
+    "text": "114/10/03"
+   },
+   {
     "doc": "c_c6_combo",
     "cat": "DATE",
     "text": "115年5月21日"
@@ -2692,7 +2807,7 @@
    {
     "doc": "c_c6_combo",
     "cat": "PERSON_NAME",
-    "text": "梁淑珍"
+    "text": "陳"
    },
    {
     "doc": "c_c6_ctrl",
@@ -2731,38 +2846,6 @@
     ]
    },
    {
-    "doc": "f1_referral_00",
-    "cat": "ADDRESS",
-    "text": "嘉中市南屯區公益路二段501号",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "f1_referral_00",
-    "cat": "ADDRESS",
-    "text": "地址·南市东區林森路一",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "f1_referral_00",
-    "cat": "PHONE",
-    "text": "话：（06)2083-1200",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "f1_referral_00",
-    "cat": "DATE",
-    "text": "日期：115/04/22",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "f1_referral_01",
     "cat": "PHONE",
     "text": "(06)2083-1299",
@@ -2788,14 +2871,6 @@
    },
    {
     "doc": "f1_referral_01",
-    "cat": "DATE",
-    "text": "115/09/15",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f1_referral_01",
     "cat": "PERSON_NAME",
     "text": "王先生",
     "sources": [
@@ -2806,6 +2881,22 @@
     "doc": "f1_referral_01",
     "cat": "ADDRESS",
     "text": "嘉南市东區林森路一段276号",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/07",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/1",
     "sources": [
      "agent"
     ]
@@ -2823,7 +2914,8 @@
     "cat": "PHONE",
     "text": "(03)4261-7700",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2839,23 +2931,23 @@
     "cat": "ADDRESS",
     "text": "桃園市中堰區中北路200号",
     "sources": [
-     "agent"
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "ADDRESS",
+    "text": "中市南屯區公益路",
+    "sources": [
+     "llm"
     ]
    },
    {
     "doc": "f1_referral_02",
     "cat": "DATE",
-    "text": "有效期限115/12/25",
+    "text": "115/09/23",
     "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "f1_referral_02",
-    "cat": "DATE",
-    "text": "日期：115/09/23",
-    "sources": [
-     "agent"
+     "llm"
     ]
    },
    {
@@ -2872,30 +2964,6 @@
     "text": "(04)2251-6600",
     "sources": [
      "rule"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/07/03",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/07/10",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f1_referral_03",
-    "cat": "DATE",
-    "text": "115/10/11",
-    "sources": [
-     "llm"
     ]
    },
    {
@@ -2918,6 +2986,22 @@
     "doc": "f1_referral_03",
     "cat": "PHONE",
     "text": "06)2083-1200",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "日期：115/07/03",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "日期 : 115/07/10",
     "sources": [
      "agent"
     ]
@@ -2957,22 +3041,6 @@
     ]
    },
    {
-    "doc": "f2_nhicard_01",
-    "cat": "PERSON_NAME",
-    "text": "代辨人蘇碧雲",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "f2_nhicard_01",
-    "cat": "PERSON_NAME",
-    "text": "原姓名陈志鸿",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "f2_nhicard_02",
     "cat": "PHONE",
     "text": "0965-478-565",
@@ -3009,9 +3077,17 @@
    {
     "doc": "f2_nhicard_03",
     "cat": "PERSON_NAME",
-    "text": "原姓名黄俊雄",
+    "text": "代辨人劉玉琴",
     "sources": [
-     "agent"
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "身分资料變更（請於下方填寫蓄身分證號、居留證號、姓名或出生日期）",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -3071,17 +3147,49 @@
     ]
    },
    {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "李阿嬷",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
     "doc": "n_n6",
     "cat": "PERSON_NAME",
-    "text": "黄小姐同意每回診，8月16日複診。",
+    "text": "黄小姐",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "n_n6",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "廊任職",
     "sources": [
      "agent"
     ]
    },
    {
     "doc": "c_c1_combo",
+    "cat": "DATE",
+    "text": "1996",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "retired lighthouse keeper",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_combo",
     "cat": "PHONE",
-    "text": "Son's phone 0922-222-968.",
+    "text": "Chest clinic in 2 weeks. Son's phone 0922-222-968.",
     "sources": [
      "agent"
     ]
@@ -3096,12 +3204,36 @@
     ]
    },
    {
+    "doc": "c_c1_ctrl",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "retired civil servant and lives alone in Banqiao District.",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
     "doc": "c_c2_combo",
     "cat": "PERSON_NAME",
     "text": "Ms.Kuowill",
     "sources": [
      "rule",
      "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "DATE",
+    "text": "/29",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "glass-blowing artisan",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -3114,6 +3246,22 @@
     ]
    },
    {
+    "doc": "c_c2_ctrl",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "29-year-old G1P0 seen on 2026",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "DATE",
+    "text": "return on5/29.Phone",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
     "doc": "c_c3_combo",
     "cat": "DATE_OF_BIRTH",
     "text": "出生日期DOB：2017",
@@ -3122,9 +3270,33 @@
     ]
    },
    {
+    "doc": "c_c3_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "性别/年龄Sex/Age：F/9",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c3_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "She attends the Hua-yu branch school, where her class has four pupils.",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
     "doc": "c_c4_combo",
-    "cat": "PERSON_NAME",
-    "text": "賴先生於2月3日出院。",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "職業為遠洋漁船輪機長",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "職業為貨運司機，住在高雄市三民區。",
     "sources": [
      "agent"
     ]
@@ -3138,9 +3310,41 @@
     ]
    },
    {
+    "doc": "c_c5_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "部落裡的傳統布師",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c5_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "女/82崴",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "DATE",
+    "text": "115/05/15打篮球落地時右膝扭傷",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "在臺北101任高空外清潔員，住基隆市和平島。",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
     "doc": "c_c6_combo",
     "cat": "PERSON_NAME",
-    "text": "陳先生",
+    "text": "由治療師梁淑珍負贵。",
     "sources": [
      "agent"
     ]
@@ -3148,7 +3352,15 @@
    {
     "doc": "c_c6_ctrl",
     "cat": "DATE",
-    "text": "115/05/15打篮球落地時右膝扭傷",
+    "text": "27崴男性，115/05/15打篮球落地時右膝扭傷，",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "在辨公大楼任清潔員，住基隆市仁爱區。",
     "sources": [
      "agent"
     ]

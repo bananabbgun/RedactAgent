@@ -61,7 +61,8 @@ python eval/evaluate.py --workers 8 --data data/claims_check/corpus --out eval/r
 python eval/claims_check_summary.py
 ```
 
-4. Results are reported as they come out. Prompts, rules, settings and the answer key are not changed after the run.
+4. Results are reported as they come out. Prompts, rules, settings and the answer key are not changed after the run
+   (the one later change is recorded below, with both results).
 
 ## Checks done before the run (2026-11-29)
 
@@ -112,3 +113,29 @@ Checks after the change, all reported next to the original numbers:
 
 The review-triage result (24 of 28 pages flagged) is not changed: the only quick change would be to refit its
 threshold on these pages, which would be fitting to the test.
+
+## Results
+
+Folders: first run (code as committed in 641d547) in `eval/results_b70/claims_check_run1/`; run with the final code
+(e7892d6, after the change above) in `eval/results_b70/claims_check/`. v1–v3 with the final code are in
+`eval/results_b70/{v1,v2,v3}`; the earlier final run 3 is kept in `eval/results_b70/run3/`.
+
+| Claim | Metric | First run | Final code (same pages) |
+|---|---|---|---|
+| A. Free-text identifiers | recall, items in prose (rules only → full) | 35.8 → 79.9 % | 35.8 → 87.4 % |
+| | recall / precision, all items | 85.5 / 88.1 % | 89.7 / 87.6 % |
+| B1. Explicit quasi-identifiers | cue word / no cue word | 3 of 4 / 0 of 4 | 4 of 4 / 3 of 4 |
+| B2. Combinations | broken in the export | 1 of 6 | 6 of 6 |
+| | mean risk, combination vs. control page | 85.8 vs. 70.0 | 87.5 vs. 50.0 |
+| | control pages with ordinary facts redacted | 1 of 6 | 2 of 6 |
+| C. Review triage | pages flagged / missed items on them | 24 of 28 / 52 of 62 (lift 0.98) | 21 of 28 / 36 of 44 (lift 1.09) |
+| D. Research policy | clinical items visible | 98.8 % | 96.9 % |
+| | dates reduced to the right year (corrected scoring¹) | 81.7 % | 83.5 % |
+| | pseudonyms consistent within one script / across scripts | 75.9 % / 0 % | 78.6 % / 0 % |
+| | role prefix right | 90.9 % | 92.3 % |
+
+¹ The pre-registered scorer treated dates written in blanks ("65 9 5", ROC year) as year-less; the system was right
+in those cases. Pre-registered figures: 68.8 % (first run), 70.3 % (final code).
+
+The v1–v3 regression check with the final code: v1 99.0 / 97.8, v2 96.0 / 94.0, v3 96.7 / 95.0 (earlier final run:
+98.5 / 98.4, 96.7 / 92.9, 96.7 / 96.0; v3 range over all earlier runs 96.2–96.7 / 94.8–96.0).
