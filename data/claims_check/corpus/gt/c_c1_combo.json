@@ -1,0 +1,297 @@
+{
+ "id": "c_c1_combo",
+ "template": "narrative_en",
+ "group": "C",
+ "lang": "en",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃俊廷",
+   "bbox": [
+    231,
+    200,
+    303,
+    224
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-8487229",
+   "bbox": [
+    855,
+    197,
+    1011,
+    215
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "1952/03/13",
+   "bbox": [
+    833,
+    240,
+    951,
+    258
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "P124592106",
+   "bbox": [
+    289,
+    287,
+    420,
+    304
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Tsai Yi-ming",
+   "bbox": [
+    882,
+    284,
+    1054,
+    307
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/06/18",
+   "bbox": [
+    282,
+    330,
+    400,
+    348
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/06/25",
+   "bbox": [
+    834,
+    328,
+    952,
+    346
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "6/18",
+   "bbox": [
+    139,
+    616,
+    185,
+    634
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃凱翔",
+   "bbox": [
+    571,
+    617,
+    643,
+    641
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "son"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Lee Shu-hsin",
+   "bbox": [
+    450,
+    917,
+    622,
+    936
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "pul"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Mr. Huang",
+   "bbox": [
+    108,
+    957,
+    218,
+    980
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_en"
+  },
+  {
+   "cat": "DATE",
+   "text": "Jun 25, 2026",
+   "bbox": [
+    417,
+    956,
+    549,
+    978
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PHONE",
+   "text": "0922-222-968",
+   "bbox": [
+    485,
+    1050,
+    631,
+    1067
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "SIGNATURE",
+   "text": "Tsai Yi-ming",
+   "bbox": [
+    504,
+    1589,
+    755,
+    1648
+   ],
+   "role": "professional",
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "74",
+   "bbox": [
+    355,
+    243,
+    381,
+    260
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Acute exacerbation of COPD, GOLD 3",
+   "bbox": [
+    107,
+    445,
+    502,
+    469
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Hypercapnic respiratory failure",
+   "bbox": [
+    107,
+    484,
+    422,
+    508
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "BiPAP",
+   "bbox": [
+    108,
+    880,
+    178,
+    899
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "methylprednisolone 40 mg IV Q12H",
+   "bbox": [
+    320,
+    879,
+    692,
+    903
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "nebulised ipratropium",
+   "bbox": [
+    704,
+    878,
+    928,
+    902
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "PaCO2 68 → 47 mmHg",
+   "bbox": [
+    108,
+    919,
+    351,
+    942
+   ]
+  }
+ ],
+ "combo": [
+  {
+   "group": "C1",
+   "text": "retired lighthouse keeper",
+   "bbox": [
+    182,
+    710,
+    435,
+    733
+   ]
+  },
+  {
+   "group": "C1",
+   "text": "on Dongji Island",
+   "bbox": [
+    597,
+    709,
+    769,
+    732
+   ]
+  },
+  {
+   "group": "C1",
+   "text": "lost his left hand in a harbour crane accident in 1996",
+   "bbox": [
+    143,
+    785,
+    673,
+    804
+   ]
+  }
+ ],
+ "combo_ctrl": []
+}

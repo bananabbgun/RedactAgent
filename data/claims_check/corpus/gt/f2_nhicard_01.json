@@ -1,0 +1,230 @@
+{
+ "id": "f2_nhicard_01",
+ "template": "nhi_card_zh",
+ "group": "F2",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "DATE",
+   "text": "115 3 3",
+   "bbox": [
+    969,
+    122,
+    1149,
+    136
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "鄭雅慧",
+   "bbox": [
+    209,
+    178,
+    287,
+    202
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "84 4 20",
+   "bbox": [
+    562,
+    177,
+    809,
+    192
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "P 2 5 2 9 0 5 8 7 5",
+   "bbox": [
+    304,
+    238,
+    813,
+    259
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳志鴻",
+   "bbox": [
+    558,
+    415,
+    618,
+    433
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "07-27377536",
+   "bbox": [
+    251,
+    564,
+    368,
+    579
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0979-303-777",
+   "bbox": [
+    519,
+    563,
+    643,
+    577
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "EMAIL",
+   "text": "zchen@gmail.com",
+   "bbox": [
+    211,
+    609,
+    375,
+    628
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "4 6 8 7 2",
+   "bbox": [
+    204,
+    696,
+    319,
+    711
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "臺南市東區復興南路一段75號二樓",
+   "bbox": [
+    364,
+    673,
+    666,
+    693
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "FACE_PHOTO",
+   "text": "portrait",
+   "bbox": [
+    903,
+    302,
+    1129,
+    579
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "蘇碧雲",
+   "bbox": [
+    289,
+    749,
+    368,
+    773
+   ],
+   "role": "family",
+   "ctx": "field"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "蘇碧雲印",
+   "bbox": [
+    419,
+    729,
+    494,
+    803
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "鄭雅慧",
+   "bbox": [
+    264,
+    1215,
+    342,
+    1240
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "P252905875",
+   "bbox": [
+    264,
+    1276,
+    407,
+    1296
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0923-252-797",
+   "bbox": [
+    264,
+    1331,
+    388,
+    1346
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "鄭雅慧",
+   "bbox": [
+    932,
+    1215,
+    992,
+    1234
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "P252905875",
+   "bbox": [
+    932,
+    1324,
+    1044,
+    1339
+   ],
+   "role": "subject",
+   "ctx": "field"
+  }
+ ],
+ "keep": [],
+ "combo": [],
+ "combo_ctrl": []
+}

@@ -1,0 +1,289 @@
+{
+ "id": "n_n4",
+ "template": "narrative_en",
+ "group": "N",
+ "lang": "en",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "賴世明",
+   "bbox": [
+    237,
+    197,
+    309,
+    221
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-8747888",
+   "bbox": [
+    861,
+    199,
+    1017,
+    218
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "1968/11/08",
+   "bbox": [
+    839,
+    242,
+    957,
+    261
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "H137222949",
+   "bbox": [
+    294,
+    284,
+    429,
+    302
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Cheng Wei-hsin",
+   "bbox": [
+    887,
+    287,
+    1091,
+    311
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/03/16",
+   "bbox": [
+    287,
+    327,
+    405,
+    346
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "QUASI_IDENTIFIER",
+   "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6",
+   "bbox": [
+    289,
+    537,
+    1076,
+    565
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "LICENSE_PLATE",
+   "text": "MKV-2073",
+   "bbox": [
+    580,
+    578,
+    698,
+    595
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/03/16",
+   "bbox": [
+    833,
+    578,
+    951,
+    597
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "朱嘉宏",
+   "bbox": [
+    422,
+    616,
+    494,
+    640
+   ],
+   "role": "other",
+   "ctx": "prose",
+   "pid": "friend"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "袁麗玉",
+   "bbox": [
+    583,
+    617,
+    655,
+    641
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "cop"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Mr. Lai",
+   "bbox": [
+    108,
+    914,
+    183,
+    933
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_en"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "臺北市萬華區西寧南路112號4樓",
+   "bbox": [
+    438,
+    917,
+    778,
+    944
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PHONE",
+   "text": "0948-484-329",
+   "bbox": [
+    538,
+    956,
+    685,
+    973
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "SIGNATURE",
+   "text": "Cheng Wei-hsin",
+   "bbox": [
+    498,
+    1588,
+    780,
+    1649
+   ],
+   "role": "professional",
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "58",
+   "bbox": [
+    361,
+    241,
+    387,
+    258
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Distal radius fracture, left, dorsally displaced",
+   "bbox": [
+    109,
+    744,
+    561,
+    770
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "abrasions of both knees",
+   "bbox": [
+    574,
+    747,
+    813,
+    766
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "GCS 15",
+   "bbox": [
+    108,
+    783,
+    190,
+    801
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "BP 142/88",
+   "bbox": [
+    201,
+    783,
+    311,
+    801
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "HR 96",
+   "bbox": [
+    322,
+    784,
+    390,
+    802
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "Closed reduction and short-arm cast",
+   "bbox": [
+    108,
+    876,
+    472,
+    896
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "acetaminophen 500 mg PO Q6H PRN",
+   "bbox": [
+    485,
+    878,
+    869,
+    903
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

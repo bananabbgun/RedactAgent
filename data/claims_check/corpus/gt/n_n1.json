@@ -1,0 +1,393 @@
+{
+ "id": "n_n1",
+ "template": "narrative_en",
+ "group": "N",
+ "lang": "en",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "張金龍",
+   "bbox": [
+    227,
+    202,
+    299,
+    226
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-7653722",
+   "bbox": [
+    851,
+    195,
+    1007,
+    214
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "1959/06/06",
+   "bbox": [
+    830,
+    238,
+    948,
+    257
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "L146430031",
+   "bbox": [
+    286,
+    288,
+    418,
+    306
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Lai Yu-shu",
+   "bbox": [
+    879,
+    281,
+    1031,
+    301
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/06/01",
+   "bbox": [
+    279,
+    331,
+    398,
+    350
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/06/17",
+   "bbox": [
+    831,
+    326,
+    949,
+    345
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "6/1",
+   "bbox": [
+    596,
+    577,
+    630,
+    595
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張素珍",
+   "bbox": [
+    798,
+    576,
+    871,
+    601
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "dau"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Cheng Han-shu",
+   "bbox": [
+    855,
+    611,
+    1052,
+    636
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "lmd"
+  },
+  {
+   "cat": "DATE",
+   "text": "5/28",
+   "bbox": [
+    296,
+    655,
+    342,
+    674
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "李淑娟",
+   "bbox": [
+    502,
+    749,
+    574,
+    774
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "wife"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "南投縣鹿谷鄉中正路二段148號",
+   "bbox": [
+    604,
+    745,
+    931,
+    773
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "QUASI_IDENTIFIER",
+   "text": "the last traditional tea-roasting master still working in Lugu Township",
+   "bbox": [
+    336,
+    781,
+    1044,
+    810
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Lee Han-kuan",
+   "bbox": [
+    108,
+    920,
+    290,
+    939
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "ir"
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/06/03",
+   "bbox": [
+    327,
+    918,
+    445,
+    937
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Mr. Chang",
+   "bbox": [
+    109,
+    996,
+    218,
+    1020
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_en"
+  },
+  {
+   "cat": "DATE",
+   "text": "Jun 17, 2026",
+   "bbox": [
+    417,
+    995,
+    549,
+    1017
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Lai Yu-shu",
+   "bbox": [
+    323,
+    1088,
+    475,
+    1108
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "7/1",
+   "bbox": [
+    513,
+    1088,
+    546,
+    1106
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張素珍",
+   "bbox": [
+    745,
+    1086,
+    817,
+    1112
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "dau"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0963-831-262",
+   "bbox": [
+    829,
+    1085,
+    975,
+    1103
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "SIGNATURE",
+   "text": "Lai Yu-shu",
+   "bbox": [
+    504,
+    1588,
+    719,
+    1648
+   ],
+   "role": "professional",
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "67",
+   "bbox": [
+    352,
+    244,
+    378,
+    261
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Klebsiella pneumoniae liver abscess with bacteremia",
+   "bbox": [
+    104,
+    445,
+    638,
+    472
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Type 2 diabetes mellitus, poorly controlled",
+   "bbox": [
+    105,
+    484,
+    540,
+    510
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "HbA1c 11.2%",
+   "bbox": [
+    554,
+    482,
+    699,
+    502
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "6.2 cm multiloculated liver abscess",
+   "bbox": [
+    388,
+    878,
+    742,
+    899
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "Pigtail drainage",
+   "bbox": [
+    754,
+    877,
+    913,
+    901
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Ceftriaxone 2 g IV QD",
+   "bbox": [
+    109,
+    957,
+    340,
+    982
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "ciprofloxacin 500 mg PO BID",
+   "bbox": [
+    522,
+    953,
+    827,
+    979
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

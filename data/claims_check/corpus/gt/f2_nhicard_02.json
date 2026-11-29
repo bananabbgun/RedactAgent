@@ -1,0 +1,206 @@
+{
+ "id": "f2_nhicard_02",
+ "template": "nhi_card_zh",
+ "group": "F2",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "DATE",
+   "text": "115 11 20",
+   "bbox": [
+    966,
+    120,
+    1146,
+    135
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "郭美雲",
+   "bbox": [
+    206,
+    179,
+    284,
+    203
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "83 4 25",
+   "bbox": [
+    559,
+    176,
+    806,
+    192
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "P 1 0 5 8 1 1 7 1 1",
+   "bbox": [
+    302,
+    237,
+    811,
+    261
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "06-27859510",
+   "bbox": [
+    249,
+    565,
+    366,
+    580
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0965-478-565",
+   "bbox": [
+    517,
+    563,
+    641,
+    578
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "EMAIL",
+   "text": "chenchun-hsien@gmail.com",
+   "bbox": [
+    210,
+    609,
+    461,
+    629
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "5 8 0 2 6",
+   "bbox": [
+    203,
+    698,
+    319,
+    712
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "新竹市東區中山路二段132號一樓",
+   "bbox": [
+    363,
+    673,
+    656,
+    694
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "FACE_PHOTO",
+   "text": "portrait",
+   "bbox": [
+    901,
+    300,
+    1127,
+    578
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "郭美雲印",
+   "bbox": [
+    239,
+    733,
+    313,
+    807
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "郭美雲",
+   "bbox": [
+    265,
+    1216,
+    343,
+    1241
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "P105811711",
+   "bbox": [
+    265,
+    1277,
+    409,
+    1297
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0959-818-756",
+   "bbox": [
+    266,
+    1332,
+    390,
+    1347
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "郭美雲",
+   "bbox": [
+    933,
+    1214,
+    993,
+    1232
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "P105811711",
+   "bbox": [
+    934,
+    1322,
+    1046,
+    1337
+   ],
+   "role": "subject",
+   "ctx": "field"
+  }
+ ],
+ "keep": [],
+ "combo": [],
+ "combo_ctrl": []
+}

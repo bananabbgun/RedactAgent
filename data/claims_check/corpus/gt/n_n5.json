@@ -1,0 +1,377 @@
+{
+ "id": "n_n5",
+ "template": "narrative_zh",
+ "group": "N",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "李秀華",
+   "bbox": [
+    172,
+    197,
+    244,
+    220
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-5489889",
+   "bbox": [
+    780,
+    201,
+    920,
+    220
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "民國36年2月10日",
+   "bbox": [
+    779,
+    244,
+    954,
+    269
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "H251232234",
+   "bbox": [
+    243,
+    286,
+    360,
+    305
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "許美惠",
+   "bbox": [
+    779,
+    288,
+    851,
+    311
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "民國115年9月24日",
+   "bbox": [
+    219,
+    329,
+    405,
+    354
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "民國115年10月3日",
+   "bbox": [
+    779,
+    332,
+    965,
+    357
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "9月24日",
+   "bbox": [
+    227,
+    577,
+    309,
+    600
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "林冠廷",
+   "bbox": [
+    620,
+    579,
+    693,
+    603
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "grand"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Siti Rahayu",
+   "bbox": [
+    109,
+    616,
+    220,
+    637
+   ],
+   "role": "other",
+   "ctx": "prose",
+   "pid": "carer"
+  },
+  {
+   "cat": "QUASI_IDENTIFIER",
+   "text": "是大武鄉唯一的接骨師",
+   "bbox": [
+    436,
+    615,
+    676,
+    641
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "臺東縣大武鄉大武村復興路23號",
+   "bbox": [
+    397,
+    654,
+    731,
+    680
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115/09/25",
+   "bbox": [
+    109,
+    747,
+    210,
+    768
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "許美惠",
+   "bbox": [
+    234,
+    747,
+    306,
+    770
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "att"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳美蘭",
+   "bbox": [
+    180,
+    785,
+    252,
+    808
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "anes"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "李",
+   "bbox": [
+    564,
+    825,
+    588,
+    848
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_hon"
+  },
+  {
+   "cat": "DATE",
+   "text": "115年10月3日",
+   "bbox": [
+    660,
+    825,
+    798,
+    849
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "林冠廷",
+   "bbox": [
+    251,
+    955,
+    324,
+    979
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "grand"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0919-862-121",
+   "bbox": [
+    395,
+    958,
+    522,
+    975
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "許美惠",
+   "bbox": [
+    216,
+    1605,
+    288,
+    1628
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "許美惠印",
+   "bbox": [
+    386,
+    1577,
+    478,
+    1669
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "79歲",
+   "bbox": [
+    279,
+    241,
+    325,
+    265
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "左側股骨頸骨折",
+   "bbox": [
+    110,
+    444,
+    278,
+    469
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Garden 第四型",
+   "bbox": [
+    302,
+    445,
+    455,
+    470
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "骨質疏鬆症",
+   "bbox": [
+    110,
+    482,
+    230,
+    507
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "左側人工半髖關節置換術",
+   "bbox": [
+    402,
+    747,
+    666,
+    774
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "脊髓麻醉",
+   "bbox": [
+    348,
+    786,
+    444,
+    810
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "血紅素 9.8 g/dL",
+   "bbox": [
+    516,
+    785,
+    677,
+    811
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Alendronate 70 mg 每週一次",
+   "bbox": [
+    107,
+    916,
+    395,
+    942
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "鈣片 600 mg 每日",
+   "bbox": [
+    419,
+    918,
+    595,
+    942
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

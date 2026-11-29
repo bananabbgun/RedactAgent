@@ -1,0 +1,281 @@
+{
+ "id": "c_c5_ctrl",
+ "template": "narrative_zh",
+ "group": "C",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "施金蓮",
+   "bbox": [
+    167,
+    200,
+    239,
+    223
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-8153139",
+   "bbox": [
+    775,
+    199,
+    915,
+    218
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "民國33年9月20日",
+   "bbox": [
+    775,
+    242,
+    950,
+    267
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "P245238092",
+   "bbox": [
+    239,
+    290,
+    352,
+    307
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "許進財",
+   "bbox": [
+    775,
+    287,
+    847,
+    310
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳建志",
+   "bbox": [
+    107,
+    618,
+    180,
+    641
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "son"
+  },
+  {
+   "cat": "DATE",
+   "text": "114/10/03",
+   "bbox": [
+    299,
+    618,
+    401,
+    639
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "高麗華",
+   "bbox": [
+    180,
+    975,
+    252,
+    1000
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "nurse"
+  },
+  {
+   "cat": "DATE",
+   "text": "115年1月29日",
+   "bbox": [
+    468,
+    975,
+    606,
+    998
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PHONE",
+   "text": "0971-625-501",
+   "bbox": [
+    204,
+    1016,
+    330,
+    1033
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "許進財",
+   "bbox": [
+    221,
+    1608,
+    294,
+    1631
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "許進財印",
+   "bbox": [
+    391,
+    1578,
+    484,
+    1670
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "82歲",
+   "bbox": [
+    275,
+    244,
+    321,
+    268
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "阿茲海默型失智症，中度",
+   "bbox": [
+    107,
+    448,
+    371,
+    472
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "高血壓",
+   "bbox": [
+    107,
+    485,
+    179,
+    510
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "MMSE 15分",
+   "bbox": [
+    108,
+    843,
+    230,
+    868
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "CDR 2",
+   "bbox": [
+    254,
+    846,
+    319,
+    863
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "腦部MRI：雙側海馬迴萎縮",
+   "bbox": [
+    343,
+    843,
+    627,
+    868
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Donepezil 5 mg 每日睡前",
+   "bbox": [
+    108,
+    938,
+    362,
+    961
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Amlodipine 5 mg 每日",
+   "bbox": [
+    385,
+    937,
+    606,
+    960
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": [
+  {
+   "group": "C5",
+   "text": "年輕時務農",
+   "bbox": [
+    108,
+    712,
+    228,
+    736
+   ]
+  },
+  {
+   "group": "C5",
+   "text": "臺東市",
+   "bbox": [
+    348,
+    710,
+    420,
+    735
+   ]
+  },
+  {
+   "group": "C5",
+   "text": "育有兩名子女",
+   "bbox": [
+    108,
+    750,
+    252,
+    774
+   ]
+  }
+ ]
+}

@@ -1,0 +1,253 @@
+{
+ "id": "f1_referral_01",
+ "template": "nhi_referral_zh",
+ "group": "F1",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "王文彬",
+   "bbox": [
+    182,
+    240,
+    248,
+    261
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "47 1 19",
+   "bbox": [
+    508,
+    240,
+    832,
+    258
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "H142518327",
+   "bbox": [
+    889,
+    238,
+    1013,
+    256
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "王家榮",
+   "bbox": [
+    182,
+    313,
+    248,
+    334
+   ],
+   "role": "family",
+   "ctx": "field",
+   "pid": "rel"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0930-461-442",
+   "bbox": [
+    329,
+    315,
+    451,
+    330
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "新北市板橋區文化路一段280號五樓",
+   "bbox": [
+    512,
+    311,
+    811,
+    331
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "王",
+   "bbox": [
+    183,
+    447,
+    202,
+    462
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_hon"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/05/28",
+   "bbox": [
+    240,
+    447,
+    327,
+    461
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115/06/07",
+   "bbox": [
+    249,
+    697,
+    336,
+    711
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/06/14",
+   "bbox": [
+    714,
+    694,
+    801,
+    708
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "魏志偉",
+   "bbox": [
+    220,
+    919,
+    286,
+    940
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "doc"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "魏志偉印",
+   "bbox": [
+    860,
+    882,
+    918,
+    940
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115 6 17",
+   "bbox": [
+    213,
+    979,
+    487,
+    997
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115 6 23",
+   "bbox": [
+    729,
+    966,
+    1111,
+    982
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳碧霞",
+   "bbox": [
+    609,
+    1025,
+    666,
+    1043
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "doc2"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/09/15",
+   "bbox": [
+    233,
+    1107,
+    321,
+    1121
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "dx",
+   "text": "冠狀動脈疾病",
+   "bbox": [
+    698,
+    532,
+    812,
+    549
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "高血壓",
+   "bbox": [
+    698,
+    564,
+    755,
+    581
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "心臟超音波：LVEF 52%，下壁運動減弱。",
+   "bbox": [
+    249,
+    711,
+    608,
+    732
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Aspirin 100mg",
+   "bbox": [
+    928,
+    659,
+    1053,
+    678
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

@@ -1,0 +1,284 @@
+{
+ "id": "c_c6_ctrl",
+ "template": "narrative_zh",
+ "group": "C",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳志偉",
+   "bbox": [
+    171,
+    197,
+    243,
+    221
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-3770957",
+   "bbox": [
+    779,
+    201,
+    919,
+    219
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "民國88年12月21日",
+   "bbox": [
+    779,
+    244,
+    965,
+    269
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "J120910186",
+   "bbox": [
+    240,
+    286,
+    350,
+    308
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "葉俊傑",
+   "bbox": [
+    779,
+    288,
+    852,
+    312
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/05/15",
+   "bbox": [
+    227,
+    540,
+    329,
+    561
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115年5月21日",
+   "bbox": [
+    109,
+    577,
+    247,
+    600
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "許佳玲",
+   "bbox": [
+    325,
+    710,
+    397,
+    733
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "mom"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "梁淑珍",
+   "bbox": [
+    619,
+    899,
+    691,
+    923
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "physio"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳",
+   "bbox": [
+    420,
+    936,
+    444,
+    959
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_hon"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0919-642-984",
+   "bbox": [
+    540,
+    939,
+    666,
+    956
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "葉俊傑",
+   "bbox": [
+    216,
+    1605,
+    290,
+    1629
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "葉俊傑印",
+   "bbox": [
+    386,
+    1577,
+    479,
+    1669
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "27歲",
+   "bbox": [
+    279,
+    241,
+    325,
+    266
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "右膝前十字韌帶斷裂",
+   "bbox": [
+    110,
+    445,
+    326,
+    470
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "內側半月板破裂",
+   "bbox": [
+    350,
+    445,
+    518,
+    471
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "關節鏡前十字韌帶重建術",
+   "bbox": [
+    295,
+    577,
+    559,
+    603
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "膝關節活動度 0-95度",
+   "bbox": [
+    108,
+    803,
+    323,
+    828
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Celecoxib 200 mg 每日",
+   "bbox": [
+    108,
+    897,
+    331,
+    921
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "物理治療",
+   "bbox": [
+    403,
+    898,
+    499,
+    922
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": [
+  {
+   "group": "C6",
+   "text": "在辦公大樓擔任清潔員",
+   "bbox": [
+    109,
+    671,
+    349,
+    696
+   ]
+  },
+  {
+   "group": "C6",
+   "text": "基隆市仁愛區",
+   "bbox": [
+    397,
+    671,
+    541,
+    697
+   ]
+  },
+  {
+   "group": "C6",
+   "text": "家中排行老二",
+   "bbox": [
+    109,
+    709,
+    253,
+    733
+   ]
+  }
+ ]
+}

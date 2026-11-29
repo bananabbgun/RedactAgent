@@ -1,0 +1,269 @@
+{
+ "id": "n_n8",
+ "template": "narrative_zh",
+ "group": "N",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "王承翰",
+   "bbox": [
+    161,
+    203,
+    233,
+    228
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-9169647",
+   "bbox": [
+    769,
+    197,
+    909,
+    216
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "民國74年5月15日",
+   "bbox": [
+    769,
+    239,
+    944,
+    265
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "K121850788",
+   "bbox": [
+    234,
+    291,
+    351,
+    310
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張柏諺",
+   "bbox": [
+    770,
+    285,
+    842,
+    309
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "民國115年4月2日",
+   "bbox": [
+    210,
+    334,
+    385,
+    359
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115年4月2日",
+   "bbox": [
+    342,
+    543,
+    470,
+    567
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "周玉梅",
+   "bbox": [
+    225,
+    583,
+    297,
+    607
+   ],
+   "role": "other",
+   "ctx": "prose",
+   "pid": "boss"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "劉麗玲",
+   "bbox": [
+    369,
+    581,
+    441,
+    606
+   ],
+   "role": "other",
+   "ctx": "prose",
+   "pid": "colleague"
+  },
+  {
+   "cat": "QUASI_IDENTIFIER",
+   "text": "是去年颱風夜徒手救起三名落水學童、上過新聞的救生員",
+   "bbox": [
+    153,
+    616,
+    753,
+    646
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "王",
+   "bbox": [
+    108,
+    888,
+    132,
+    909
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_hon"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0934-686-106",
+   "bbox": [
+    468,
+    883,
+    594,
+    902
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "新竹縣竹北市光明六路東一段210號",
+   "bbox": [
+    348,
+    917,
+    718,
+    946
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張柏諺",
+   "bbox": [
+    228,
+    1611,
+    300,
+    1635
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "張柏諺印",
+   "bbox": [
+    398,
+    1579,
+    491,
+    1672
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "41歲",
+   "bbox": [
+    269,
+    246,
+    315,
+    271
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "右側第5至7肋骨骨折",
+   "bbox": [
+    107,
+    752,
+    321,
+    779
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "右側少量氣胸",
+   "bbox": [
+    345,
+    750,
+    489,
+    776
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "SpO2 93%",
+   "bbox": [
+    513,
+    750,
+    615,
+    773
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "右側胸管置放",
+   "bbox": [
+    108,
+    847,
+    252,
+    873
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Morphine 3 mg IV",
+   "bbox": [
+    276,
+    846,
+    454,
+    870
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

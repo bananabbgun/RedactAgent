@@ -1,0 +1,289 @@
+{
+ "id": "n_n6",
+ "template": "narrative_zh",
+ "group": "N",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃麗珍",
+   "bbox": [
+    177,
+    193,
+    249,
+    218
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-7040328",
+   "bbox": [
+    785,
+    202,
+    925,
+    222
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "民國81年11月23日",
+   "bbox": [
+    784,
+    245,
+    970,
+    271
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "A246792511",
+   "bbox": [
+    246,
+    284,
+    363,
+    303
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張明宗",
+   "bbox": [
+    783,
+    289,
+    856,
+    314
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "QUASI_IDENTIFIER",
+   "text": "去年全國技能競賽美髮職類金牌得主",
+   "bbox": [
+    254,
+    574,
+    638,
+    604
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115/07/12",
+   "bbox": [
+    327,
+    614,
+    428,
+    635
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "卓柏霖",
+   "bbox": [
+    500,
+    615,
+    572,
+    639
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "ex"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "白柏宏",
+   "bbox": [
+    277,
+    783,
+    349,
+    806
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "social"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃",
+   "bbox": [
+    108,
+    818,
+    133,
+    843
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_hon"
+  },
+  {
+   "cat": "DATE",
+   "text": "8月16日",
+   "bbox": [
+    348,
+    821,
+    430,
+    846
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PHONE",
+   "text": "0940-473-558",
+   "bbox": [
+    324,
+    861,
+    450,
+    880
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "新北市三重區重新路四段77號",
+   "bbox": [
+    522,
+    861,
+    832,
+    890
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張明宗",
+   "bbox": [
+    210,
+    1602,
+    283,
+    1627
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "張明宗印",
+   "bbox": [
+    380,
+    1575,
+    473,
+    1668
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "34歲",
+   "bbox": [
+    284,
+    239,
+    330,
+    263
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "重度憂鬱症，單次發作",
+   "bbox": [
+    113,
+    440,
+    354,
+    468
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "F32.2",
+   "bbox": [
+    377,
+    446,
+    430,
+    463
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "失眠症",
+   "bbox": [
+    113,
+    478,
+    185,
+    503
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Sertraline 50 mg 每日睡前",
+   "bbox": [
+    109,
+    742,
+    370,
+    769
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Trazodone 25 mg 睡前需要時",
+   "bbox": [
+    393,
+    746,
+    689,
+    774
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "PHQ-9 22分",
+   "bbox": [
+    107,
+    949,
+    228,
+    976
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "C-SSRS 中度風險",
+   "bbox": [
+    252,
+    952,
+    428,
+    979
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

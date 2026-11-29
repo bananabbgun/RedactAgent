@@ -1,0 +1,325 @@
+{
+ "id": "n_n7",
+ "template": "narrative_zh",
+ "group": "N",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳世昌",
+   "bbox": [
+    163,
+    202,
+    235,
+    226
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-8972591",
+   "bbox": [
+    771,
+    198,
+    911,
+    217
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "民國63年9月5日",
+   "bbox": [
+    771,
+    240,
+    935,
+    266
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "E152764169",
+   "bbox": [
+    235,
+    291,
+    350,
+    309
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "徐靜宜",
+   "bbox": [
+    771,
+    285,
+    843,
+    309
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "吳秀蘭",
+   "bbox": [
+    201,
+    450,
+    273,
+    474
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "ref"
+  },
+  {
+   "cat": "DATE",
+   "text": "民國112年3月3日",
+   "bbox": [
+    223,
+    543,
+    399,
+    568
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "QUASI_IDENTIFIER",
+   "text": "是大埤鄉首位接受腎臟移植的居民",
+   "bbox": [
+    566,
+    539,
+    927,
+    565
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115/04/16",
+   "bbox": [
+    226,
+    582,
+    327,
+    603
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "游志明",
+   "bbox": [
+    226,
+    620,
+    298,
+    644
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "coord"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "李秀珍",
+   "bbox": [
+    658,
+    616,
+    730,
+    641
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "wife"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0920-656-941",
+   "bbox": [
+    420,
+    846,
+    546,
+    864
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "雲林縣大埤鄉南和村南平路8號",
+   "bbox": [
+    618,
+    840,
+    941,
+    867
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "徐靜宜",
+   "bbox": [
+    204,
+    884,
+    276,
+    907
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "115年6月15日",
+   "bbox": [
+    300,
+    882,
+    438,
+    907
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "徐靜宜",
+   "bbox": [
+    226,
+    1610,
+    298,
+    1633
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "徐靜宜印",
+   "bbox": [
+    396,
+    1579,
+    488,
+    1672
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "52歲",
+   "bbox": [
+    271,
+    245,
+    317,
+    270
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "屍腎移植",
+   "bbox": [
+    446,
+    542,
+    543,
+    566
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "急性排斥",
+   "bbox": [
+    375,
+    580,
+    471,
+    605
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "類固醇脈衝治療",
+   "bbox": [
+    519,
+    578,
+    687,
+    604
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "Creatinine 1.6 mg/dL",
+   "bbox": [
+    107,
+    714,
+    315,
+    737
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "Tacrolimus 谷值 6.8 ng/mL",
+   "bbox": [
+    339,
+    711,
+    609,
+    736
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "eGFR 45",
+   "bbox": [
+    633,
+    712,
+    720,
+    730
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Mycophenolate",
+   "bbox": [
+    323,
+    807,
+    475,
+    830
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Tacrolimus 2 mg 每日兩次",
+   "bbox": [
+    546,
+    803,
+    811,
+    830
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

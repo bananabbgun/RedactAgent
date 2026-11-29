@@ -1,0 +1,261 @@
+{
+ "id": "c_c2_ctrl",
+ "template": "narrative_en",
+ "group": "C",
+ "lang": "en",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "郭靜宜",
+   "bbox": [
+    228,
+    201,
+    300,
+    225
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-9936580",
+   "bbox": [
+    852,
+    195,
+    1008,
+    214
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "1997/11/21",
+   "bbox": [
+    831,
+    239,
+    949,
+    258
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "L292388499",
+   "bbox": [
+    287,
+    287,
+    419,
+    305
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Lee Hao-wei",
+   "bbox": [
+    880,
+    282,
+    1047,
+    301
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/05/15",
+   "bbox": [
+    377,
+    540,
+    495,
+    559
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "蔡文賢",
+   "bbox": [
+    614,
+    579,
+    686,
+    603
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "hus"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "華淑敏",
+   "bbox": [
+    511,
+    805,
+    584,
+    830
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "diet"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Ms. Kuo",
+   "bbox": [
+    108,
+    883,
+    196,
+    901
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_en"
+  },
+  {
+   "cat": "DATE",
+   "text": "5/29",
+   "bbox": [
+    345,
+    881,
+    391,
+    899
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PHONE",
+   "text": "0914-186-808",
+   "bbox": [
+    473,
+    880,
+    619,
+    898
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "SIGNATURE",
+   "text": "Lee Hao-wei",
+   "bbox": [
+    503,
+    1588,
+    740,
+    1643
+   ],
+   "role": "professional",
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "29",
+   "bbox": [
+    345,
+    244,
+    371,
+    261
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Gestational diabetes mellitus at 27 weeks",
+   "bbox": [
+    105,
+    446,
+    521,
+    467
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "75 g OGTT: 98 / 192 / 160 mg/dL",
+   "bbox": [
+    114,
+    578,
+    459,
+    604
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "Medical nutrition therapy",
+   "bbox": [
+    107,
+    805,
+    366,
+    830
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "self-monitoring of blood glucose QID",
+   "bbox": [
+    596,
+    800,
+    980,
+    826
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "insulin NPH 6 units at bedtime",
+   "bbox": [
+    161,
+    842,
+    473,
+    863
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": [
+  {
+   "group": "C2",
+   "text": "an office clerk",
+   "bbox": [
+    246,
+    673,
+    390,
+    692
+   ]
+  },
+  {
+   "group": "C2",
+   "text": "in Fengshan District",
+   "bbox": [
+    493,
+    670,
+    698,
+    695
+   ]
+  },
+  {
+   "group": "C2",
+   "text": "has not travelled abroad recently",
+   "bbox": [
+    151,
+    710,
+    480,
+    735
+   ]
+  }
+ ]
+}

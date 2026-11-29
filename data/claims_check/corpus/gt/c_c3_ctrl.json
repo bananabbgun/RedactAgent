@@ -1,0 +1,248 @@
+{
+ "id": "c_c3_ctrl",
+ "template": "narrative_en",
+ "group": "C",
+ "lang": "en",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "方淑芬",
+   "bbox": [
+    230,
+    199,
+    302,
+    225
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-2958083",
+   "bbox": [
+    854,
+    196,
+    1010,
+    215
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "2017/02/25",
+   "bbox": [
+    832,
+    240,
+    950,
+    258
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "T290597746",
+   "bbox": [
+    289,
+    287,
+    421,
+    304
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Chang Pei-chih",
+   "bbox": [
+    882,
+    283,
+    1077,
+    307
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "賴禹彤",
+   "bbox": [
+    492,
+    579,
+    564,
+    603
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "mom"
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/02/28",
+   "bbox": [
+    602,
+    577,
+    720,
+    595
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "1/19",
+   "bbox": [
+    729,
+    614,
+    775,
+    633
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Chang Pei-chih",
+   "bbox": [
+    348,
+    917,
+    543,
+    941
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "att"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0979-186-566",
+   "bbox": [
+    719,
+    917,
+    865,
+    935
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "SIGNATURE",
+   "text": "Chang Pei-chih",
+   "bbox": [
+    505,
+    1588,
+    787,
+    1648
+   ],
+   "role": "professional",
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "9",
+   "bbox": [
+    346,
+    243,
+    359,
+    260
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Moderate persistent asthma",
+   "bbox": [
+    106,
+    446,
+    383,
+    470
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Allergic rhinitis",
+   "bbox": [
+    106,
+    484,
+    266,
+    508
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Budesonide/formoterol 80/4.5 µg 1 puff BID",
+   "bbox": [
+    108,
+    841,
+    563,
+    866
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "montelukast 5 mg QD",
+   "bbox": [
+    724,
+    840,
+    947,
+    864
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "Peak flow 210 L/min (72% predicted)",
+   "bbox": [
+    108,
+    880,
+    490,
+    904
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": [
+  {
+   "group": "C3",
+   "text": "attends a public elementary school in Tainan",
+   "bbox": [
+    151,
+    709,
+    602,
+    734
+   ]
+  },
+  {
+   "group": "C3",
+   "text": "Her mother works in retail",
+   "bbox": [
+    107,
+    748,
+    373,
+    767
+   ]
+  },
+  {
+   "group": "C3",
+   "text": "She has one older brother",
+   "bbox": [
+    384,
+    747,
+    644,
+    766
+   ]
+  }
+ ]
+}

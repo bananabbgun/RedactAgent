@@ -1,0 +1,206 @@
+{
+ "id": "f2_nhicard_00",
+ "template": "nhi_card_zh",
+ "group": "F2",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "DATE",
+   "text": "115 12 8",
+   "bbox": [
+    975,
+    125,
+    1155,
+    140
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張俊豪",
+   "bbox": [
+    215,
+    174,
+    293,
+    199
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "45 5 17",
+   "bbox": [
+    568,
+    178,
+    815,
+    193
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "K 2 4 0 7 7 2 0 6 9",
+   "bbox": [
+    309,
+    238,
+    819,
+    259
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "08-20072041",
+   "bbox": [
+    253,
+    562,
+    370,
+    576
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0926-148-228",
+   "bbox": [
+    521,
+    563,
+    645,
+    577
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "EMAIL",
+   "text": "suhsiu-chin@gmail.com",
+   "bbox": [
+    213,
+    606,
+    424,
+    625
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "4 5 7 3 7",
+   "bbox": [
+    206,
+    693,
+    321,
+    708
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "新竹市北區忠孝東路一段119號",
+   "bbox": [
+    366,
+    672,
+    639,
+    691
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "FACE_PHOTO",
+   "text": "portrait",
+   "bbox": [
+    907,
+    305,
+    1132,
+    582
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "張俊豪印",
+   "bbox": [
+    240,
+    728,
+    315,
+    803
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張俊豪",
+   "bbox": [
+    261,
+    1213,
+    339,
+    1237
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "K240772069",
+   "bbox": [
+    260,
+    1274,
+    403,
+    1293
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0918-393-156",
+   "bbox": [
+    260,
+    1329,
+    384,
+    1343
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張俊豪",
+   "bbox": [
+    929,
+    1218,
+    989,
+    1236
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "K240772069",
+   "bbox": [
+    928,
+    1327,
+    1040,
+    1342
+   ],
+   "role": "subject",
+   "ctx": "field"
+  }
+ ],
+ "keep": [],
+ "combo": [],
+ "combo_ctrl": []
+}

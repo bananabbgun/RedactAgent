@@ -1,0 +1,318 @@
+{
+ "id": "n_n3",
+ "template": "narrative_en",
+ "group": "N",
+ "lang": "en",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "蘇淑貞",
+   "bbox": [
+    239,
+    196,
+    311,
+    220
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-5475571",
+   "bbox": [
+    863,
+    200,
+    1019,
+    219
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "1995/12/27",
+   "bbox": [
+    840,
+    243,
+    958,
+    262
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "F288149364",
+   "bbox": [
+    296,
+    283,
+    427,
+    301
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Hsu Shu-han",
+   "bbox": [
+    889,
+    287,
+    1059,
+    307
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/09/03",
+   "bbox": [
+    289,
+    326,
+    407,
+    345
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/09/08",
+   "bbox": [
+    840,
+    331,
+    959,
+    350
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "9/3",
+   "bbox": [
+    693,
+    578,
+    727,
+    596
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/08/22",
+   "bbox": [
+    507,
+    614,
+    625,
+    633
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Tsai Hsin-po",
+   "bbox": [
+    663,
+    615,
+    832,
+    640
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "prev"
+  },
+  {
+   "cat": "QUASI_IDENTIFIER",
+   "text": "the head nurse of the Wang-an Township health station",
+   "bbox": [
+    444,
+    652,
+    1003,
+    679
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃勝雄",
+   "bbox": [
+    849,
+    789,
+    921,
+    814
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "hus"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0951-492-823",
+   "bbox": [
+    935,
+    789,
+    1081,
+    807
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Ms. Su",
+   "bbox": [
+    274,
+    821,
+    345,
+    839
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_en"
+  },
+  {
+   "cat": "DATE",
+   "text": "Sep 8, 2026",
+   "bbox": [
+    544,
+    823,
+    665,
+    846
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "高雄市苓雅區四維三路76巷5號",
+   "bbox": [
+    108,
+    858,
+    435,
+    885
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Hsu Shu-han",
+   "bbox": [
+    390,
+    953,
+    560,
+    972
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "att"
+  },
+  {
+   "cat": "SIGNATURE",
+   "text": "Hsu Shu-han",
+   "bbox": [
+    496,
+    1588,
+    742,
+    1635
+   ],
+   "role": "professional",
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "31",
+   "bbox": [
+    354,
+    240,
+    380,
+    257
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Preterm labour at 32+3 weeks",
+   "bbox": [
+    112,
+    441,
+    413,
+    461
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "G2P1",
+   "bbox": [
+    425,
+    444,
+    483,
+    462
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Gestational diabetes, diet-controlled",
+   "bbox": [
+    111,
+    479,
+    476,
+    504
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Nifedipine 10 mg PO Q6H",
+   "bbox": [
+    108,
+    743,
+    380,
+    768
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "betamethasone 12 mg IM x2",
+   "bbox": [
+    428,
+    745,
+    717,
+    771
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "Cervical length 28 mm",
+   "bbox": [
+    377,
+    783,
+    609,
+    808
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

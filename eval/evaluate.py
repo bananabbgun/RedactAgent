@@ -36,6 +36,7 @@ from redactagent.schema import CATEGORIES  # noqa: E402
 DATA = ROOT / "data" / "synthetic"
 OUT = ROOT / "eval" / "results"
 HW_LABEL = "Apple M5 laptop, 24 GB, Ollama"
+POLICY = "strict"  # --policy: purpose policy applied to every page (data/claims_check runs strict and research)
 ABLATIONS = {
     "A_deterministic": {"rule", "cv"},
     "B_plus_llm": {"rule", "cv", "llm"},
@@ -91,7 +92,7 @@ def run_corpus(limit: int | None):
         if raw.exists():
             continue
         data = (DATA / "images" / f"{doc['id']}.jpg").read_bytes()
-        job = pipe.new_job(f"{doc['id']}.jpg", "strict", layers=("rules", "llm"))
+        job = pipe.new_job(f"{doc['id']}.jpg", POLICY, layers=("rules", "llm"))
         t = time.perf_counter()
         pipe.run(job, data)
         if job.status != "done":
@@ -137,7 +138,7 @@ def run_concurrent(limit: int | None, workers: int):
 
     def one(doc):
         data = (DATA / "images" / f"{doc['id']}.jpg").read_bytes()
-        job = pipe.new_job(f"{doc['id']}.jpg", "strict")
+        job = pipe.new_job(f"{doc['id']}.jpg", POLICY)
         pipe.run(job, data)
         if job.status != "done":
             return doc["id"], job.error
@@ -281,7 +282,9 @@ if __name__ == "__main__":
     ap.add_argument("--workers", type=int, default=0, help=">0: concurrent mode with N pages in flight")
     ap.add_argument("--label", help="hardware label printed in RESULTS.md")
     ap.add_argument("--data", help="corpus directory (default data/synthetic)")
+    ap.add_argument("--policy", default="strict", help="purpose policy id (default strict)")
     args = ap.parse_args()
+    POLICY = args.policy
     if args.data:
         DATA = Path(args.data).resolve()
     if args.out:

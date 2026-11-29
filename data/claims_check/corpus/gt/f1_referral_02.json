@@ -1,0 +1,253 @@
+{
+ "id": "f1_referral_02",
+ "template": "nhi_referral_zh",
+ "group": "F1",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "徐美雲",
+   "bbox": [
+    189,
+    236,
+    255,
+    256
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "46 4 22",
+   "bbox": [
+    515,
+    241,
+    839,
+    258
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "L205797457",
+   "bbox": [
+    896,
+    242,
+    1016,
+    259
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "蔡文章",
+   "bbox": [
+    188,
+    308,
+    254,
+    328
+   ],
+   "role": "family",
+   "ctx": "field",
+   "pid": "rel"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0946-910-964",
+   "bbox": [
+    335,
+    313,
+    457,
+    327
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "新竹市東區自由路一段183號八樓",
+   "bbox": [
+    518,
+    312,
+    798,
+    331
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Maria Santos",
+   "bbox": [
+    245,
+    443,
+    359,
+    458
+   ],
+   "role": "other",
+   "ctx": "prose",
+   "pid": "carer"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "蔡文章",
+   "bbox": [
+    454,
+    442,
+    511,
+    461
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "rel"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/09/16",
+   "bbox": [
+    251,
+    693,
+    338,
+    708
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/09/23",
+   "bbox": [
+    716,
+    695,
+    803,
+    710
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "蔡志賢",
+   "bbox": [
+    220,
+    915,
+    286,
+    936
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "doc"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "蔡志賢印",
+   "bbox": [
+    860,
+    885,
+    918,
+    943
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115 9 26",
+   "bbox": [
+    212,
+    976,
+    486,
+    993
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115 10 2",
+   "bbox": [
+    728,
+    969,
+    1110,
+    985
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃子豪",
+   "bbox": [
+    607,
+    1025,
+    664,
+    1041
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "doc2"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/12/25",
+   "bbox": [
+    231,
+    1103,
+    318,
+    1118
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "dx",
+   "text": "右眼老年性白內障",
+   "bbox": [
+    701,
+    533,
+    853,
+    551
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "第二型糖尿病",
+   "bbox": [
+    701,
+    565,
+    815,
+    583
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "視力：右眼0.2，左眼0.8。",
+   "bbox": [
+    251,
+    709,
+    476,
+    729
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Metformin 500mg",
+   "bbox": [
+    931,
+    663,
+    1081,
+    682
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

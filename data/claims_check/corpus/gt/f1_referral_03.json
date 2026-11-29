@@ -1,0 +1,253 @@
+{
+ "id": "f1_referral_03",
+ "template": "nhi_referral_zh",
+ "group": "F1",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃美英",
+   "bbox": [
+    184,
+    239,
+    250,
+    259
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "55 4 6",
+   "bbox": [
+    510,
+    240,
+    834,
+    257
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "E285540279",
+   "bbox": [
+    891,
+    240,
+    1014,
+    257
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃素珍",
+   "bbox": [
+    185,
+    312,
+    251,
+    331
+   ],
+   "role": "family",
+   "ctx": "field",
+   "pid": "rel"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0956-979-887",
+   "bbox": [
+    332,
+    314,
+    454,
+    329
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "臺南市東區文化路103巷330號",
+   "bbox": [
+    515,
+    312,
+    771,
+    330
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃素珍",
+   "bbox": [
+    223,
+    444,
+    280,
+    461
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "rel"
+  },
+  {
+   "cat": "DATE",
+   "text": "115年6月23日",
+   "bbox": [
+    318,
+    443,
+    441,
+    461
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115/07/03",
+   "bbox": [
+    250,
+    696,
+    337,
+    710
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/07/10",
+   "bbox": [
+    715,
+    695,
+    802,
+    709
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "張淑娟",
+   "bbox": [
+    220,
+    918,
+    286,
+    939
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "doc"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "張淑娟印",
+   "bbox": [
+    860,
+    883,
+    918,
+    941
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115 7 13",
+   "bbox": [
+    212,
+    978,
+    486,
+    995
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115 7 19",
+   "bbox": [
+    728,
+    968,
+    1110,
+    983
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "王美華",
+   "bbox": [
+    608,
+    1025,
+    665,
+    1042
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "doc2"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/10/11",
+   "bbox": [
+    233,
+    1106,
+    320,
+    1120
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "dx",
+   "text": "左側乳房腫塊",
+   "bbox": [
+    699,
+    533,
+    813,
+    550
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "乳癌家族史",
+   "bbox": [
+    699,
+    565,
+    794,
+    582
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "乳房超音波：BI-RADS 4B，1.8公分。",
+   "bbox": [
+    250,
+    711,
+    574,
+    731
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "無",
+   "bbox": [
+    929,
+    659,
+    948,
+    676
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

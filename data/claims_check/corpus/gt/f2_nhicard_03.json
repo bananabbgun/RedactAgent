@@ -1,0 +1,230 @@
+{
+ "id": "f2_nhicard_03",
+ "template": "nhi_card_zh",
+ "group": "F2",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "DATE",
+   "text": "115 7 19",
+   "bbox": [
+    967,
+    121,
+    1147,
+    136
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "蘇淑娟",
+   "bbox": [
+    208,
+    178,
+    286,
+    204
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "81 6 20",
+   "bbox": [
+    561,
+    177,
+    808,
+    192
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "E 2 3 6 3 2 6 3 0 3",
+   "bbox": [
+    303,
+    238,
+    812,
+    260
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "黃俊雄",
+   "bbox": [
+    557,
+    415,
+    617,
+    433
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "04-24826323",
+   "bbox": [
+    250,
+    565,
+    367,
+    579
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0980-497-675",
+   "bbox": [
+    518,
+    563,
+    642,
+    578
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "EMAIL",
+   "text": "linli-chu@yahoo.com",
+   "bbox": [
+    210,
+    609,
+    394,
+    629
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "7 6 8 7 5",
+   "bbox": [
+    204,
+    697,
+    319,
+    712
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "新北市中和區建國路二段90號一樓",
+   "bbox": [
+    364,
+    673,
+    666,
+    694
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "FACE_PHOTO",
+   "text": "portrait",
+   "bbox": [
+    902,
+    301,
+    1128,
+    578
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "劉玉琴",
+   "bbox": [
+    289,
+    750,
+    367,
+    774
+   ],
+   "role": "family",
+   "ctx": "field"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "劉玉琴印",
+   "bbox": [
+    419,
+    729,
+    494,
+    803
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "蘇淑娟",
+   "bbox": [
+    264,
+    1216,
+    342,
+    1241
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "E236326303",
+   "bbox": [
+    264,
+    1276,
+    408,
+    1296
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0948-195-641",
+   "bbox": [
+    265,
+    1331,
+    389,
+    1346
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "蘇淑娟",
+   "bbox": [
+    932,
+    1215,
+    992,
+    1233
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "E236326303",
+   "bbox": [
+    933,
+    1323,
+    1045,
+    1338
+   ],
+   "role": "subject",
+   "ctx": "field"
+  }
+ ],
+ "keep": [],
+ "combo": [],
+ "combo_ctrl": []
+}

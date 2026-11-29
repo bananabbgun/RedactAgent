@@ -1,0 +1,269 @@
+{
+ "id": "n_n2",
+ "template": "narrative_en",
+ "group": "N",
+ "lang": "en",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "江志明",
+   "bbox": [
+    235,
+    198,
+    307,
+    222
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-9339688",
+   "bbox": [
+    859,
+    199,
+    1015,
+    217
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "2015/05/19",
+   "bbox": [
+    837,
+    242,
+    955,
+    260
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "K108952814",
+   "bbox": [
+    293,
+    285,
+    428,
+    302
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Chang Shu-chih",
+   "bbox": [
+    886,
+    286,
+    1089,
+    309
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "許美珠",
+   "bbox": [
+    741,
+    541,
+    813,
+    565
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "mom"
+  },
+  {
+   "cat": "DATE",
+   "text": "2026/05/11",
+   "bbox": [
+    915,
+    540,
+    1033,
+    558
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "5/2",
+   "bbox": [
+    614,
+    577,
+    647,
+    595
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "許美慧",
+   "bbox": [
+    771,
+    579,
+    843,
+    604
+   ],
+   "role": "other",
+   "ctx": "prose",
+   "pid": "coach"
+  },
+  {
+   "cat": "QUASI_IDENTIFIER",
+   "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final",
+   "bbox": [
+    109,
+    651,
+    941,
+    677
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "Dr. Chang Shu-chih",
+   "bbox": [
+    284,
+    916,
+    487,
+    940
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "Jun 1, 2026",
+   "bbox": [
+    525,
+    918,
+    644,
+    939
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PHONE",
+   "text": "0979-930-194",
+   "bbox": [
+    827,
+    919,
+    973,
+    936
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "江志明",
+   "bbox": [
+    279,
+    956,
+    351,
+    980
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt"
+  },
+  {
+   "cat": "SIGNATURE",
+   "text": "Chang Shu-chih",
+   "bbox": [
+    500,
+    1589,
+    785,
+    1649
+   ],
+   "role": "professional",
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "11",
+   "bbox": [
+    359,
+    241,
+    385,
+    258
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "Medial epicondyle apophysitis, right elbow (Little League elbow)",
+   "bbox": [
+    109,
+    443,
+    773,
+    468
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "X-ray: widened medial epicondyle physis, 2 mm",
+   "bbox": [
+    108,
+    783,
+    599,
+    808
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "No throwing for 6 weeks",
+   "bbox": [
+    107,
+    877,
+    360,
+    901
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "ibuprofen 200 mg PO PRN",
+   "bbox": [
+    372,
+    878,
+    647,
+    902
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "physiotherapy",
+   "bbox": [
+    658,
+    879,
+    804,
+    903
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}

@@ -1,0 +1,346 @@
+{
+ "id": "c_c4_combo",
+ "template": "narrative_zh",
+ "group": "C",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "賴金龍",
+   "bbox": [
+    176,
+    194,
+    248,
+    218
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "MEDICAL_RECORD_NO",
+   "text": "MRN-1587508",
+   "bbox": [
+    784,
+    202,
+    924,
+    222
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "民國52年5月23日",
+   "bbox": [
+    783,
+    245,
+    959,
+    271
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "B143489196",
+   "bbox": [
+    247,
+    284,
+    361,
+    303
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳金龍",
+   "bbox": [
+    783,
+    289,
+    855,
+    314
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "DATE",
+   "text": "民國115年1月22日",
+   "bbox": [
+    222,
+    326,
+    409,
+    352
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "民國115年2月3日",
+   "bbox": [
+    782,
+    333,
+    958,
+    359
+   ],
+   "role": null,
+   "ctx": "field",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115年1月22日",
+   "bbox": [
+    613,
+    579,
+    752,
+    604
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "賴月英",
+   "bbox": [
+    111,
+    611,
+    183,
+    636
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "dau"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/01/25",
+   "bbox": [
+    108,
+    838,
+    209,
+    859
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳金龍",
+   "bbox": [
+    233,
+    838,
+    305,
+    863
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "att"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "郭秋香",
+   "bbox": [
+    227,
+    914,
+    300,
+    939
+   ],
+   "role": "professional",
+   "ctx": "prose",
+   "pid": "pod"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "賴",
+   "bbox": [
+    491,
+    917,
+    515,
+    941
+   ],
+   "role": "subject",
+   "ctx": "prose",
+   "pid": "pt_hon"
+  },
+  {
+   "cat": "DATE",
+   "text": "2月3日",
+   "bbox": [
+    587,
+    919,
+    657,
+    942
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PHONE",
+   "text": "0981-734-710",
+   "bbox": [
+    514,
+    1014,
+    640,
+    1032
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳金龍",
+   "bbox": [
+    211,
+    1602,
+    283,
+    1627
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "att"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "陳金龍印",
+   "bbox": [
+    380,
+    1575,
+    474,
+    1668
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "age",
+   "text": "63歲",
+   "bbox": [
+    283,
+    239,
+    330,
+    263
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "右足糖尿病足潰瘍併蜂窩性組織炎",
+   "bbox": [
+    113,
+    441,
+    473,
+    469
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "第二型糖尿病",
+   "bbox": [
+    112,
+    479,
+    257,
+    505
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "HbA1c 10.4%",
+   "bbox": [
+    303,
+    614,
+    434,
+    634
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "白血球 15,300",
+   "bbox": [
+    458,
+    615,
+    596,
+    640
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "清創手術",
+   "bbox": [
+    401,
+    840,
+    497,
+    865
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Piperacillin/tazobactam 4.5 g 每8小時",
+   "bbox": [
+    204,
+    876,
+    581,
+    904
+   ]
+  },
+  {
+   "kind": "proc",
+   "text": "負壓傷口治療",
+   "bbox": [
+    605,
+    881,
+    749,
+    907
+   ]
+  }
+ ],
+ "combo": [
+  {
+   "group": "C4",
+   "text": "遠洋漁船輪機長",
+   "bbox": [
+    182,
+    705,
+    350,
+    732
+   ]
+  },
+  {
+   "group": "C4",
+   "text": "連江縣東莒島",
+   "bbox": [
+    422,
+    709,
+    566,
+    734
+   ]
+  },
+  {
+   "group": "C4",
+   "text": "去年參與海上救難獲縣府表揚",
+   "bbox": [
+    109,
+    743,
+    422,
+    771
+   ]
+  }
+ ],
+ "combo_ctrl": []
+}

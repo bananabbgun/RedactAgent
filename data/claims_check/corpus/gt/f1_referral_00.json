@@ -1,0 +1,253 @@
+{
+ "id": "f1_referral_00",
+ "template": "nhi_referral_zh",
+ "group": "F1",
+ "lang": "zh",
+ "capture": "scan",
+ "width": 1240,
+ "height": 1754,
+ "items": [
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳明宗",
+   "bbox": [
+    194,
+    234,
+    260,
+    254
+   ],
+   "role": "subject",
+   "ctx": "field",
+   "pid": "pt"
+  },
+  {
+   "cat": "DATE_OF_BIRTH",
+   "text": "65 9 5",
+   "bbox": [
+    520,
+    240,
+    844,
+    260
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "GOV_ID",
+   "text": "H194627717",
+   "bbox": [
+    901,
+    244,
+    1025,
+    262
+   ],
+   "role": "subject",
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳月娥",
+   "bbox": [
+    193,
+    305,
+    259,
+    326
+   ],
+   "role": "family",
+   "ctx": "field",
+   "pid": "rel"
+  },
+  {
+   "cat": "PHONE",
+   "text": "0937-616-160",
+   "bbox": [
+    340,
+    310,
+    462,
+    326
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "ADDRESS",
+   "text": "臺南市安平區復興南路三段12號",
+   "bbox": [
+    523,
+    310,
+    792,
+    331
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "陳月娥",
+   "bbox": [
+    248,
+    438,
+    305,
+    457
+   ],
+   "role": "family",
+   "ctx": "prose",
+   "pid": "rel"
+  },
+  {
+   "cat": "DATE",
+   "text": "4月12日",
+   "bbox": [
+    362,
+    441,
+    433,
+    458
+   ],
+   "role": null,
+   "ctx": "prose",
+   "pid": null
+  },
+  {
+   "cat": "DATE",
+   "text": "115/04/22",
+   "bbox": [
+    252,
+    690,
+    339,
+    705
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/04/29",
+   "bbox": [
+    717,
+    696,
+    804,
+    711
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "吳俊佑",
+   "bbox": [
+    219,
+    913,
+    286,
+    934
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "doc"
+  },
+  {
+   "cat": "SEAL_STAMP",
+   "text": "吳俊佑印",
+   "bbox": [
+    859,
+    887,
+    918,
+    946
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115 5 2",
+   "bbox": [
+    211,
+    973,
+    485,
+    992
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "DATE",
+   "text": "115 5 8",
+   "bbox": [
+    727,
+    970,
+    1109,
+    989
+   ],
+   "role": null,
+   "ctx": "field"
+  },
+  {
+   "cat": "PERSON_NAME",
+   "text": "李建宏",
+   "bbox": [
+    606,
+    1025,
+    663,
+    1043
+   ],
+   "role": "professional",
+   "ctx": "field",
+   "pid": "doc2"
+  },
+  {
+   "cat": "DATE",
+   "text": "115/07/31",
+   "bbox": [
+    229,
+    1100,
+    316,
+    1115
+   ],
+   "role": null,
+   "ctx": "field"
+  }
+ ],
+ "keep": [
+  {
+   "kind": "dx",
+   "text": "胃潰瘍併出血",
+   "bbox": [
+    704,
+    534,
+    818,
+    553
+   ]
+  },
+  {
+   "kind": "dx",
+   "text": "缺鐵性貧血",
+   "bbox": [
+    704,
+    566,
+    799,
+    585
+   ]
+  },
+  {
+   "kind": "lab",
+   "text": "胃鏡：胃角潰瘍2公分，Forrest IIb。",
+   "bbox": [
+    252,
+    706,
+    559,
+    729
+   ]
+  },
+  {
+   "kind": "drug",
+   "text": "Pantoprazole 40mg",
+   "bbox": [
+    932,
+    666,
+    1102,
+    686
+   ]
+  }
+ ],
+ "combo": [],
+ "combo_ctrl": []
+}
