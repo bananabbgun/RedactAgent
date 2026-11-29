@@ -1,0 +1,3158 @@
+{
+ "A_deterministic": {
+  "missed": [
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "陳明宗"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "陳月娥"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "ADDRESS",
+    "text": "臺南市安平區復興南路三段12號"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "陳月娥"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "4月12日"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/04/22"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/04/29"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "吳俊佑"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115 5 2"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115 5 8"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "李建宏"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/07/31"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "王文彬"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "王家榮"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "ADDRESS",
+    "text": "新北市板橋區文化路一段280號五樓"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "王"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/05/28"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/07"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/14"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "魏志偉"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115 6 17"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115 6 23"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "陳碧霞"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/09/15"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "徐美雲"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "蔡文章"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "ADDRESS",
+    "text": "新竹市東區自由路一段183號八樓"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "Maria Santos"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "蔡文章"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/16"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/23"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "蔡志賢"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115 9 26"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115 10 2"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "黃子豪"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/12/25"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "黃美英"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "黃素珍"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "ADDRESS",
+    "text": "臺南市東區文化路103巷330號"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "黃素珍"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/07/03"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/07/10"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "張淑娟"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115 7 13"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115 7 19"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "王美華"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/10/11"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PERSON_NAME",
+    "text": "張俊豪"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "GOV_ID",
+    "text": "K 2 4 0 7 7 2 0 6 9"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PHONE",
+    "text": "08-20072041"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "ADDRESS",
+    "text": "4 5 7 3 7"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "ADDRESS",
+    "text": "新竹市北區忠孝東路一段119號"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "FACE_PHOTO",
+    "text": "portrait"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PERSON_NAME",
+    "text": "張俊豪"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PERSON_NAME",
+    "text": "張俊豪"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "鄭雅慧"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "GOV_ID",
+    "text": "P 2 5 2 9 0 5 8 7 5"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "陳志鴻"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PHONE",
+    "text": "07-27377536"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "ADDRESS",
+    "text": "4 6 8 7 2"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "ADDRESS",
+    "text": "臺南市東區復興南路一段75號二樓"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "FACE_PHOTO",
+    "text": "portrait"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "蘇碧雲"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "鄭雅慧"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "鄭雅慧"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PERSON_NAME",
+    "text": "郭美雲"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "GOV_ID",
+    "text": "P 1 0 5 8 1 1 7 1 1"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PHONE",
+    "text": "06-27859510"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "ADDRESS",
+    "text": "5 8 0 2 6"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "ADDRESS",
+    "text": "新竹市東區中山路二段132號一樓"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "FACE_PHOTO",
+    "text": "portrait"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PERSON_NAME",
+    "text": "郭美雲"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PERSON_NAME",
+    "text": "郭美雲"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "蘇淑娟"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "GOV_ID",
+    "text": "E 2 3 6 3 2 6 3 0 3"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "黃俊雄"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PHONE",
+    "text": "04-24826323"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "ADDRESS",
+    "text": "7 6 8 7 5"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "ADDRESS",
+    "text": "新北市中和區建國路二段90號一樓"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "FACE_PHOTO",
+    "text": "portrait"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "劉玉琴"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "蘇淑娟"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "蘇淑娟"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "PERSON_NAME",
+    "text": "張金龍"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "DATE",
+    "text": "6/1"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "PERSON_NAME",
+    "text": "張素珍"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "DATE",
+    "text": "5/28"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "PERSON_NAME",
+    "text": "李淑娟"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "ADDRESS",
+    "text": "南投縣鹿谷鄉中正路二段148號"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the last traditional tea-roasting master still working in Lugu Township"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "DATE",
+    "text": "7/1"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "PERSON_NAME",
+    "text": "張素珍"
+   },
+   {
+    "doc": "n_n1",
+    "cat": "SIGNATURE",
+    "text": "Lai Yu-shu"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "PERSON_NAME",
+    "text": "江志明"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "PERSON_NAME",
+    "text": "許美珠"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "DATE",
+    "text": "5/2"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "PERSON_NAME",
+    "text": "許美慧"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "PERSON_NAME",
+    "text": "江志明"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "SIGNATURE",
+    "text": "Chang Shu-chih"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "PERSON_NAME",
+    "text": "蘇淑貞"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "DATE",
+    "text": "9/3"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the head nurse of the Wang-an Township health station"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "PERSON_NAME",
+    "text": "黃勝雄"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "ADDRESS",
+    "text": "高雄市苓雅區四維三路76巷5號"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "SIGNATURE",
+    "text": "Hsu Shu-han"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "PERSON_NAME",
+    "text": "賴世明"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "LICENSE_PLATE",
+    "text": "MKV-2073"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "PERSON_NAME",
+    "text": "朱嘉宏"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "PERSON_NAME",
+    "text": "袁麗玉"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "ADDRESS",
+    "text": "臺北市萬華區西寧南路112號4樓"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "SIGNATURE",
+    "text": "Cheng Wei-hsin"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "許美惠"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "DATE",
+    "text": "9月24日"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "林冠廷"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "Siti Rahayu"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是大武鄉唯一的接骨師"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "ADDRESS",
+    "text": "臺東縣大武鄉大武村復興路23號"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "DATE",
+    "text": "115/09/25"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "許美惠"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "陳美蘭"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "李"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "林冠廷"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "許美惠"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "張明宗"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "去年全國技能競賽美髮職類金牌得主"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "DATE",
+    "text": "115/07/12"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "卓柏霖"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "白柏宏"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "黃"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "DATE",
+    "text": "8月16日"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "ADDRESS",
+    "text": "新北市三重區重新路四段77號"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "張明宗"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "PERSON_NAME",
+    "text": "徐靜宜"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "PERSON_NAME",
+    "text": "吳秀蘭"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是大埤鄉首位接受腎臟移植的居民"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "DATE",
+    "text": "115/04/16"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "PERSON_NAME",
+    "text": "游志明"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "PERSON_NAME",
+    "text": "李秀珍"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "ADDRESS",
+    "text": "雲林縣大埤鄉南和村南平路8號"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "PERSON_NAME",
+    "text": "徐靜宜"
+   },
+   {
+    "doc": "n_n7",
+    "cat": "PERSON_NAME",
+    "text": "徐靜宜"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "PERSON_NAME",
+    "text": "張柏諺"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "PERSON_NAME",
+    "text": "周玉梅"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "PERSON_NAME",
+    "text": "劉麗玲"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是去年颱風夜徒手救起三名落水學童、上過新聞的救生員"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "PERSON_NAME",
+    "text": "王"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "ADDRESS",
+    "text": "新竹縣竹北市光明六路東一段210號"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "PERSON_NAME",
+    "text": "張柏諺"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "PERSON_NAME",
+    "text": "黃俊廷"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "DATE",
+    "text": "6/18"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "PERSON_NAME",
+    "text": "黃凱翔"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "PHONE",
+    "text": "0922-222-968"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "SIGNATURE",
+    "text": "Tsai Yi-ming"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "黃俊廷"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "DATE",
+    "text": "6/18"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "黃凱翔"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PHONE",
+    "text": "0922-222-968"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "SIGNATURE",
+    "text": "Tsai Yi-ming"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "郭靜宜"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "蔡文賢"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "華淑敏"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "DATE",
+    "text": "5/29"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "SIGNATURE",
+    "text": "Lee Hao-wei"
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "郭靜宜"
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "蔡文賢"
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "華淑敏"
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "DATE",
+    "text": "5/29"
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "SIGNATURE",
+    "text": "Lee Hao-wei"
+   },
+   {
+    "doc": "c_c3_combo",
+    "cat": "PERSON_NAME",
+    "text": "方淑芬"
+   },
+   {
+    "doc": "c_c3_combo",
+    "cat": "PERSON_NAME",
+    "text": "賴禹彤"
+   },
+   {
+    "doc": "c_c3_combo",
+    "cat": "DATE",
+    "text": "1/19"
+   },
+   {
+    "doc": "c_c3_combo",
+    "cat": "SIGNATURE",
+    "text": "Chang Pei-chih"
+   },
+   {
+    "doc": "c_c3_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "方淑芬"
+   },
+   {
+    "doc": "c_c3_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "賴禹彤"
+   },
+   {
+    "doc": "c_c3_ctrl",
+    "cat": "DATE",
+    "text": "1/19"
+   },
+   {
+    "doc": "c_c3_ctrl",
+    "cat": "SIGNATURE",
+    "text": "Chang Pei-chih"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "陳金龍"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "賴月英"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "DATE",
+    "text": "115/01/25"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "陳金龍"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "郭秋香"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "賴"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "DATE",
+    "text": "2月3日"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "陳金龍"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳金龍"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "賴月英"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "DATE",
+    "text": "115/01/25"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳金龍"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "郭秋香"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "賴"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "DATE",
+    "text": "2月3日"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳金龍"
+   },
+   {
+    "doc": "c_c5_combo",
+    "cat": "PERSON_NAME",
+    "text": "許進財"
+   },
+   {
+    "doc": "c_c5_combo",
+    "cat": "PERSON_NAME",
+    "text": "陳建志"
+   },
+   {
+    "doc": "c_c5_combo",
+    "cat": "DATE",
+    "text": "114/10/03"
+   },
+   {
+    "doc": "c_c5_combo",
+    "cat": "PERSON_NAME",
+    "text": "高麗華"
+   },
+   {
+    "doc": "c_c5_combo",
+    "cat": "PERSON_NAME",
+    "text": "許進財"
+   },
+   {
+    "doc": "c_c5_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "許進財"
+   },
+   {
+    "doc": "c_c5_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳建志"
+   },
+   {
+    "doc": "c_c5_ctrl",
+    "cat": "DATE",
+    "text": "114/10/03"
+   },
+   {
+    "doc": "c_c5_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "高麗華"
+   },
+   {
+    "doc": "c_c5_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "許進財"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "葉俊傑"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "DATE",
+    "text": "115/05/15"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "DATE",
+    "text": "115年5月21日"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "許佳玲"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "梁淑珍"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "陳"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "葉俊傑"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "葉俊傑"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "DATE",
+    "text": "115/05/15"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "DATE",
+    "text": "115年5月21日"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "許佳玲"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "梁淑珍"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "葉俊傑"
+   }
+  ],
+  "false_positives": [
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "(04)2251-6699",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(06)2083-1299",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(06)2083-1200",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(03)4261-7700",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(03)4261-7799",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(03)4261-7700",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "(04)2251-6699",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PHONE",
+    "text": "0926-148-228",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PHONE",
+    "text": "0979-303-777",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PHONE",
+    "text": "0965-478-565",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PHONE",
+    "text": "0980-497-675",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "Dr.Lee Shu-hsinforpulmonary",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "Ms.Kuowill",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "Ms.Kuowill",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   }
+  ]
+ },
+ "B_plus_llm": {
+  "missed": [
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "4月12日"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/04/22"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/04/29"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "吳俊佑"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115 5 2"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115 5 8"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "李建宏"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/07/31"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "王家榮"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "王"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/07"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/14"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115 6 17"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115 6 23"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "Maria Santos"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/16"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/23"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115 9 26"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115 10 2"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "黃子豪"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/12/25"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "張淑娟"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115 7 13"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115 7 19"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "王美華"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "GOV_ID",
+    "text": "K 2 4 0 7 7 2 0 6 9"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "ADDRESS",
+    "text": "4 5 7 3 7"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "FACE_PHOTO",
+    "text": "portrait"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PERSON_NAME",
+    "text": "張俊豪"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PERSON_NAME",
+    "text": "張俊豪"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "GOV_ID",
+    "text": "P 2 5 2 9 0 5 8 7 5"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "陳志鴻"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "ADDRESS",
+    "text": "4 6 8 7 2"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "FACE_PHOTO",
+    "text": "portrait"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "GOV_ID",
+    "text": "P 1 0 5 8 1 1 7 1 1"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "ADDRESS",
+    "text": "5 8 0 2 6"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "FACE_PHOTO",
+    "text": "portrait"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "GOV_ID",
+    "text": "E 2 3 6 3 2 6 3 0 3"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "黃俊雄"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "ADDRESS",
+    "text": "7 6 8 7 5"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "FACE_PHOTO",
+    "text": "portrait"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "DATE",
+    "text": "9/3"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "SIGNATURE",
+    "text": "Hsu Shu-han"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "LICENSE_PLATE",
+    "text": "MKV-2073"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "DATE",
+    "text": "9月24日"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "DATE",
+    "text": "115/09/25"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "陳美蘭"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "李"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "去年全國技能競賽美髮職類金牌得主"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "DATE",
+    "text": "115/07/12"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "黃"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "DATE",
+    "text": "8月16日"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是去年颱風夜徒手救起三名落水學童、上過新聞的救生員"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "PERSON_NAME",
+    "text": "王"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "DATE",
+    "text": "6/18"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "PHONE",
+    "text": "0922-222-968"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "SIGNATURE",
+    "text": "Tsai Yi-ming"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "DATE",
+    "text": "6/18"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PHONE",
+    "text": "0922-222-968"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "SIGNATURE",
+    "text": "Tsai Yi-ming"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "郭靜宜"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "DATE",
+    "text": "5/29"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "SIGNATURE",
+    "text": "Lee Hao-wei"
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "DATE",
+    "text": "5/29"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "DATE",
+    "text": "115/01/25"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "賴"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "DATE",
+    "text": "2月3日"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "DATE",
+    "text": "115/01/25"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳金龍"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "賴"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "DATE",
+    "text": "2月3日"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "DATE",
+    "text": "115/05/15"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "DATE",
+    "text": "115年5月21日"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "梁淑珍"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "陳"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "DATE",
+    "text": "115/05/15"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "DATE",
+    "text": "115年5月21日"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳"
+   }
+  ],
+  "false_positives": [
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "(04)2251-6699",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(06)2083-1299",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(06)2083-1200",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(03)4261-7700",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/09/15",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(03)4261-7799",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(03)4261-7700",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "(04)2251-6699",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/07/03",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/07/10",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/10/11",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PHONE",
+    "text": "0926-148-228",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PHONE",
+    "text": "08-20072041",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PHONE",
+    "text": "0979-303-777",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PHONE",
+    "text": "07-27377536",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "代辨人蘇碧雲",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PHONE",
+    "text": "0965-478-565",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PHONE",
+    "text": "06-27859510",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PHONE",
+    "text": "0980-497-675",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PHONE",
+    "text": "04-24826323",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "Dr.Lee Shu-hsinforpulmonary",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "Ms.Kuowill",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "Ms.Kuowill",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   }
+  ]
+ },
+ "C_full": {
+  "missed": [
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "4月12日"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/04/22"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/04/29"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "吳俊佑"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115 5 2"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115 5 8"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PERSON_NAME",
+    "text": "李建宏"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/07/31"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "王家榮"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "王"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/07"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/14"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115 6 17"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115 6 23"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "Maria Santos"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/16"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/23"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115 9 26"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115 10 2"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "黃子豪"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/12/25"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "張淑娟"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115 7 13"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115 7 19"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PERSON_NAME",
+    "text": "王美華"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "GOV_ID",
+    "text": "K 2 4 0 7 7 2 0 6 9"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "ADDRESS",
+    "text": "4 5 7 3 7"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PERSON_NAME",
+    "text": "張俊豪"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PERSON_NAME",
+    "text": "張俊豪"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "GOV_ID",
+    "text": "P 2 5 2 9 0 5 8 7 5"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "陳志鴻"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "ADDRESS",
+    "text": "4 6 8 7 2"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "GOV_ID",
+    "text": "P 1 0 5 8 1 1 7 1 1"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "ADDRESS",
+    "text": "5 8 0 2 6"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "GOV_ID",
+    "text": "E 2 3 6 3 2 6 3 0 3"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "黃俊雄"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "ADDRESS",
+    "text": "7 6 8 7 5"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "DATE",
+    "text": "9/3"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "SIGNATURE",
+    "text": "Hsu Shu-han"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "LICENSE_PLATE",
+    "text": "MKV-2073"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "DATE",
+    "text": "9月24日"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "DATE",
+    "text": "115/09/25"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "陳美蘭"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "李"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "去年全國技能競賽美髮職類金牌得主"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "DATE",
+    "text": "115/07/12"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "黃"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "DATE",
+    "text": "8月16日"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是去年颱風夜徒手救起三名落水學童、上過新聞的救生員"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "PERSON_NAME",
+    "text": "王"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "DATE",
+    "text": "6/18"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "PHONE",
+    "text": "0922-222-968"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "DATE",
+    "text": "6/18"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PHONE",
+    "text": "0922-222-968"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "郭靜宜"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "DATE",
+    "text": "5/29"
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "DATE",
+    "text": "5/29"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "DATE",
+    "text": "115/01/25"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "賴"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "DATE",
+    "text": "2月3日"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "DATE",
+    "text": "115/01/25"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳金龍"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "賴"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "DATE",
+    "text": "2月3日"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "DATE",
+    "text": "115/05/15"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "DATE",
+    "text": "115年5月21日"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "梁淑珍"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "陳"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "DATE",
+    "text": "115/05/15"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "DATE",
+    "text": "115年5月21日"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳"
+   }
+  ],
+  "false_positives": [
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "(04)2251-6699",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(06)2083-1299",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(06)2083-1200",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(03)4261-7700",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/09/15",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(03)4261-7799",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(03)4261-7700",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "(04)2251-6699",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/07/03",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/07/10",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/10/11",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PHONE",
+    "text": "0926-148-228",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PHONE",
+    "text": "08-20072041",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PHONE",
+    "text": "0979-303-777",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PHONE",
+    "text": "07-27377536",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "代辨人蘇碧雲",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PHONE",
+    "text": "0965-478-565",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PHONE",
+    "text": "06-27859510",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PHONE",
+    "text": "0980-497-675",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PHONE",
+    "text": "04-24826323",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "n_n1",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "n_n3",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "n_n4",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "Dr.Lee Shu-hsinforpulmonary",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "Ms.Kuowill",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "Ms.Kuowill",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   }
+  ]
+ },
+ "D_agentic": {
+  "missed": [
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "4月12日"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/04/29"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115 5 2"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115 5 8"
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "115/07/31"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/07"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/06/14"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115 6 17"
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115 6 23"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PERSON_NAME",
+    "text": "Maria Santos"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115/09/16"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115 9 26"
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "115 10 2"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115 7 13"
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115 7 19"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "GOV_ID",
+    "text": "K 2 4 0 7 7 2 0 6 9"
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "ADDRESS",
+    "text": "4 5 7 3 7"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "GOV_ID",
+    "text": "P 2 5 2 9 0 5 8 7 5"
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "ADDRESS",
+    "text": "4 6 8 7 2"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "GOV_ID",
+    "text": "P 1 0 5 8 1 1 7 1 1"
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "ADDRESS",
+    "text": "5 8 0 2 6"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "GOV_ID",
+    "text": "E 2 3 6 3 2 6 3 0 3"
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "ADDRESS",
+    "text": "7 6 8 7 5"
+   },
+   {
+    "doc": "n_n2",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the pitcher who struck out all twelve batters in this year's Chiayi County U12 final"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "DATE",
+    "text": "9/3"
+   },
+   {
+    "doc": "n_n3",
+    "cat": "SIGNATURE",
+    "text": "Hsu Shu-han"
+   },
+   {
+    "doc": "n_n4",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the erhu street performer who plays every evening outside Ximen MRT Exit 6"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "DATE",
+    "text": "9月24日"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "陳美蘭"
+   },
+   {
+    "doc": "n_n5",
+    "cat": "PERSON_NAME",
+    "text": "李"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "去年全國技能競賽美髮職類金牌得主"
+   },
+   {
+    "doc": "n_n6",
+    "cat": "DATE",
+    "text": "115/07/12"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是去年颱風夜徒手救起三名落水學童、上過新聞的救生員"
+   },
+   {
+    "doc": "n_n8",
+    "cat": "PERSON_NAME",
+    "text": "王"
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "DATE",
+    "text": "6/18"
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "DATE",
+    "text": "6/18"
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "DATE",
+    "text": "5/29"
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "DATE",
+    "text": "5/29"
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "DATE",
+    "text": "115/01/25"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "賴"
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "DATE",
+    "text": "2月3日"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "DATE",
+    "text": "115年5月21日"
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "梁淑珍"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "DATE",
+    "text": "115年5月21日"
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "陳"
+   }
+  ],
+  "false_positives": [
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "(04)2251-6699",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "ADDRESS",
+    "text": "嘉中市南屯區公益路二段501号",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "ADDRESS",
+    "text": "地址·南市东區林森路一",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "PHONE",
+    "text": "话：（06)2083-1200",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_00",
+    "cat": "DATE",
+    "text": "日期：115/04/22",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(06)2083-1299",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(06)2083-1200",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PHONE",
+    "text": "(03)4261-7700",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "DATE",
+    "text": "115/09/15",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "PERSON_NAME",
+    "text": "王先生",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_01",
+    "cat": "ADDRESS",
+    "text": "嘉南市东區林森路一段276号",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(03)4261-7799",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(03)4261-7700",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "ADDRESS",
+    "text": "桃園市中堰區中北路200号",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "有效期限115/12/25",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_02",
+    "cat": "DATE",
+    "text": "日期：115/09/23",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "(04)2251-6699",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "(04)2251-6600",
+    "sources": [
+     "rule"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/07/03",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/07/10",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "DATE",
+    "text": "115/10/11",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "ADDRESS",
+    "text": "嘉中市南屯區公益路二段501号",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "ADDRESS",
+    "text": "臺南市东區林森路一",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f1_referral_03",
+    "cat": "PHONE",
+    "text": "06)2083-1200",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PHONE",
+    "text": "0926-148-228",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_00",
+    "cat": "PHONE",
+    "text": "08-20072041",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PHONE",
+    "text": "0979-303-777",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PHONE",
+    "text": "07-27377536",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "代辨人蘇碧雲",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_01",
+    "cat": "PERSON_NAME",
+    "text": "原姓名陈志鸿",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PHONE",
+    "text": "0965-478-565",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_02",
+    "cat": "PHONE",
+    "text": "06-27859510",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PHONE",
+    "text": "0980-497-675",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PHONE",
+    "text": "04-24826323",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
+    "doc": "f2_nhicard_03",
+    "cat": "PERSON_NAME",
+    "text": "原姓名黄俊雄",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "n_n1",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "n_n3",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "n_n3",
+    "cat": "DATE_OF_BIRTH",
+    "text": "DOB：1995",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "n_n3",
+    "cat": "DATE",
+    "text": "Admission：2026",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "n_n3",
+    "cat": "DATE",
+    "text": "Discharge：2026",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "n_n4",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "n_n4",
+    "cat": "LICENSE_PLATE",
+    "text": "plateMKV-2073",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "n_n6",
+    "cat": "PERSON_NAME",
+    "text": "黄小姐同意每回診，8月16日複診。",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c1_combo",
+    "cat": "PHONE",
+    "text": "Son's phone 0922-222-968.",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c1_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "Dr.Lee Shu-hsinforpulmonary",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_combo",
+    "cat": "PERSON_NAME",
+    "text": "Ms.Kuowill",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c2_ctrl",
+    "cat": "PERSON_NAME",
+    "text": "Ms.Kuowill",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "c_c3_combo",
+    "cat": "DATE_OF_BIRTH",
+    "text": "出生日期DOB：2017",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c4_combo",
+    "cat": "PERSON_NAME",
+    "text": "賴先生於2月3日出院。",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c4_ctrl",
+    "cat": "DATE",
+    "text": "115/01/25由陳金龍醫師施行清創手術，",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c6_combo",
+    "cat": "PERSON_NAME",
+    "text": "陳先生",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "c_c6_ctrl",
+    "cat": "DATE",
+    "text": "115/05/15打篮球落地時右膝扭傷",
+    "sources": [
+     "agent"
+    ]
+   }
+  ]
+ }
+}
