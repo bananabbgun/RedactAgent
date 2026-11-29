@@ -3,13 +3,13 @@
   "docs": 30,
   "failed_docs": 0,
   "gt_items": 396,
-  "caught": 234,
-  "recall": 0.5909090909090909,
-  "precision": 0.9112903225806451,
+  "caught": 236,
+  "recall": 0.5959595959595959,
+  "precision": 0.907258064516129,
   "redaction_boxes": 248,
   "clean_doc_rate": 0.0,
   "recall_by_category": {
-   "PERSON_NAME": 0.3333333333333333,
+   "PERSON_NAME": 0.3472222222222222,
    "GOV_ID": 0.8333333333333334,
    "DATE_OF_BIRTH": 0.9444444444444444,
    "DATE": 1.0,
@@ -47,13 +47,13 @@
   "docs": 30,
   "failed_docs": 0,
   "gt_items": 396,
-  "caught": 364,
-  "recall": 0.9191919191919192,
-  "precision": 0.937007874015748,
-  "redaction_boxes": 381,
-  "clean_doc_rate": 0.3333333333333333,
+  "caught": 369,
+  "recall": 0.9318181818181818,
+  "precision": 0.9347258485639687,
+  "redaction_boxes": 383,
+  "clean_doc_rate": 0.43333333333333335,
   "recall_by_category": {
-   "PERSON_NAME": 0.875,
+   "PERSON_NAME": 0.8958333333333334,
    "GOV_ID": 1.0,
    "DATE_OF_BIRTH": 1.0,
    "DATE": 1.0,
@@ -62,10 +62,10 @@
    "ADDRESS": 1.0,
    "MEDICAL_RECORD_NO": 1.0,
    "HEALTH_INSURANCE_NO": null,
-   "FINANCIAL_ACCOUNT": 1.0,
+   "FINANCIAL_ACCOUNT": 0.8333333333333334,
    "LICENSE_PLATE": null,
-   "QUASI_IDENTIFIER": 0.7083333333333334,
-   "SIGNATURE": 0.5833333333333334,
+   "QUASI_IDENTIFIER": 0.75,
+   "SIGNATURE": 0.75,
    "FACE_PHOTO": null,
    "SEAL_STAMP": 0.8333333333333334
   },
@@ -91,13 +91,13 @@
   "docs": 30,
   "failed_docs": 0,
   "gt_items": 396,
-  "caught": 371,
-  "recall": 0.9368686868686869,
-  "precision": 0.9405940594059405,
-  "redaction_boxes": 404,
-  "clean_doc_rate": 0.5,
+  "caught": 374,
+  "recall": 0.9444444444444444,
+  "precision": 0.9382716049382716,
+  "redaction_boxes": 405,
+  "clean_doc_rate": 0.5333333333333333,
   "recall_by_category": {
-   "PERSON_NAME": 0.875,
+   "PERSON_NAME": 0.8958333333333334,
    "GOV_ID": 1.0,
    "DATE_OF_BIRTH": 1.0,
    "DATE": 1.0,
@@ -106,9 +106,9 @@
    "ADDRESS": 1.0,
    "MEDICAL_RECORD_NO": 1.0,
    "HEALTH_INSURANCE_NO": null,
-   "FINANCIAL_ACCOUNT": 1.0,
+   "FINANCIAL_ACCOUNT": 0.8333333333333334,
    "LICENSE_PLATE": null,
-   "QUASI_IDENTIFIER": 0.7083333333333334,
+   "QUASI_IDENTIFIER": 0.75,
    "SIGNATURE": 1.0,
    "FACE_PHOTO": null,
    "SEAL_STAMP": 1.0
@@ -135,13 +135,13 @@
   "docs": 30,
   "failed_docs": 0,
   "gt_items": 396,
-  "caught": 376,
-  "recall": 0.9494949494949495,
-  "precision": 0.9164677804295943,
-  "redaction_boxes": 419,
-  "clean_doc_rate": 0.5,
+  "caught": 379,
+  "recall": 0.9570707070707071,
+  "precision": 0.9186602870813397,
+  "redaction_boxes": 418,
+  "clean_doc_rate": 0.5666666666666667,
   "recall_by_category": {
-   "PERSON_NAME": 0.9097222222222222,
+   "PERSON_NAME": 0.9236111111111112,
    "GOV_ID": 1.0,
    "DATE_OF_BIRTH": 1.0,
    "DATE": 1.0,
@@ -150,9 +150,9 @@
    "ADDRESS": 1.0,
    "MEDICAL_RECORD_NO": 1.0,
    "HEALTH_INSURANCE_NO": null,
-   "FINANCIAL_ACCOUNT": 1.0,
+   "FINANCIAL_ACCOUNT": 0.8333333333333334,
    "LICENSE_PLATE": null,
-   "QUASI_IDENTIFIER": 0.7083333333333334,
+   "QUASI_IDENTIFIER": 0.7916666666666666,
    "SIGNATURE": 1.0,
    "FACE_PHOTO": null,
    "SEAL_STAMP": 1.0
@@ -177,30 +177,30 @@
  },
  "latency_seconds_per_page": {
   "ocr": {
-   "mean": 1.7057305466888162,
-   "p50": 0.8267028719419613,
-   "max": 4.692334795021452
+   "mean": 1.3167182107300808,
+   "p50": 0.8826678120531142,
+   "max": 3.0716282962821424
   },
   "rules": {
-   "mean": 0.0009448673420896133,
-   "p50": 0.0007122465176507831,
-   "max": 0.0030488379998132586
+   "mean": 0.0009551035550733407,
+   "p50": 0.0007304602768272161,
+   "max": 0.002205889206379652
   },
   "llm": {
-   "mean": 11.840431848032555,
-   "p50": 8.644992225978058,
-   "max": 32.13263081002515
+   "mean": 8.50561554703551,
+   "p50": 6.972281605936587,
+   "max": 20.615889376029372
   },
   "vlm": {
-   "mean": 2.0839001160503057,
-   "p50": 1.7625056219403632,
-   "max": 4.5009304620325565
+   "mean": 2.1046208082543063,
+   "p50": 1.8221036170143634,
+   "max": 4.670789136085659
   },
   "total": {
-   "mean": 18.63264480610766,
-   "p50": 15.587989372492302,
-   "max": 37.876604337012395
+   "mean": 14.775229819770903,
+   "p50": 13.396705595077947,
+   "max": 29.757446825969964
   }
  },
- "llm_completion_tokens_mean": 681.1666666666666
+ "llm_completion_tokens_mean": 494.6333333333333
 }

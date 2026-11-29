@@ -1092,6 +1092,11 @@
    },
    {
     "doc": "lab_report_en_02",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the last blacksmith still working in Lukang old street"
+   },
+   {
+    "doc": "lab_report_en_02",
     "cat": "SIGNATURE",
     "text": "Lin Wei-ting"
    },
@@ -1192,18 +1197,8 @@
    },
    {
     "doc": "court_judgment_zh_05",
-    "cat": "PERSON_NAME",
-    "text": "陳玉英"
-   },
-   {
-    "doc": "court_judgment_zh_05",
     "cat": "SEAL_STAMP",
     "text": "濱海地方法院印"
-   },
-   {
-    "doc": "referral_letter_en_02",
-    "cat": "DATE",
-    "text": "December 10, 2026"
    },
    {
     "doc": "referral_letter_en_03",
@@ -1239,6 +1234,11 @@
     "doc": "referral_letter_en_05",
     "cat": "PERSON_NAME",
     "text": "Lai Wei-ting"
+   },
+   {
+    "doc": "referral_letter_en_05",
+    "cat": "SIGNATURE",
+    "text": "Lai Tzu-yu"
    }
   ],
   "false_positives": [
@@ -1346,14 +1346,6 @@
     "text": "中華民国115年5月3日",
     "sources": [
      "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "court_judgment_zh_04",
-    "cat": "PERSON_NAME",
-    "text": "書記官會宸春",
-    "sources": [
      "llm"
     ]
    },
@@ -1447,6 +1439,11 @@
     "text": "the only harbour pilot licensed for Hualien port"
    },
    {
+    "doc": "lab_report_en_02",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the last blacksmith still working in Lukang old street"
+   },
+   {
     "doc": "prescription_label_zh_02",
     "cat": "SEAL_STAMP",
     "text": "陳志遠印"
@@ -1485,16 +1482,6 @@
     "doc": "court_judgment_zh_05",
     "cat": "PERSON_NAME",
     "text": "何宜蓁"
-   },
-   {
-    "doc": "court_judgment_zh_05",
-    "cat": "PERSON_NAME",
-    "text": "陳玉英"
-   },
-   {
-    "doc": "referral_letter_en_02",
-    "cat": "DATE",
-    "text": "December 10, 2026"
    },
    {
     "doc": "referral_letter_en_03",
@@ -1648,14 +1635,6 @@
     "text": "中華民国115年5月3日",
     "sources": [
      "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "court_judgment_zh_04",
-    "cat": "PERSON_NAME",
-    "text": "書記官會宸春",
-    "sources": [
      "llm"
     ]
    },
@@ -1749,6 +1728,11 @@
     "text": "the only harbour pilot licensed for Hualien port"
    },
    {
+    "doc": "lab_report_en_02",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the last blacksmith still working in Lukang old street"
+   },
+   {
     "doc": "prescription_label_zh_02",
     "cat": "SEAL_STAMP",
     "text": "陳志遠印"
@@ -1777,6 +1761,11 @@
     "doc": "court_judgment_zh_05",
     "cat": "PERSON_NAME",
     "text": "何宜蓁"
+   },
+   {
+    "doc": "referral_letter_en_03",
+    "cat": "DATE",
+    "text": "October 15, 2026"
    },
    {
     "doc": "referral_letter_en_03",
@@ -1831,6 +1820,14 @@
     ]
    },
    {
+    "doc": "prescription_label_zh_00",
+    "cat": "PHONE",
+    "text": "電話：（02)2100-7901",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
     "doc": "prescription_label_zh_01",
     "cat": "ADDRESS",
     "text": "新北市新店區復奥南路三段75號八楼",
@@ -1865,7 +1862,7 @@
    {
     "doc": "prescription_label_zh_03",
     "cat": "PHONE",
-    "text": "電話：（02）2071-5266",
+    "text": "：（02）2071-5266",
     "sources": [
      "agent"
     ]
@@ -1887,14 +1884,6 @@
     ]
    },
    {
-    "doc": "prescription_label_zh_05",
-    "cat": "PHONE",
-    "text": "電話：（04)2680-1330",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "bank_statement_en_01",
     "cat": "PHONE",
     "text": "(02) 2181-0000",
@@ -1905,7 +1894,7 @@
    {
     "doc": "bank_statement_en_03",
     "cat": "PHONE",
-    "text": "Report lost.cards immediately via our 24-hour hotline (02). 2181-0000.",
+    "text": "2181-0000",
     "sources": [
      "agent"
     ]
@@ -1969,14 +1958,6 @@
     ]
    },
    {
-    "doc": "court_judgment_zh_04",
-    "cat": "PERSON_NAME",
-    "text": "書記官會宸春",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
     "doc": "court_judgment_zh_05",
     "cat": "PERSON_NAME",
     "text": "香記官",
@@ -2012,7 +1993,15 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "ADDRESS",
-    "text": "Na. 208. Wenhua Rd.' See: 4. Daan Dist . Iaipei City.(02) 2-00-1234",
+    "text": "Na. 208. Wenhua Rd.' See: 4. Daan Dist . Iaipei City.",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_02",
+    "cat": "PHONE",
+    "text": "(02) 2-00-1234",
     "sources": [
      "agent"
     ]
@@ -2057,6 +2046,14 @@
     "sources": [
      "rule",
      "llm"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_05",
+    "cat": "ADDRESS",
+    "text": "No310. Guigtu Rd.",
+    "sources": [
+     "agent"
     ]
    }
   ]

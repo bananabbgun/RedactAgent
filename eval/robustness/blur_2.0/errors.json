@@ -982,7 +982,8 @@
     "cat": "ADDRESS",
     "text": "高雄市养雅民生束路二段57巷343七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1006,13 +1007,14 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
     "doc": "bank_statement_en_01",
     "cat": "PHONE",
-    "text": "0943-495-214wilreceive one-timepasswords.",
+    "text": "0943-495-214",
     "sources": [
      "rule",
      "llm"
@@ -1023,7 +1025,8 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1080,9 +1083,10 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PERSON_NAME",
-    "text": "Ms.ChangpresentedonNovember",
+    "text": "Mr./Ms.ChangpresentedonNovember",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1155,9 +1159,24 @@
     "text": "Yang Shu-hsin"
    },
    {
-    "doc": "lab_report_en_01",
+    "doc": "lab_report_en_00",
+    "cat": "PERSON_NAME",
+    "text": "Wu Pei-hao"
+   },
+   {
+    "doc": "lab_report_en_00",
+    "cat": "PERSON_NAME",
+    "text": "Kuo Po-yi, MT"
+   },
+   {
+    "doc": "lab_report_en_00",
     "cat": "SIGNATURE",
-    "text": "Lai Ming-hsin"
+    "text": "Kuo Po-yi"
+   },
+   {
+    "doc": "lab_report_en_01",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the last blacksmith still working in Lukang old street"
    },
    {
     "doc": "lab_report_en_02",
@@ -1170,19 +1189,19 @@
     "text": "Lin Wei-ting"
    },
    {
+    "doc": "lab_report_en_05",
+    "cat": "SIGNATURE",
+    "text": "Yang Ting-yen"
+   },
+   {
     "doc": "prescription_label_zh_00",
     "cat": "MEDICAL_RECORD_NO",
     "text": "93011189"
    },
    {
-    "doc": "prescription_label_zh_01",
+    "doc": "prescription_label_zh_02",
     "cat": "MEDICAL_RECORD_NO",
-    "text": "25056433"
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "MEDICAL_RECORD_NO",
-    "text": "59144549"
+    "text": "99578926"
    },
    {
     "doc": "prescription_label_zh_04",
@@ -1256,11 +1275,6 @@
    },
    {
     "doc": "bank_statement_en_04",
-    "cat": "FINANCIAL_ACCOUNT",
-    "text": "(812) 2497-946-275201"
-   },
-   {
-    "doc": "bank_statement_en_04",
     "cat": "PERSON_NAME",
     "text": "LEE HAO-WEI"
    },
@@ -1278,6 +1292,11 @@
     "doc": "bank_statement_en_05",
     "cat": "PERSON_NAME",
     "text": "CHANG MING-HAN"
+   },
+   {
+    "doc": "bank_statement_en_05",
+    "cat": "PERSON_NAME",
+    "text": "KUO CHIA-HSIN"
    },
    {
     "doc": "court_judgment_zh_01",
@@ -1300,9 +1319,24 @@
     "text": "是臺東縣唯一的女性熱氣球駕駛"
    },
    {
+    "doc": "court_judgment_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "連柏翰"
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "為該部落唯一領有執照的狩獵者"
+   },
+   {
     "doc": "referral_letter_en_00",
     "cat": "QUASI_IDENTIFIER",
     "text": "the youngest member of the national para-fencing squad"
+   },
+   {
+    "doc": "referral_letter_en_00",
+    "cat": "PERSON_NAME",
+    "text": "Lin Ming-wei"
    },
    {
     "doc": "referral_letter_en_01",
@@ -1443,7 +1477,16 @@
     "cat": "ADDRESS",
     "text": "高雄市养雅民生束路二段57巷343七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PHONE",
+    "text": "02）2071-5266",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1467,13 +1510,14 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
     "doc": "bank_statement_en_01",
     "cat": "PHONE",
-    "text": "0943-495-214wilreceive one-timepasswords.",
+    "text": "0943-495-214",
     "sources": [
      "rule",
      "llm"
@@ -1484,7 +1528,8 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1532,15 +1577,7 @@
    {
     "doc": "court_judgment_zh_01",
     "cat": "PERSON_NAME",
-    "text": "告奥秀玲",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "断松代理人",
+    "text": "断松",
     "sources": [
      "llm"
     ]
@@ -1565,9 +1602,10 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PERSON_NAME",
-    "text": "Ms.ChangpresentedonNovember",
+    "text": "Mr./Ms.ChangpresentedonNovember",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1640,6 +1678,21 @@
     "text": "Yang Shu-hsin"
    },
    {
+    "doc": "lab_report_en_00",
+    "cat": "PERSON_NAME",
+    "text": "Wu Pei-hao"
+   },
+   {
+    "doc": "lab_report_en_00",
+    "cat": "PERSON_NAME",
+    "text": "Kuo Po-yi, MT"
+   },
+   {
+    "doc": "lab_report_en_01",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the last blacksmith still working in Lukang old street"
+   },
+   {
     "doc": "lab_report_en_02",
     "cat": "PERSON_NAME",
     "text": "Liu Hsin-kuan"
@@ -1650,14 +1703,9 @@
     "text": "93011189"
    },
    {
-    "doc": "prescription_label_zh_01",
+    "doc": "prescription_label_zh_02",
     "cat": "MEDICAL_RECORD_NO",
-    "text": "25056433"
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "MEDICAL_RECORD_NO",
-    "text": "59144549"
+    "text": "99578926"
    },
    {
     "doc": "prescription_label_zh_04",
@@ -1731,11 +1779,6 @@
    },
    {
     "doc": "bank_statement_en_04",
-    "cat": "FINANCIAL_ACCOUNT",
-    "text": "(812) 2497-946-275201"
-   },
-   {
-    "doc": "bank_statement_en_04",
     "cat": "PERSON_NAME",
     "text": "LEE HAO-WEI"
    },
@@ -1755,6 +1798,11 @@
     "text": "CHANG MING-HAN"
    },
    {
+    "doc": "bank_statement_en_05",
+    "cat": "PERSON_NAME",
+    "text": "KUO CHIA-HSIN"
+   },
+   {
     "doc": "court_judgment_zh_01",
     "cat": "PERSON_NAME",
     "text": "林美珠"
@@ -1770,9 +1818,24 @@
     "text": "是臺東縣唯一的女性熱氣球駕駛"
    },
    {
+    "doc": "court_judgment_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "連柏翰"
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "為該部落唯一領有執照的狩獵者"
+   },
+   {
     "doc": "referral_letter_en_00",
     "cat": "QUASI_IDENTIFIER",
     "text": "the youngest member of the national para-fencing squad"
+   },
+   {
+    "doc": "referral_letter_en_00",
+    "cat": "PERSON_NAME",
+    "text": "Lin Ming-wei"
    },
    {
     "doc": "referral_letter_en_01",
@@ -1906,7 +1969,16 @@
     "cat": "ADDRESS",
     "text": "高雄市养雅民生束路二段57巷343七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PHONE",
+    "text": "02）2071-5266",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1946,13 +2018,14 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
     "doc": "bank_statement_en_01",
     "cat": "PHONE",
-    "text": "0943-495-214wilreceive one-timepasswords.",
+    "text": "0943-495-214",
     "sources": [
      "rule",
      "llm"
@@ -1963,7 +2036,8 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2011,15 +2085,7 @@
    {
     "doc": "court_judgment_zh_01",
     "cat": "PERSON_NAME",
-    "text": "告奥秀玲",
-    "sources": [
-     "llm"
-    ]
-   },
-   {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "断松代理人",
+    "text": "断松",
     "sources": [
      "llm"
     ]
@@ -2044,9 +2110,10 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PERSON_NAME",
-    "text": "Ms.ChangpresentedonNovember",
+    "text": "Mr./Ms.ChangpresentedonNovember",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2114,9 +2181,9 @@
  "D_agentic": {
   "missed": [
    {
-    "doc": "lab_report_en_00",
-    "cat": "PERSON_NAME",
-    "text": "Yang Shu-hsin"
+    "doc": "lab_report_en_01",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the last blacksmith still working in Lukang old street"
    },
    {
     "doc": "lab_report_en_02",
@@ -2124,19 +2191,14 @@
     "text": "Liu Hsin-kuan"
    },
    {
-    "doc": "prescription_label_zh_01",
-    "cat": "MEDICAL_RECORD_NO",
-    "text": "25056433"
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "MEDICAL_RECORD_NO",
-    "text": "59144549"
-   },
-   {
     "doc": "prescription_label_zh_04",
     "cat": "MEDICAL_RECORD_NO",
     "text": "46237682"
+   },
+   {
+    "doc": "prescription_label_zh_05",
+    "cat": "MEDICAL_RECORD_NO",
+    "text": "10663157"
    },
    {
     "doc": "bank_statement_en_00",
@@ -2214,19 +2276,19 @@
     "text": "YANG YI-PEI"
    },
    {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "林美珠"
-   },
-   {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "林明德"
-   },
-   {
     "doc": "court_judgment_zh_03",
     "cat": "QUASI_IDENTIFIER",
     "text": "是臺東縣唯一的女性熱氣球駕駛"
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "連柏翰"
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "為該部落唯一領有執照的狩獵者"
    },
    {
     "doc": "referral_letter_en_00",
@@ -2281,6 +2343,30 @@
     "text": "(04)2311-0000",
     "sources": [
      "rule"
+    ]
+   },
+   {
+    "doc": "lab_report_en_00",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "SpecimenfromYangShuhsin,who is",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "lab_report_en_00",
+    "cat": "PERSON_NAME",
+    "text": "Critical HbA1c value phoned to WuPei-hao(daughter)at",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "lab_report_en_00",
+    "cat": "PERSON_NAME",
+    "text": "Verifiedby:KuoPo-yi,MT",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -2364,11 +2450,20 @@
     ]
    },
    {
+    "doc": "prescription_label_zh_02",
+    "cat": "MEDICAL_RECORD_NO",
+    "text": "病屋号：99578926",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
     "doc": "prescription_label_zh_03",
     "cat": "ADDRESS",
     "text": "高雄市养雅民生束路二段57巷343七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2376,7 +2471,7 @@
     "cat": "PHONE",
     "text": "02）2071-5266",
     "sources": [
-     "agent"
+     "llm"
     ]
    },
    {
@@ -2412,25 +2507,18 @@
     ]
    },
    {
-    "doc": "prescription_label_zh_05",
-    "cat": "MEDICAL_RECORD_NO",
-    "text": "病屋號：10663157",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "bank_statement_en_00",
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
     "doc": "bank_statement_en_01",
     "cat": "PHONE",
-    "text": "0943-495-214wilreceive one-timepasswords.",
+    "text": "0943-495-214",
     "sources": [
      "rule",
      "llm"
@@ -2441,7 +2529,8 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2497,7 +2586,7 @@
    {
     "doc": "court_judgment_zh_01",
     "cat": "PERSON_NAME",
-    "text": "告奥秀玲",
+    "text": "断松",
     "sources": [
      "llm"
     ]
@@ -2505,9 +2594,9 @@
    {
     "doc": "court_judgment_zh_01",
     "cat": "PERSON_NAME",
-    "text": "断松代理人",
+    "text": "民事庭法官林美珠",
     "sources": [
-     "llm"
+     "agent"
     ]
    },
    {
@@ -2517,30 +2606,6 @@
     "sources": [
      "rule",
      "llm"
-    ]
-   },
-   {
-    "doc": "court_judgment_zh_03",
-    "cat": "PERSON_NAME",
-    "text": "新松代理人",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "court_judgment_zh_03",
-    "cat": "PERSON_NAME",
-    "text": "被告",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "court_judgment_zh_03",
-    "cat": "PERSON_NAME",
-    "text": "民事庭法官",
-    "sources": [
-     "agent"
     ]
    },
    {
@@ -2554,9 +2619,10 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PERSON_NAME",
-    "text": "Ms.ChangpresentedonNovember",
+    "text": "Mr./Ms.ChangpresentedonNovember",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2570,7 +2636,7 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PHONE",
-    "text": "02）2700-1234",
+    "text": "(02）2700-1234",
     "sources": [
      "agent"
     ]
@@ -2590,6 +2656,22 @@
     "text": "Mr.Ms",
     "sources": [
      "rule"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_02",
+    "cat": "ADDRESS",
+    "text": "No.208,Wen Rd,Sec.4,Dean Dist,Taipei City",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_02",
+    "cat": "PHONE",
+    "text": "(02）2700-1234",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -2639,6 +2721,14 @@
     "doc": "referral_letter_en_05",
     "cat": "ADDRESS",
     "text": "No.310.GngfRd,inDt,TaipeiCty",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_05",
+    "cat": "PERSON_NAME",
+    "text": "spouse,Lai Wei-ting.at",
     "sources": [
      "agent"
     ]

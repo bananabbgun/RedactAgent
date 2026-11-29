@@ -98,7 +98,7 @@ Recall / precision in %, pixel-level scoring, before human review; a page that f
 - **Every layer earns its place** (v3 recall): rules 59.3 % → + language model 93.4 % → + vision model 94.2 % →
   + attacking agent 96.7 %.
 - **Real scan quality**: on held-out pages degraded by blur, low resolution, JPEG, skew and fax, recall stays at
-  91.9–97.0 %, while rules alone find 54–60 %. Blur and low resolution cost the most
+  92.2–97.5 %, while rules alone find 54–60 %. Blur and low resolution cost the most
   ([`eval/robustness/`](eval/robustness/), `scripts/make_degraded.py`).
 
 - **Real government form layouts** – a harder check: four public forms never used in development (Taiwan's NHI

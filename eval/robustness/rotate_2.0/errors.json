@@ -847,8 +847,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -856,8 +855,7 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼電话：（07）2804-9106",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -940,6 +938,15 @@
    },
    {
     "doc": "referral_letter_en_03",
+    "cat": "MEDICAL_RECORD_NO",
+    "text": "chartMRN-6174871",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
     "text": "Mr.Ms",
     "sources": [
@@ -992,19 +999,24 @@
     "text": "Lee Yi-wei"
    },
    {
-    "doc": "lab_report_en_02",
-    "cat": "SIGNATURE",
-    "text": "Lin Wei-ting"
-   },
-   {
     "doc": "lab_report_en_05",
     "cat": "PERSON_NAME",
     "text": "Chen Tzu-chih"
    },
    {
-    "doc": "lab_report_en_05",
-    "cat": "SIGNATURE",
-    "text": "Yang Ting-yen"
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "林進財"
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "陳志強"
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "施建銘"
    },
    {
     "doc": "bank_statement_en_01",
@@ -1027,11 +1039,6 @@
     "text": "LEE HAO-WEI"
    },
    {
-    "doc": "bank_statement_en_04",
-    "cat": "PERSON_NAME",
-    "text": "LAI MING-YU"
-   },
-   {
     "doc": "bank_statement_en_05",
     "cat": "FINANCIAL_ACCOUNT",
     "text": "(13) 1234-996-494721"
@@ -1045,21 +1052,6 @@
     "doc": "bank_statement_en_05",
     "cat": "PERSON_NAME",
     "text": "CHANG MING-HAN"
-   },
-   {
-    "doc": "bank_statement_en_05",
-    "cat": "PERSON_NAME",
-    "text": "KUO CHIA-HSIN"
-   },
-   {
-    "doc": "court_judgment_zh_05",
-    "cat": "PERSON_NAME",
-    "text": "許志豪"
-   },
-   {
-    "doc": "court_judgment_zh_05",
-    "cat": "PERSON_NAME",
-    "text": "陳玉英"
    },
    {
     "doc": "referral_letter_en_01",
@@ -1138,16 +1130,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "02）2071-5266",
-    "sources": [
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1155,8 +1138,7 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼電话：（07）2804-9106",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1232,6 +1214,15 @@
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
     "text": "Mr./Ms. Liu",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_03",
+    "cat": "MEDICAL_RECORD_NO",
+    "text": "chartMRN-6174871",
     "sources": [
      "rule",
      "llm"
@@ -1296,9 +1287,19 @@
     "text": "Chen Tzu-chih"
    },
    {
-    "doc": "lab_report_en_05",
-    "cat": "SIGNATURE",
-    "text": "Yang Ting-yen"
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "林進財"
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "陳志強"
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "施建銘"
    },
    {
     "doc": "bank_statement_en_01",
@@ -1321,11 +1322,6 @@
     "text": "LEE HAO-WEI"
    },
    {
-    "doc": "bank_statement_en_04",
-    "cat": "PERSON_NAME",
-    "text": "LAI MING-YU"
-   },
-   {
     "doc": "bank_statement_en_05",
     "cat": "FINANCIAL_ACCOUNT",
     "text": "(13) 1234-996-494721"
@@ -1339,21 +1335,6 @@
     "doc": "bank_statement_en_05",
     "cat": "PERSON_NAME",
     "text": "CHANG MING-HAN"
-   },
-   {
-    "doc": "bank_statement_en_05",
-    "cat": "PERSON_NAME",
-    "text": "KUO CHIA-HSIN"
-   },
-   {
-    "doc": "court_judgment_zh_05",
-    "cat": "PERSON_NAME",
-    "text": "許志豪"
-   },
-   {
-    "doc": "court_judgment_zh_05",
-    "cat": "PERSON_NAME",
-    "text": "陳玉英"
    },
    {
     "doc": "referral_letter_en_03",
@@ -1417,16 +1398,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "02）2071-5266",
-    "sources": [
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1434,8 +1406,7 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼電话：（07）2804-9106",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1471,6 +1442,174 @@
     "sources": [
      "rule",
      "llm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
     ]
    },
    {
@@ -1527,6 +1666,15 @@
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
     "text": "Mr./Ms. Liu",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_03",
+    "cat": "MEDICAL_RECORD_NO",
+    "text": "chartMRN-6174871",
     "sources": [
      "rule",
      "llm"
@@ -1591,11 +1739,6 @@
     "text": "Chen Tzu-chih"
    },
    {
-    "doc": "lab_report_en_05",
-    "cat": "SIGNATURE",
-    "text": "Yang Ting-yen"
-   },
-   {
     "doc": "bank_statement_en_01",
     "cat": "PERSON_NAME",
     "text": "YANG MING-YU"
@@ -1612,6 +1755,11 @@
    },
    {
     "doc": "bank_statement_en_05",
+    "cat": "FINANCIAL_ACCOUNT",
+    "text": "(13) 1234-996-494721"
+   },
+   {
+    "doc": "bank_statement_en_05",
     "cat": "PERSON_NAME",
     "text": "YANG YI-PEI"
    },
@@ -1619,16 +1767,6 @@
     "doc": "bank_statement_en_05",
     "cat": "PERSON_NAME",
     "text": "CHANG MING-HAN"
-   },
-   {
-    "doc": "bank_statement_en_05",
-    "cat": "PERSON_NAME",
-    "text": "KUO CHIA-HSIN"
-   },
-   {
-    "doc": "court_judgment_zh_05",
-    "cat": "PERSON_NAME",
-    "text": "陳玉英"
    },
    {
     "doc": "referral_letter_en_03",
@@ -1688,20 +1826,43 @@
     ]
    },
    {
-    "doc": "prescription_label_zh_03",
-    "cat": "ADDRESS",
-    "text": "高雄市苓雅區民生东路二段57巷343号七楼",
+    "doc": "prescription_label_zh_02",
+    "cat": "PHONE",
+    "text": "電話：（03）2292-3306",
     "sources": [
-     "rule",
-     "llm"
+     "agent"
     ]
    },
    {
     "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "02）2071-5266",
+    "cat": "ADDRESS",
+    "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "llm"
+     "rule"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "病人林進财為",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "调劑藥師：施建铭",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "处方医師：陈志强",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -1709,8 +1870,7 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼電话：（07）2804-9106",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1728,6 +1888,14 @@
     "sources": [
      "rule",
      "llm"
+    ]
+   },
+   {
+    "doc": "bank_statement_en_00",
+    "cat": "PHONE",
+    "text": "02) 2181-0000",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -1757,19 +1925,171 @@
     ]
    },
    {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "原告臭",
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
     "sources": [
-     "agent"
+     "vlm"
     ]
    },
    {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "雨造於",
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
     "sources": [
-     "agent"
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "SIGNATURE",
+    "text": "signature",
+    "sources": [
+     "vlm"
     ]
    },
    {
@@ -1815,14 +2135,6 @@
     ]
    },
    {
-    "doc": "referral_letter_en_01",
-    "cat": "ADDRESS",
-    "text": "4FNo151HingERdSec.1NantDistTaichungCity02）2700234",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "referral_letter_en_02",
     "cat": "PHONE",
     "text": "(02)2700-1234",
@@ -1834,6 +2146,15 @@
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
     "text": "Mr./Ms. Liu",
+    "sources": [
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_03",
+    "cat": "MEDICAL_RECORD_NO",
+    "text": "chartMRN-6174871",
     "sources": [
      "rule",
      "llm"
@@ -1873,20 +2194,20 @@
     ]
    },
    {
-    "doc": "referral_letter_en_04",
-    "cat": "ADDRESS",
-    "text": "9F.,No.148,Fuxing S.Rd.,Sec. 2,ZhongshanDist.,Taipei City",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "referral_letter_en_05",
     "cat": "PERSON_NAME",
     "text": "Mr./Ms.Wu",
     "sources": [
      "rule",
      "llm"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_05",
+    "cat": "ADDRESS",
+    "text": "No.310,Guangfu Rd,ShilinDistTaipeiCity(02）700-1234",
+    "sources": [
+     "agent"
     ]
    }
   ]

@@ -5,15 +5,15 @@ Synthetic corpus: 30 scanned pages, 396 ground-truth PII items (6 templates, Eng
 | Configuration | Recall | Precision | Clean pages |
 |---|---|---|---|
 | A. Rules + colour (regex/DLP baseline) | 59.6% | 92.7% | 0.0% |
-| B. + contextual LLM | 92.9% | 94.5% | 50.0% |
-| C. + VLM | 93.4% | 94.8% | 50.0% |
-| D. + agentic re-identification check (RedactAgent) | 93.7% | 93.5% | 53.3% |
+| B. + contextual LLM | 92.7% | 94.5% | 50.0% |
+| C. + VLM | 93.2% | 94.8% | 50.0% |
+| D. + agentic re-identification check (RedactAgent) | 93.9% | 93.9% | 53.3% |
 
 ## Recall by category
 
 | Category | n | A | B | C | D |
 |---|---|---|---|---|---|
-| Person name | 144 | 33% | 84% | 84% | 85% |
+| Person name | 144 | 33% | 83% | 83% | 85% |
 | Government ID / passport | 6 | 83% | 100% | 100% | 100% |
 | Date of birth | 18 | 100% | 100% | 100% | 100% |
 | Date (event) | 102 | 99% | 100% | 100% | 100% |
@@ -25,12 +25,12 @@ Synthetic corpus: 30 scanned pages, 396 ground-truth PII items (6 templates, Eng
 | Signature | 12 | 0% | 83% | 100% | 100% |
 | Seal / chop | 12 | 100% | 100% | 100% | 100% |
 
-## Latency per page (v2 degraded: lowres_100)
+## Latency per page (2x Intel Arc Pro B70, vLLM XPU 0.33 (accuracy mode))
 
 | Stage | mean | p50 | max |
 |---|---|---|---|
-| ocr | 1.87 s | 0.83 s | 5.27 s |
+| ocr | 1.27 s | 0.80 s | 3.02 s |
 | rules | 0.00 s | 0.00 s | 0.00 s |
-| llm | 8.80 s | 8.19 s | 24.89 s |
-| vlm | 2.23 s | 1.97 s | 4.78 s |
-| total | 16.75 s | 15.18 s | 44.69 s |
+| llm | 9.68 s | 7.83 s | 28.16 s |
+| vlm | 2.33 s | 2.10 s | 4.88 s |
+| total | 15.38 s | 13.47 s | 34.64 s |

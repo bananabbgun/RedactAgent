@@ -744,11 +744,6 @@
    {
     "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
-    "text": "Lai"
-   },
-   {
-    "doc": "referral_letter_en_03",
-    "cat": "PERSON_NAME",
     "text": "Kuo Chia-hsin"
    },
    {
@@ -847,8 +842,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -856,8 +850,7 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼電话：（07）2804-9106",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -891,8 +884,7 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -975,9 +967,10 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Ms. Liu",
+    "text": "Mr./Ms. Liu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -992,9 +985,10 @@
    {
     "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms",
+    "text": "Mr.Ms.ai",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1037,22 +1031,12 @@
  "B_plus_llm": {
   "missed": [
    {
-    "doc": "lab_report_en_00",
-    "cat": "PERSON_NAME",
-    "text": "Wu Pei-hao"
-   },
-   {
     "doc": "lab_report_en_01",
     "cat": "PERSON_NAME",
     "text": "Lee Yi-wei"
    },
    {
     "doc": "lab_report_en_01",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the last blacksmith still working in Lukang old street"
-   },
-   {
-    "doc": "lab_report_en_02",
     "cat": "QUASI_IDENTIFIER",
     "text": "the last blacksmith still working in Lukang old street"
    },
@@ -1065,6 +1049,21 @@
     "doc": "lab_report_en_05",
     "cat": "PERSON_NAME",
     "text": "Chen Tzu-chih"
+   },
+   {
+    "doc": "prescription_label_zh_04",
+    "cat": "PERSON_NAME",
+    "text": "林金龍"
+   },
+   {
+    "doc": "bank_statement_en_01",
+    "cat": "PERSON_NAME",
+    "text": "YANG MING-YU"
+   },
+   {
+    "doc": "bank_statement_en_01",
+    "cat": "PERSON_NAME",
+    "text": "CHANG YU-HAO"
    },
    {
     "doc": "bank_statement_en_01",
@@ -1092,6 +1091,11 @@
     "text": "濱海地方法院印"
    },
    {
+    "doc": "court_judgment_zh_04",
+    "cat": "PERSON_NAME",
+    "text": "蔡宗憲律師"
+   },
+   {
     "doc": "court_judgment_zh_05",
     "cat": "PERSON_NAME",
     "text": "何宜蓁"
@@ -1108,8 +1112,13 @@
    },
    {
     "doc": "referral_letter_en_03",
-    "cat": "PERSON_NAME",
-    "text": "Lai"
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the only harbour pilot licensed for Hualien port"
+   },
+   {
+    "doc": "referral_letter_en_03",
+    "cat": "SIGNATURE",
+    "text": "Huang Yu-ming"
    },
    {
     "doc": "referral_letter_en_04",
@@ -1189,16 +1198,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "02）2071-5266",
-    "sources": [
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1206,8 +1206,7 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼電话：（07）2804-9106",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1249,8 +1248,7 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1333,9 +1331,10 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Ms. Liu",
+    "text": "Mr./Ms. Liu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1350,9 +1349,10 @@
    {
     "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms",
+    "text": "Mr.Ms.ai",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1395,22 +1395,12 @@
  "C_full": {
   "missed": [
    {
-    "doc": "lab_report_en_00",
-    "cat": "PERSON_NAME",
-    "text": "Wu Pei-hao"
-   },
-   {
     "doc": "lab_report_en_01",
     "cat": "PERSON_NAME",
     "text": "Lee Yi-wei"
    },
    {
     "doc": "lab_report_en_01",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the last blacksmith still working in Lukang old street"
-   },
-   {
-    "doc": "lab_report_en_02",
     "cat": "QUASI_IDENTIFIER",
     "text": "the last blacksmith still working in Lukang old street"
    },
@@ -1423,6 +1413,21 @@
     "doc": "lab_report_en_05",
     "cat": "PERSON_NAME",
     "text": "Chen Tzu-chih"
+   },
+   {
+    "doc": "prescription_label_zh_04",
+    "cat": "PERSON_NAME",
+    "text": "林金龍"
+   },
+   {
+    "doc": "bank_statement_en_01",
+    "cat": "PERSON_NAME",
+    "text": "YANG MING-YU"
+   },
+   {
+    "doc": "bank_statement_en_01",
+    "cat": "PERSON_NAME",
+    "text": "CHANG YU-HAO"
    },
    {
     "doc": "bank_statement_en_01",
@@ -1445,6 +1450,11 @@
     "text": "YANG YI-PEI"
    },
    {
+    "doc": "court_judgment_zh_04",
+    "cat": "PERSON_NAME",
+    "text": "蔡宗憲律師"
+   },
+   {
     "doc": "court_judgment_zh_05",
     "cat": "PERSON_NAME",
     "text": "何宜蓁"
@@ -1456,8 +1466,8 @@
    },
    {
     "doc": "referral_letter_en_03",
-    "cat": "PERSON_NAME",
-    "text": "Lai"
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the only harbour pilot licensed for Hualien port"
    },
    {
     "doc": "referral_letter_en_05",
@@ -1532,16 +1542,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "02）2071-5266",
-    "sources": [
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1549,8 +1550,7 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼電话：（07）2804-9106",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1592,8 +1592,7 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1676,9 +1675,10 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Ms. Liu",
+    "text": "Mr./Ms. Liu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1693,9 +1693,10 @@
    {
     "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms",
+    "text": "Mr.Ms.ai",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1738,24 +1739,14 @@
  "D_agentic": {
   "missed": [
    {
-    "doc": "lab_report_en_01",
-    "cat": "PERSON_NAME",
-    "text": "Lee Yi-wei"
-   },
-   {
-    "doc": "lab_report_en_01",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the last blacksmith still working in Lukang old street"
-   },
-   {
-    "doc": "lab_report_en_02",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the last blacksmith still working in Lukang old street"
-   },
-   {
     "doc": "lab_report_en_05",
     "cat": "PERSON_NAME",
     "text": "Chen Tzu-chih"
+   },
+   {
+    "doc": "prescription_label_zh_04",
+    "cat": "PERSON_NAME",
+    "text": "林金龍"
    },
    {
     "doc": "bank_statement_en_01",
@@ -1763,14 +1754,19 @@
     "text": "LIN YI-SHU"
    },
    {
-    "doc": "bank_statement_en_02",
+    "doc": "bank_statement_en_04",
     "cat": "PERSON_NAME",
-    "text": "HUANG SHU-HAO"
+    "text": "LAI MING-YU"
    },
    {
     "doc": "bank_statement_en_05",
     "cat": "PERSON_NAME",
     "text": "YANG YI-PEI"
+   },
+   {
+    "doc": "court_judgment_zh_04",
+    "cat": "PERSON_NAME",
+    "text": "蔡宗憲律師"
    },
    {
     "doc": "court_judgment_zh_05",
@@ -1781,11 +1777,6 @@
     "doc": "referral_letter_en_01",
     "cat": "DATE_OF_BIRTH",
     "text": "February 28, 1976"
-   },
-   {
-    "doc": "referral_letter_en_03",
-    "cat": "PERSON_NAME",
-    "text": "Lai"
    },
    {
     "doc": "referral_letter_en_05",
@@ -1856,20 +1847,19 @@
     ]
    },
    {
-    "doc": "prescription_label_zh_03",
-    "cat": "ADDRESS",
-    "text": "高雄市苓雅區民生东路二段57巷343号七楼",
+    "doc": "prescription_label_zh_02",
+    "cat": "PHONE",
+    "text": "電話：（03）2292-3306",
     "sources": [
-     "rule",
-     "llm"
+     "agent"
     ]
    },
    {
     "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "02）2071-5266",
+    "cat": "ADDRESS",
+    "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1877,8 +1867,7 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼電话：（07）2804-9106",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1920,8 +1909,7 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1985,14 +1973,6 @@
     ]
    },
    {
-    "doc": "referral_letter_en_00",
-    "cat": "ADDRESS",
-    "text": "6F.,No.111,Ziyou Rd., ShilinDist.,Taipei City",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "referral_letter_en_01",
     "cat": "PHONE",
     "text": "(02)2700-1234",
@@ -2010,11 +1990,20 @@
     ]
    },
    {
+    "doc": "referral_letter_en_01",
+    "cat": "ADDRESS",
+    "text": "4F.,No.151,Heping ERd.,Sec.1,NantunDist.,Taichung City",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Ms. Liu",
+    "text": "Mr./Ms. Liu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2027,19 +2016,12 @@
     ]
    },
    {
-    "doc": "referral_letter_en_02",
-    "cat": "PHONE",
-    "text": "02）27001234",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms",
+    "text": "Mr.Ms.ai",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -2049,6 +2031,14 @@
     "sources": [
      "rule",
      "llm"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_03",
+    "cat": "ADDRESS",
+    "text": "12F,No237GungfudecXinianDistNwTaipit020034",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -2066,14 +2056,6 @@
     "sources": [
      "rule",
      "llm"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_04",
-    "cat": "ADDRESS",
-    "text": "9F.,No.148,Fuxing S.Rd.,Sec.2,Zhongshan Dist.,Taipei City",
-    "sources": [
-     "agent"
     ]
    },
    {

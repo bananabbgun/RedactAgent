@@ -832,8 +832,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -914,10 +913,9 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Mr./Ms.Liu",
+    "text": "Ms.Liu",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -963,9 +961,19 @@
     "text": "the last blacksmith still working in Lukang old street"
    },
    {
-    "doc": "prescription_label_zh_03",
+    "doc": "lab_report_en_02",
     "cat": "PERSON_NAME",
-    "text": "林進財"
+    "text": "Hsieh Tzu-yi"
+   },
+   {
+    "doc": "prescription_label_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "洪建宏"
+   },
+   {
+    "doc": "prescription_label_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "郭靜宜"
    },
    {
     "doc": "bank_statement_en_00",
@@ -1048,11 +1056,6 @@
     "text": "KUO CHIA-HSIN"
    },
    {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "林仁傑律師"
-   },
-   {
     "doc": "court_judgment_zh_03",
     "cat": "PERSON_NAME",
     "text": "張義雄"
@@ -1073,9 +1076,9 @@
     "text": "Cheng"
    },
    {
-    "doc": "referral_letter_en_02",
+    "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
-    "text": "Cheng Yen-hao"
+    "text": "Kuo Chia-hsin"
    },
    {
     "doc": "referral_letter_en_04",
@@ -1136,16 +1139,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "（02）2071-5266",
-    "sources": [
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1191,6 +1185,14 @@
     ]
    },
    {
+    "doc": "court_judgment_zh_01",
+    "cat": "PERSON_NAME",
+    "text": "松代理人",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
     "doc": "referral_letter_en_00",
     "cat": "PHONE",
     "text": "(02)2700-1234",
@@ -1226,10 +1228,9 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Mr./Ms.Liu",
+    "text": "Ms.Liu",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1283,9 +1284,19 @@
     "text": "the last blacksmith still working in Lukang old street"
    },
    {
-    "doc": "prescription_label_zh_03",
+    "doc": "lab_report_en_02",
     "cat": "PERSON_NAME",
-    "text": "林進財"
+    "text": "Hsieh Tzu-yi"
+   },
+   {
+    "doc": "prescription_label_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "洪建宏"
+   },
+   {
+    "doc": "prescription_label_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "郭靜宜"
    },
    {
     "doc": "bank_statement_en_00",
@@ -1368,11 +1379,6 @@
     "text": "KUO CHIA-HSIN"
    },
    {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "林仁傑律師"
-   },
-   {
     "doc": "court_judgment_zh_03",
     "cat": "PERSON_NAME",
     "text": "張義雄"
@@ -1393,9 +1399,9 @@
     "text": "Cheng"
    },
    {
-    "doc": "referral_letter_en_02",
+    "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
-    "text": "Cheng Yen-hao"
+    "text": "Kuo Chia-hsin"
    },
    {
     "doc": "referral_letter_en_04",
@@ -1446,16 +1452,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "（02）2071-5266",
-    "sources": [
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1501,6 +1498,14 @@
     ]
    },
    {
+    "doc": "court_judgment_zh_01",
+    "cat": "PERSON_NAME",
+    "text": "松代理人",
+    "sources": [
+     "llm"
+    ]
+   },
+   {
     "doc": "referral_letter_en_00",
     "cat": "PHONE",
     "text": "(02)2700-1234",
@@ -1536,10 +1541,9 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Mr./Ms.Liu",
+    "text": "Ms.Liu",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1593,9 +1597,19 @@
     "text": "the last blacksmith still working in Lukang old street"
    },
    {
-    "doc": "prescription_label_zh_03",
+    "doc": "lab_report_en_02",
     "cat": "PERSON_NAME",
-    "text": "林進財"
+    "text": "Hsieh Tzu-yi"
+   },
+   {
+    "doc": "prescription_label_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "洪建宏"
+   },
+   {
+    "doc": "prescription_label_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "郭靜宜"
    },
    {
     "doc": "bank_statement_en_00",
@@ -1606,11 +1620,6 @@
     "doc": "bank_statement_en_00",
     "cat": "PERSON_NAME",
     "text": "CHANG KUAN-HAN"
-   },
-   {
-    "doc": "bank_statement_en_00",
-    "cat": "PERSON_NAME",
-    "text": "HSIEH CHIA-SHU"
    },
    {
     "doc": "bank_statement_en_01",
@@ -1673,16 +1682,6 @@
     "text": "CHANG MING-HAN"
    },
    {
-    "doc": "bank_statement_en_05",
-    "cat": "PERSON_NAME",
-    "text": "KUO CHIA-HSIN"
-   },
-   {
-    "doc": "court_judgment_zh_01",
-    "cat": "PERSON_NAME",
-    "text": "林仁傑律師"
-   },
-   {
     "doc": "court_judgment_zh_03",
     "cat": "PERSON_NAME",
     "text": "張義雄"
@@ -1703,9 +1702,9 @@
     "text": "Cheng"
    },
    {
-    "doc": "referral_letter_en_02",
+    "doc": "referral_letter_en_04",
     "cat": "PERSON_NAME",
-    "text": "Cheng Yen-hao"
+    "text": "Liu"
    },
    {
     "doc": "referral_letter_en_05",
@@ -1733,7 +1732,7 @@
    {
     "doc": "prescription_label_zh_00",
     "cat": "PHONE",
-    "text": "02）2100-7901",
+    "text": "電話：（02）2100-7901",
     "sources": [
      "agent"
     ]
@@ -1767,16 +1766,7 @@
     "cat": "ADDRESS",
     "text": "高雄市苓雅區民生东路二段57巷343号七楼",
     "sources": [
-     "rule",
-     "llm"
-    ]
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "（02）2071-5266",
-    "sources": [
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1793,6 +1783,14 @@
     "text": "高雄市三民區民生东路一段287號電话：（04）2680-1330",
     "sources": [
      "rule"
+    ]
+   },
+   {
+    "doc": "bank_statement_en_00",
+    "cat": "PERSON_NAME",
+    "text": "TransferfromHSIEHCHIA-SHU",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -1819,6 +1817,14 @@
     "text": "(02)2181-0000",
     "sources": [
      "rule"
+    ]
+   },
+   {
+    "doc": "court_judgment_zh_01",
+    "cat": "PERSON_NAME",
+    "text": "松代理人",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1857,10 +1863,9 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Mr./Ms.Liu",
+    "text": "Ms.Liu",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1869,14 +1874,6 @@
     "text": "Ms.LaipresentedonOctober",
     "sources": [
      "rule"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_03",
-    "cat": "ADDRESS",
-    "text": "12F,No.237,Guangfu Rd,Sec.1,XindianDist.,NewTaipeiCity(02）2700-1234",
-    "sources": [
-     "agent"
     ]
    },
    {
@@ -1901,22 +1898,6 @@
     "text": "Liu Chih-chiaborn",
     "sources": [
      "llm"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_04",
-    "cat": "ADDRESS",
-    "text": "9F.,No.148,Fuxing S.Rd.,Sec.2,ZhongshanDist.,Taipei City",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_04",
-    "cat": "PERSON_NAME",
-    "text": ".Liu presented on",
-    "sources": [
-     "agent"
     ]
    },
    {

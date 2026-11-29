@@ -5,32 +5,32 @@ Synthetic corpus: 30 scanned pages, 396 ground-truth PII items (6 templates, Eng
 | Configuration | Recall | Precision | Clean pages |
 |---|---|---|---|
 | A. Rules + colour (regex/DLP baseline) | 54.0% | 91.5% | 0.0% |
-| B. + contextual LLM | 91.7% | 93.9% | 26.7% |
-| C. + VLM | 95.5% | 93.9% | 63.3% |
-| D. + agentic re-identification check (RedactAgent) | 96.7% | 92.6% | 70.0% |
+| B. + contextual LLM | 91.7% | 94.1% | 30.0% |
+| C. + VLM | 95.7% | 94.1% | 63.3% |
+| D. + agentic re-identification check (RedactAgent) | 96.2% | 92.4% | 66.7% |
 
 ## Recall by category
 
 | Category | n | A | B | C | D |
 |---|---|---|---|---|---|
-| Person name | 144 | 33% | 93% | 93% | 95% |
+| Person name | 144 | 33% | 94% | 94% | 95% |
 | Government ID / passport | 6 | 83% | 100% | 100% | 100% |
 | Date of birth | 18 | 89% | 100% | 100% | 100% |
-| Date (event) | 102 | 95% | 95% | 95% | 97% |
+| Date (event) | 102 | 95% | 96% | 96% | 96% |
 | Phone number | 24 | 88% | 96% | 96% | 96% |
 | Address | 24 | 0% | 100% | 100% | 100% |
 | Medical record no. | 24 | 96% | 100% | 100% | 100% |
 | Bank / card / policy no. | 6 | 83% | 100% | 100% | 100% |
-| Quasi-identifier | 24 | 0% | 96% | 96% | 96% |
-| Signature | 12 | 0% | 67% | 100% | 100% |
+| Quasi-identifier | 24 | 0% | 92% | 92% | 92% |
+| Signature | 12 | 0% | 58% | 100% | 100% |
 | Seal / chop | 12 | 0% | 0% | 92% | 92% |
 
-## Latency per page (v2 degraded: fax_2)
+## Latency per page (2x Intel Arc Pro B70, vLLM XPU 0.33 (accuracy mode))
 
 | Stage | mean | p50 | max |
 |---|---|---|---|
-| ocr | 1.65 s | 0.76 s | 4.59 s |
+| ocr | 1.24 s | 0.83 s | 2.91 s |
 | rules | 0.00 s | 0.00 s | 0.00 s |
-| llm | 9.75 s | 7.53 s | 31.65 s |
-| vlm | 2.34 s | 2.51 s | 4.50 s |
-| total | 15.74 s | 13.77 s | 38.87 s |
+| llm | 10.36 s | 7.95 s | 45.86 s |
+| vlm | 2.38 s | 2.53 s | 4.60 s |
+| total | 15.83 s | 13.53 s | 50.47 s |

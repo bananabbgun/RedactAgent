@@ -739,11 +739,6 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Liu"
-   },
-   {
-    "doc": "referral_letter_en_02",
-    "cat": "PERSON_NAME",
     "text": "Cheng Yen-hao"
    },
    {
@@ -892,7 +887,8 @@
     "cat": "ADDRESS",
     "text": "高雄市苓潍民生東路二段57巷343驰七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -900,7 +896,8 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -925,7 +922,17 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "bank_statement_en_05",
+    "cat": "DATE",
+    "text": "2026-02-01 to2026-02-28",
+    "sources": [
+     "rule",
+     "llm"
     ]
    },
    {
@@ -956,10 +963,9 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PERSON_NAME",
-    "text": "Mr./Ms.Chang",
+    "text": "Ms.Chang",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -981,9 +987,10 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms",
+    "text": "Mr.Ms.Liu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1036,6 +1043,11 @@
     "text": "the last blacksmith still working in Lukang old street"
    },
    {
+    "doc": "lab_report_en_01",
+    "cat": "SIGNATURE",
+    "text": "Lai Ming-hsin"
+   },
+   {
     "doc": "lab_report_en_03",
     "cat": "SIGNATURE",
     "text": "Hsieh Yi-hsin"
@@ -1086,9 +1098,14 @@
     "text": "(13) 1234-996-494721"
    },
    {
-    "doc": "bank_statement_en_05",
+    "doc": "court_judgment_zh_00",
     "cat": "PERSON_NAME",
-    "text": "KUO CHIA-HSIN"
+    "text": "蔡俊良"
+   },
+   {
+    "doc": "court_judgment_zh_00",
+    "cat": "PERSON_NAME",
+    "text": "呂素貞"
    },
    {
     "doc": "court_judgment_zh_01",
@@ -1126,19 +1143,14 @@
     "text": "Chen Hsin-tzu"
    },
    {
-    "doc": "referral_letter_en_02",
-    "cat": "PERSON_NAME",
-    "text": "Liu"
-   },
-   {
-    "doc": "referral_letter_en_02",
-    "cat": "SIGNATURE",
-    "text": "Kuo Hao-chun"
-   },
-   {
     "doc": "referral_letter_en_03",
     "cat": "DATE",
     "text": "October 15, 2026"
+   },
+   {
+    "doc": "referral_letter_en_04",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the principal of the sole elementary school on Dongyin island"
    },
    {
     "doc": "referral_letter_en_04",
@@ -1186,7 +1198,16 @@
     "cat": "ADDRESS",
     "text": "高雄市苓潍民生東路二段57巷343驰七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PHONE",
+    "text": "（02）2071-5266",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1194,7 +1215,16 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_04",
+    "cat": "PHONE",
+    "text": "07）2804-9106",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1219,7 +1249,17 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "bank_statement_en_05",
+    "cat": "DATE",
+    "text": "2026-02-01 to2026-02-28",
+    "sources": [
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1250,10 +1290,9 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PERSON_NAME",
-    "text": "Mr./Ms.Chang",
+    "text": "Ms.Chang",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1275,9 +1314,10 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms",
+    "text": "Mr.Ms.Liu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1391,9 +1431,14 @@
     "text": "(13) 1234-996-494721"
    },
    {
-    "doc": "bank_statement_en_05",
+    "doc": "court_judgment_zh_00",
     "cat": "PERSON_NAME",
-    "text": "KUO CHIA-HSIN"
+    "text": "蔡俊良"
+   },
+   {
+    "doc": "court_judgment_zh_00",
+    "cat": "PERSON_NAME",
+    "text": "呂素貞"
    },
    {
     "doc": "court_judgment_zh_03",
@@ -1411,14 +1456,14 @@
     "text": "the youngest member of the national para-fencing squad"
    },
    {
-    "doc": "referral_letter_en_02",
-    "cat": "PERSON_NAME",
-    "text": "Liu"
-   },
-   {
     "doc": "referral_letter_en_03",
     "cat": "DATE",
     "text": "October 15, 2026"
+   },
+   {
+    "doc": "referral_letter_en_04",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the principal of the sole elementary school on Dongyin island"
    },
    {
     "doc": "referral_letter_en_05",
@@ -1456,7 +1501,16 @@
     "cat": "ADDRESS",
     "text": "高雄市苓潍民生東路二段57巷343驰七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PHONE",
+    "text": "（02）2071-5266",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1464,7 +1518,16 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_04",
+    "cat": "PHONE",
+    "text": "07）2804-9106",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1489,7 +1552,17 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "bank_statement_en_05",
+    "cat": "DATE",
+    "text": "2026-02-01 to2026-02-28",
+    "sources": [
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1520,10 +1593,9 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PERSON_NAME",
-    "text": "Mr./Ms.Chang",
+    "text": "Ms.Chang",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1545,9 +1617,10 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms",
+    "text": "Mr.Ms.Liu",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1651,9 +1724,19 @@
     "text": "(13) 1234-996-494721"
    },
    {
-    "doc": "bank_statement_en_05",
+    "doc": "court_judgment_zh_00",
     "cat": "PERSON_NAME",
-    "text": "KUO CHIA-HSIN"
+    "text": "蔡俊良"
+   },
+   {
+    "doc": "court_judgment_zh_00",
+    "cat": "PERSON_NAME",
+    "text": "呂素貞"
+   },
+   {
+    "doc": "court_judgment_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "張義雄"
    },
    {
     "doc": "court_judgment_zh_05",
@@ -1661,9 +1744,9 @@
     "text": "何宜蓁"
    },
    {
-    "doc": "referral_letter_en_02",
-    "cat": "PERSON_NAME",
-    "text": "Liu"
+    "doc": "referral_letter_en_00",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "the youngest member of the national para-fencing squad"
    },
    {
     "doc": "referral_letter_en_03",
@@ -1691,7 +1774,7 @@
    {
     "doc": "prescription_label_zh_01",
     "cat": "PHONE",
-    "text": "：（04）2425-8855",
+    "text": "電話：（04）2425-8855",
     "sources": [
      "agent"
     ]
@@ -1705,19 +1788,20 @@
     ]
    },
    {
-    "doc": "prescription_label_zh_02",
-    "cat": "PHONE",
-    "text": "電話：（03）2292-3306",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "prescription_label_zh_03",
     "cat": "ADDRESS",
     "text": "高雄市苓潍民生東路二段57巷343驰七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_03",
+    "cat": "PHONE",
+    "text": "（02）2071-5266",
+    "sources": [
+     "llm"
     ]
    },
    {
@@ -1725,15 +1809,16 @@
     "cat": "ADDRESS",
     "text": "壹北市大安區自由路二段197号七楼",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
     "doc": "prescription_label_zh_04",
     "cat": "PHONE",
-    "text": "：（07）2804-9106",
+    "text": "07）2804-9106",
     "sources": [
-     "agent"
+     "llm"
     ]
    },
    {
@@ -1742,6 +1827,14 @@
     "text": "商地市三民画民生重网-校287量",
     "sources": [
      "rule"
+    ]
+   },
+   {
+    "doc": "prescription_label_zh_05",
+    "cat": "PHONE",
+    "text": "04）2680-1330",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -1758,15 +1851,25 @@
     "cat": "PHONE",
     "text": "(02)2181-0000",
     "sources": [
-     "rule"
+     "rule",
+     "llm"
     ]
    },
    {
     "doc": "bank_statement_en_02",
     "cat": "PHONE",
-    "text": "(02)2181-0000",
+    "text": "02)2181-0000",
     "sources": [
      "agent"
+    ]
+   },
+   {
+    "doc": "bank_statement_en_05",
+    "cat": "DATE",
+    "text": "2026-02-01 to2026-02-28",
+    "sources": [
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1803,14 +1906,6 @@
     ]
    },
    {
-    "doc": "court_judgment_zh_02",
-    "cat": "PERSON_NAME",
-    "text": "松代理人限",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "referral_letter_en_00",
     "cat": "PHONE",
     "text": "(02)2700-1234",
@@ -1821,10 +1916,9 @@
    {
     "doc": "referral_letter_en_00",
     "cat": "PERSON_NAME",
-    "text": "Mr./Ms.Chang",
+    "text": "Ms.Chang",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1854,17 +1948,10 @@
    {
     "doc": "referral_letter_en_02",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms",
+    "text": "Mr.Ms.Liu",
     "sources": [
-     "rule"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_02",
-    "cat": "ADDRESS",
-    "text": "No.208, Wenhua Rd.Sec.4,Dan Dist,Taipei City",
-    "sources": [
-     "agent"
+     "rule",
+     "llm"
     ]
    },
    {
@@ -1873,6 +1960,14 @@
     "text": "Ms.Lai",
     "sources": [
      "rule"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_03",
+    "cat": "ADDRESS",
+    "text": "12F,No.237:Gui R.Sec.1.Xin DtNowTCity. 0 2700-124",
+    "sources": [
+     "agent"
     ]
    },
    {
@@ -1898,14 +1993,6 @@
     "text": "LiuChih-chiabon",
     "sources": [
      "llm"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_04",
-    "cat": "ADDRESS",
-    "text": "9FNo.148,Fuxing S Rd. Sec.2.Zhongshian Dist.Taipei City 1",
-    "sources": [
-     "agent"
     ]
    },
    {

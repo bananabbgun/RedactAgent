@@ -2,7 +2,7 @@
  "pages": 30,
  "failed": 0,
  "workers": 8,
- "wall_seconds": 64.9514861550415,
- "pages_per_minute": 27.71299175054034,
- "hardware": "v2 degraded: fax_2"
+ "wall_seconds": 71.9329144009389,
+ "pages_per_minute": 25.023315334718397,
+ "hardware": "2x Intel Arc Pro B70, vLLM XPU 0.33 (accuracy mode)"
 }

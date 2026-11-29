@@ -748,6 +748,11 @@
    },
    {
     "doc": "referral_letter_en_04",
+    "cat": "PERSON_NAME",
+    "text": "Liu"
+   },
+   {
+    "doc": "referral_letter_en_04",
     "cat": "DATE",
     "text": "January 11, 2026"
    },
@@ -927,10 +932,9 @@
    {
     "doc": "referral_letter_en_04",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms.Liu",
+    "text": "Mr.Ms",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -951,11 +955,6 @@
     "text": "Yang Shu-hsin"
    },
    {
-    "doc": "lab_report_en_00",
-    "cat": "SIGNATURE",
-    "text": "Kuo Po-yi"
-   },
-   {
     "doc": "lab_report_en_01",
     "cat": "PERSON_NAME",
     "text": "Lee Yi-wei"
@@ -966,29 +965,14 @@
     "text": "the last blacksmith still working in Lukang old street"
    },
    {
-    "doc": "lab_report_en_02",
-    "cat": "PERSON_NAME",
-    "text": "Hsieh Tzu-yi"
-   },
-   {
     "doc": "lab_report_en_03",
     "cat": "SIGNATURE",
     "text": "Hsieh Yi-hsin"
    },
    {
-    "doc": "lab_report_en_04",
-    "cat": "PERSON_NAME",
-    "text": "Liu Wei-han"
-   },
-   {
     "doc": "prescription_label_zh_03",
     "cat": "PERSON_NAME",
     "text": "林進財"
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PERSON_NAME",
-    "text": "施建銘"
    },
    {
     "doc": "bank_statement_en_00",
@@ -1041,6 +1025,11 @@
     "text": "HUANG SHU-HAO"
    },
    {
+    "doc": "bank_statement_en_02",
+    "cat": "PERSON_NAME",
+    "text": "LAI SHU-MING"
+   },
+   {
     "doc": "bank_statement_en_03",
     "cat": "PERSON_NAME",
     "text": "CHANG KUAN-PEI"
@@ -1081,19 +1070,19 @@
     "text": "濱海地方法院印"
    },
    {
+    "doc": "court_judgment_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "張義雄"
+   },
+   {
     "doc": "court_judgment_zh_04",
     "cat": "PERSON_NAME",
     "text": "林秀蘭"
    },
    {
     "doc": "court_judgment_zh_04",
-    "cat": "PERSON_NAME",
-    "text": "翁美玲"
-   },
-   {
-    "doc": "court_judgment_zh_04",
-    "cat": "PERSON_NAME",
-    "text": "曾宸睿"
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是臺東縣唯一的女性熱氣球駕駛"
    },
    {
     "doc": "court_judgment_zh_05",
@@ -1131,14 +1120,9 @@
     "text": "the only harbour pilot licensed for Hualien port"
    },
    {
-    "doc": "referral_letter_en_03",
-    "cat": "PERSON_NAME",
-    "text": "Kuo Chia-hsin"
-   },
-   {
     "doc": "referral_letter_en_04",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the principal of the sole elementary school on Dongyin island"
+    "cat": "PERSON_NAME",
+    "text": "Liu"
    },
    {
     "doc": "referral_letter_en_04",
@@ -1309,10 +1293,9 @@
    {
     "doc": "referral_letter_en_04",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms.Liu",
+    "text": "Mr.Ms",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1351,24 +1334,9 @@
     "text": "the last blacksmith still working in Lukang old street"
    },
    {
-    "doc": "lab_report_en_02",
-    "cat": "PERSON_NAME",
-    "text": "Hsieh Tzu-yi"
-   },
-   {
-    "doc": "lab_report_en_04",
-    "cat": "PERSON_NAME",
-    "text": "Liu Wei-han"
-   },
-   {
     "doc": "prescription_label_zh_03",
     "cat": "PERSON_NAME",
     "text": "林進財"
-   },
-   {
-    "doc": "prescription_label_zh_03",
-    "cat": "PERSON_NAME",
-    "text": "施建銘"
    },
    {
     "doc": "bank_statement_en_00",
@@ -1421,6 +1389,11 @@
     "text": "HUANG SHU-HAO"
    },
    {
+    "doc": "bank_statement_en_02",
+    "cat": "PERSON_NAME",
+    "text": "LAI SHU-MING"
+   },
+   {
     "doc": "bank_statement_en_03",
     "cat": "PERSON_NAME",
     "text": "CHANG KUAN-PEI"
@@ -1456,19 +1429,19 @@
     "text": "KUO CHIA-HSIN"
    },
    {
+    "doc": "court_judgment_zh_03",
+    "cat": "PERSON_NAME",
+    "text": "張義雄"
+   },
+   {
     "doc": "court_judgment_zh_04",
     "cat": "PERSON_NAME",
     "text": "林秀蘭"
    },
    {
     "doc": "court_judgment_zh_04",
-    "cat": "PERSON_NAME",
-    "text": "翁美玲"
-   },
-   {
-    "doc": "court_judgment_zh_04",
-    "cat": "PERSON_NAME",
-    "text": "曾宸睿"
+    "cat": "QUASI_IDENTIFIER",
+    "text": "是臺東縣唯一的女性熱氣球駕駛"
    },
    {
     "doc": "court_judgment_zh_05",
@@ -1501,14 +1474,9 @@
     "text": "the only harbour pilot licensed for Hualien port"
    },
    {
-    "doc": "referral_letter_en_03",
-    "cat": "PERSON_NAME",
-    "text": "Kuo Chia-hsin"
-   },
-   {
     "doc": "referral_letter_en_04",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the principal of the sole elementary school on Dongyin island"
+    "cat": "PERSON_NAME",
+    "text": "Liu"
    },
    {
     "doc": "referral_letter_en_04",
@@ -1669,10 +1637,9 @@
    {
     "doc": "referral_letter_en_04",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms.Liu",
+    "text": "Mr.Ms",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -1695,21 +1662,6 @@
  },
  "D_agentic": {
   "missed": [
-   {
-    "doc": "lab_report_en_00",
-    "cat": "PERSON_NAME",
-    "text": "Yang Shu-hsin"
-   },
-   {
-    "doc": "lab_report_en_01",
-    "cat": "PERSON_NAME",
-    "text": "Lee Yi-wei"
-   },
-   {
-    "doc": "lab_report_en_01",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the last blacksmith still working in Lukang old street"
-   },
    {
     "doc": "bank_statement_en_00",
     "cat": "PERSON_NAME",
@@ -1739,11 +1691,6 @@
     "doc": "bank_statement_en_01",
     "cat": "PERSON_NAME",
     "text": "YANG MING-YU"
-   },
-   {
-    "doc": "bank_statement_en_01",
-    "cat": "PERSON_NAME",
-    "text": "LIN YI-SHU"
    },
    {
     "doc": "bank_statement_en_02",
@@ -1791,6 +1738,21 @@
     "text": "CHANG MING-HAN"
    },
    {
+    "doc": "court_judgment_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "何宜蓁"
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "許志豪"
+   },
+   {
+    "doc": "court_judgment_zh_05",
+    "cat": "PERSON_NAME",
+    "text": "陳玉英"
+   },
+   {
     "doc": "referral_letter_en_00",
     "cat": "QUASI_IDENTIFIER",
     "text": "the youngest member of the national para-fencing squad"
@@ -1807,8 +1769,8 @@
    },
    {
     "doc": "referral_letter_en_04",
-    "cat": "QUASI_IDENTIFIER",
-    "text": "the principal of the sole elementary school on Dongyin island"
+    "cat": "PERSON_NAME",
+    "text": "Liu"
    },
    {
     "doc": "referral_letter_en_04",
@@ -1828,9 +1790,9 @@
   ],
   "false_positives": [
    {
-    "doc": "lab_report_en_04",
+    "doc": "lab_report_en_00",
     "cat": "PERSON_NAME",
-    "text": "SpecimenfromiuWei-hanwho is",
+    "text": "SpecimenfromYangShuhsinwho is",
     "sources": [
      "agent"
     ]
@@ -1846,7 +1808,7 @@
    {
     "doc": "prescription_label_zh_00",
     "cat": "PHONE",
-    "text": "：（02）2100-7901",
+    "text": "電話：（02）2100-7901",
     "sources": [
      "agent"
     ]
@@ -1878,8 +1840,8 @@
    },
    {
     "doc": "prescription_label_zh_03",
-    "cat": "PHONE",
-    "text": "02）2071-5266",
+    "cat": "QUASI_IDENTIFIER",
+    "text": "病人林進财為",
     "sources": [
      "agent"
     ]
@@ -1919,8 +1881,24 @@
    },
    {
     "doc": "bank_statement_en_01",
+    "cat": "PERSON_NAME",
+    "text": "TransfertoLINYI-SHU",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "bank_statement_en_01",
     "cat": "PHONE",
-    "text": "(02)2181-0000",
+    "text": "Report lost cards immediately via our24-hourhotline(02)2181-0000.",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "bank_statement_en_04",
+    "cat": "PHONE",
+    "text": "02)2181-0000",
     "sources": [
      "agent"
     ]
@@ -1948,14 +1926,6 @@
     "text": "松代理人",
     "sources": [
      "llm"
-    ]
-   },
-   {
-    "doc": "court_judgment_zh_05",
-    "cat": "PERSON_NAME",
-    "text": "民事庭法官許志豪",
-    "sources": [
-     "agent"
     ]
    },
    {
@@ -2010,22 +1980,6 @@
     ]
    },
    {
-    "doc": "referral_letter_en_02",
-    "cat": "PHONE",
-    "text": "022700-1234",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_02",
-    "cat": "ADDRESS",
-    "text": "No.208,WenhuaRd,Sec.4,DaanDist.,Taipei City",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
     "doc": "referral_letter_en_03",
     "cat": "PERSON_NAME",
     "text": "Ms.LaipresentedonOctober",
@@ -2035,16 +1989,8 @@
    },
    {
     "doc": "referral_letter_en_03",
-    "cat": "ADDRESS",
+    "cat": "PHONE",
     "text": "12F,No.237,Gunfu,1XindianDistwTaiCiy02）700-1234",
-    "sources": [
-     "agent"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_03",
-    "cat": "PERSON_NAME",
-    "text": "spouse,KuoChia-hsin",
     "sources": [
      "agent"
     ]
@@ -2060,10 +2006,9 @@
    {
     "doc": "referral_letter_en_04",
     "cat": "PERSON_NAME",
-    "text": "Mr.Ms.Liu",
+    "text": "Mr.Ms",
     "sources": [
-     "rule",
-     "llm"
+     "rule"
     ]
    },
    {
@@ -2072,14 +2017,6 @@
     "text": "LiuChih-chiaborn",
     "sources": [
      "llm"
-    ]
-   },
-   {
-    "doc": "referral_letter_en_04",
-    "cat": "ADDRESS",
-    "text": "9F.,No.148,Fuxing S.Rd.,Sec.2,ZhongshanDist.,Taipei City",
-    "sources": [
-     "agent"
     ]
    },
    {
@@ -2093,7 +2030,15 @@
    {
     "doc": "referral_letter_en_05",
     "cat": "ADDRESS",
-    "text": "No.310,Guangfu Rd,ShilinDis,Taipei City (02）2700-1234",
+    "text": "No.310,Guangfu Rd,ShilinDis,Taipei City",
+    "sources": [
+     "agent"
+    ]
+   },
+   {
+    "doc": "referral_letter_en_05",
+    "cat": "PHONE",
+    "text": "(02）2700-1234",
     "sources": [
      "agent"
     ]

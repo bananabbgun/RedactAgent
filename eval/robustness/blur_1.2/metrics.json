@@ -3,13 +3,13 @@
   "docs": 30,
   "failed_docs": 0,
   "gt_items": 396,
-  "caught": 237,
-  "recall": 0.5984848484848485,
+  "caught": 236,
+  "recall": 0.5959595959595959,
   "precision": 0.9311740890688259,
   "redaction_boxes": 247,
   "clean_doc_rate": 0.0,
   "recall_by_category": {
-   "PERSON_NAME": 0.3472222222222222,
+   "PERSON_NAME": 0.3402777777777778,
    "GOV_ID": 0.8333333333333334,
    "DATE_OF_BIRTH": 1.0,
    "DATE": 0.9901960784313726,
@@ -47,13 +47,13 @@
   "docs": 30,
   "failed_docs": 0,
   "gt_items": 396,
-  "caught": 351,
-  "recall": 0.8863636363636364,
-  "precision": 0.9476584022038568,
-  "redaction_boxes": 363,
-  "clean_doc_rate": 0.3,
+  "caught": 355,
+  "recall": 0.8964646464646465,
+  "precision": 0.9487870619946092,
+  "redaction_boxes": 371,
+  "clean_doc_rate": 0.3333333333333333,
   "recall_by_category": {
-   "PERSON_NAME": 0.7777777777777778,
+   "PERSON_NAME": 0.7986111111111112,
    "GOV_ID": 1.0,
    "DATE_OF_BIRTH": 1.0,
    "DATE": 0.9901960784313726,
@@ -65,7 +65,7 @@
    "FINANCIAL_ACCOUNT": 1.0,
    "LICENSE_PLATE": null,
    "QUASI_IDENTIFIER": 0.75,
-   "SIGNATURE": 0.5833333333333334,
+   "SIGNATURE": 0.6666666666666666,
    "FACE_PHOTO": null,
    "SEAL_STAMP": 0.9166666666666666
   },
@@ -91,13 +91,13 @@
   "docs": 30,
   "failed_docs": 0,
   "gt_items": 396,
-  "caught": 357,
-  "recall": 0.9015151515151515,
-  "precision": 0.9506493506493506,
-  "redaction_boxes": 385,
-  "clean_doc_rate": 0.4,
+  "caught": 360,
+  "recall": 0.9090909090909091,
+  "precision": 0.9516539440203562,
+  "redaction_boxes": 393,
+  "clean_doc_rate": 0.43333333333333335,
   "recall_by_category": {
-   "PERSON_NAME": 0.7777777777777778,
+   "PERSON_NAME": 0.7986111111111112,
    "GOV_ID": 1.0,
    "DATE_OF_BIRTH": 1.0,
    "DATE": 0.9901960784313726,
@@ -135,13 +135,13 @@
   "docs": 30,
   "failed_docs": 0,
   "gt_items": 396,
-  "caught": 370,
-  "recall": 0.9343434343434344,
-  "precision": 0.9202898550724637,
-  "redaction_boxes": 414,
-  "clean_doc_rate": 0.5666666666666667,
+  "caught": 371,
+  "recall": 0.9368686868686869,
+  "precision": 0.9249394673123487,
+  "redaction_boxes": 413,
+  "clean_doc_rate": 0.6,
   "recall_by_category": {
-   "PERSON_NAME": 0.8680555555555556,
+   "PERSON_NAME": 0.8611111111111112,
    "GOV_ID": 1.0,
    "DATE_OF_BIRTH": 1.0,
    "DATE": 0.9901960784313726,
@@ -152,7 +152,7 @@
    "HEALTH_INSURANCE_NO": null,
    "FINANCIAL_ACCOUNT": 1.0,
    "LICENSE_PLATE": null,
-   "QUASI_IDENTIFIER": 0.75,
+   "QUASI_IDENTIFIER": 0.8333333333333334,
    "SIGNATURE": 1.0,
    "FACE_PHOTO": null,
    "SEAL_STAMP": 1.0
@@ -177,30 +177,30 @@
  },
  "latency_seconds_per_page": {
   "ocr": {
-   "mean": 1.7014457214196834,
-   "p50": 0.8317317470209673,
-   "max": 4.511321575031616
+   "mean": 1.3085635417761903,
+   "p50": 0.8367088134400547,
+   "max": 3.124836358241737
   },
   "rules": {
-   "mean": 0.00093568500985081,
-   "p50": 0.0007125510019250214,
-   "max": 0.0026996840024366975
+   "mean": 0.0009426861225316922,
+   "p50": 0.0007477086037397385,
+   "max": 0.0021032532677054405
   },
   "llm": {
-   "mean": 10.159488411631902,
-   "p50": 6.869351476489101,
-   "max": 43.815782966907136
+   "mean": 10.30489886814418,
+   "p50": 7.7137112049385905,
+   "max": 36.56617628224194
   },
   "vlm": {
-   "mean": 2.3022907019321184,
-   "p50": 2.042241739516612,
-   "max": 4.076003872905858
+   "mean": 2.168017313629389,
+   "p50": 1.9789446990471333,
+   "max": 3.8056016680784523
   },
   "total": {
-   "mean": 18.082451563961026,
-   "p50": 16.24100515799364,
-   "max": 53.71552126191091
+   "mean": 17.51103143626824,
+   "p50": 15.932482063537464,
+   "max": 45.97814940428361
   }
  },
- "llm_completion_tokens_mean": 579.0333333333333
+ "llm_completion_tokens_mean": 591.5333333333333
 }
