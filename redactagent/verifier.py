@@ -13,7 +13,7 @@ from __future__ import annotations
 import re
 from dataclasses import dataclass
 
-from .detectors.llm import auto_accept, clean_name, fuzzy_find, plausible
+from .detectors.llm import clean_name, fuzzy_find, plausible
 from .llm_client import CallStats, ModelClient
 from .schema import TEXT_CATEGORIES, Finding, OcrLine
 
@@ -112,9 +112,9 @@ def verify(page: int, lines: list[OcrLine], findings: list[Finding], client: Mod
                 continue
             if _covered(span, ln.id, findings + added):
                 break  # the attacker quoted something we already redact (or keep on purpose)
-            # auto-accept only confident clues; a quasi-identifier also needs explicit uniqueness wording (auto_accept).
-            # Everything else is shown to the reviewer as an unticked suggestion.
-            accept = (level == "high" or (level == "medium" and cat != "QUASI_IDENTIFIER")) and auto_accept(text, cat)
+            # the attacker's own confidence decides: confident clues are redacted, the rest (and a quasi-identifier the
+            # attacker is not sure of) is shown to the reviewer as an unticked suggestion. No keyword rule.
+            accept = level == "high" or (level == "medium" and cat != "QUASI_IDENTIFIER")
             added.append(Finding(next_id(), page, cat, ln.text[span[0]:span[1]], ln.span_bbox(*span), ["agent"],
                                  RISK_CONF.get(level, 0.6), None, f"re-identification check ({level}): {reason}",
                                  ln.id, span, accepted=accept))

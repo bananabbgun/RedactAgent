@@ -125,7 +125,7 @@ def merge_text_hits(page: int, lines: list[OcrLine], rhits: list[rule_det.RuleHi
                 twin.span, twin.text, twin.bbox = (s, e), ln.text[s:e], ln.span_bbox(s, e)
             continue
         out.append(Finding(next_id(), page, h.category, h.text, ln.span_bbox(h.start, h.end), ["llm"], 0.8, h.role,
-                           h.reason or "contextual PII (LLM)", h.line_id, (h.start, h.end), accepted=not h.suggest))
+                           h.reason or "contextual PII (LLM)", h.line_id, (h.start, h.end)))
     return out
 
 

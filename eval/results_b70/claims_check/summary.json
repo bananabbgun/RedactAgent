@@ -1981,7 +1981,9 @@
      "label": "1952",
      "action": "generalize_year",
      "expected": "1952",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1952",
+     "ok_corrected": true
     },
     {
      "page": "c_c1_combo",
@@ -1989,7 +1991,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c1_combo",
@@ -1997,7 +2001,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c1_combo",
@@ -2005,7 +2011,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c1_ctrl",
@@ -2013,7 +2021,9 @@
      "label": "1952",
      "action": "generalize_year",
      "expected": "1952",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1952",
+     "ok_corrected": true
     },
     {
      "page": "c_c1_ctrl",
@@ -2021,7 +2031,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c1_ctrl",
@@ -2029,7 +2041,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c1_ctrl",
@@ -2037,7 +2051,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c2_combo",
@@ -2045,7 +2061,9 @@
      "label": "1997",
      "action": "generalize_year",
      "expected": "1997",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1997",
+     "ok_corrected": true
     },
     {
      "page": "c_c2_combo",
@@ -2053,7 +2071,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c2_ctrl",
@@ -2061,7 +2081,9 @@
      "label": "1997",
      "action": "generalize_year",
      "expected": "1997",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1997",
+     "ok_corrected": true
     },
     {
      "page": "c_c2_ctrl",
@@ -2069,7 +2091,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c3_combo",
@@ -2077,7 +2101,9 @@
      "label": "2017",
      "action": "generalize_year",
      "expected": "2017",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2017",
+     "ok_corrected": true
     },
     {
      "page": "c_c3_combo",
@@ -2085,7 +2111,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c3_combo",
@@ -2093,7 +2121,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": true
     },
     {
      "page": "c_c3_ctrl",
@@ -2101,7 +2131,9 @@
      "label": "2017",
      "action": "generalize_year",
      "expected": "2017",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2017",
+     "ok_corrected": true
     },
     {
      "page": "c_c3_ctrl",
@@ -2109,7 +2141,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c3_ctrl",
@@ -2117,7 +2151,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_combo",
@@ -2125,7 +2161,9 @@
      "label": "1963",
      "action": "generalize_year",
      "expected": "1963",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1963",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_combo",
@@ -2133,7 +2171,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_combo",
@@ -2141,7 +2181,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_combo",
@@ -2149,7 +2191,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_combo",
@@ -2157,7 +2201,9 @@
      "label": "[PERSON-1]",
      "action": "pseudonymize",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": false
     },
     {
      "page": "c_c4_ctrl",
@@ -2165,7 +2211,9 @@
      "label": "1963",
      "action": "generalize_year",
      "expected": "1963",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1963",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_ctrl",
@@ -2173,7 +2221,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_ctrl",
@@ -2181,7 +2231,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_ctrl",
@@ -2189,7 +2241,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c4_ctrl",
@@ -2197,7 +2251,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "c_c5_combo",
@@ -2205,7 +2261,9 @@
      "label": "1944",
      "action": "generalize_year",
      "expected": "1944",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1944",
+     "ok_corrected": true
     },
     {
      "page": "c_c5_combo",
@@ -2213,7 +2271,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2025",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2025",
+     "ok_corrected": false
     },
     {
      "page": "c_c5_combo",
@@ -2221,7 +2281,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c5_ctrl",
@@ -2229,7 +2291,9 @@
      "label": "1944",
      "action": "generalize_year",
      "expected": "1944",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1944",
+     "ok_corrected": true
     },
     {
      "page": "c_c5_ctrl",
@@ -2237,7 +2301,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2025",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2025",
+     "ok_corrected": false
     },
     {
      "page": "c_c5_ctrl",
@@ -2245,7 +2311,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "c_c6_combo",
@@ -2253,7 +2321,9 @@
      "label": "1999",
      "action": "generalize_year",
      "expected": "1999",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1999",
+     "ok_corrected": true
     },
     {
      "page": "c_c6_combo",
@@ -2261,7 +2331,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "c_c6_ctrl",
@@ -2269,7 +2341,9 @@
      "label": "1999",
      "action": "generalize_year",
      "expected": "1999",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1999",
+     "ok_corrected": true
     },
     {
      "page": "c_c6_ctrl",
@@ -2277,7 +2351,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f1_referral_00",
@@ -2285,7 +2361,9 @@
      "label": "1976",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "1976",
+     "ok_corrected": true
     },
     {
      "page": "f1_referral_00",
@@ -2293,7 +2371,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f1_referral_01",
@@ -2301,7 +2381,9 @@
      "label": "1958",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "1958",
+     "ok_corrected": true
     },
     {
      "page": "f1_referral_01",
@@ -2309,7 +2391,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f1_referral_01",
@@ -2317,7 +2401,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f1_referral_02",
@@ -2325,7 +2411,9 @@
      "label": "1957",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "1957",
+     "ok_corrected": true
     },
     {
      "page": "f1_referral_02",
@@ -2333,7 +2421,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f1_referral_02",
@@ -2341,7 +2431,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f1_referral_03",
@@ -2349,7 +2441,9 @@
      "label": "1966",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "1966",
+     "ok_corrected": true
     },
     {
      "page": "f1_referral_03",
@@ -2357,7 +2451,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "f1_referral_03",
@@ -2365,7 +2461,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f1_referral_03",
@@ -2373,7 +2471,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f1_referral_03",
@@ -2381,7 +2481,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "f2_nhicard_00",
@@ -2389,7 +2491,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "f2_nhicard_00",
@@ -2397,7 +2501,9 @@
      "label": "1956",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "1956",
+     "ok_corrected": true
     },
     {
      "page": "f2_nhicard_01",
@@ -2405,7 +2511,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "f2_nhicard_01",
@@ -2413,7 +2521,9 @@
      "label": "1995",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "1995",
+     "ok_corrected": true
     },
     {
      "page": "f2_nhicard_02",
@@ -2421,7 +2531,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "f2_nhicard_02",
@@ -2429,7 +2541,9 @@
      "label": "1994",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "1994",
+     "ok_corrected": true
     },
     {
      "page": "f2_nhicard_03",
@@ -2437,7 +2551,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "f2_nhicard_03",
@@ -2445,7 +2561,9 @@
      "label": "1992",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "1992",
+     "ok_corrected": true
     },
     {
      "page": "n_n1",
@@ -2453,7 +2571,9 @@
      "label": "1959",
      "action": "generalize_year",
      "expected": "1959",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1959",
+     "ok_corrected": true
     },
     {
      "page": "n_n1",
@@ -2461,7 +2581,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n1",
@@ -2469,7 +2591,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n1",
@@ -2477,7 +2601,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": true
     },
     {
      "page": "n_n1",
@@ -2485,7 +2611,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": true
     },
     {
      "page": "n_n1",
@@ -2493,7 +2621,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n1",
@@ -2501,7 +2631,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n1",
@@ -2509,7 +2641,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": true
     },
     {
      "page": "n_n2",
@@ -2517,7 +2651,9 @@
      "label": "2015",
      "action": "generalize_year",
      "expected": "2015",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2015",
+     "ok_corrected": true
     },
     {
      "page": "n_n2",
@@ -2525,7 +2661,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n2",
@@ -2533,7 +2671,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "[YEAR]",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": true
     },
     {
      "page": "n_n2",
@@ -2541,7 +2681,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n3",
@@ -2549,7 +2691,9 @@
      "label": "1995",
      "action": "generalize_year",
      "expected": "1995",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1995",
+     "ok_corrected": true
     },
     {
      "page": "n_n3",
@@ -2557,7 +2701,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n3",
@@ -2565,7 +2711,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n3",
@@ -2573,7 +2721,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n3",
@@ -2581,7 +2731,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n4",
@@ -2589,7 +2741,9 @@
      "label": "1968",
      "action": "generalize_year",
      "expected": "1968",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1968",
+     "ok_corrected": true
     },
     {
      "page": "n_n4",
@@ -2597,7 +2751,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n4",
@@ -2605,7 +2761,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n5",
@@ -2613,7 +2771,9 @@
      "label": "1947",
      "action": "generalize_year",
      "expected": "1947",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1947",
+     "ok_corrected": true
     },
     {
      "page": "n_n5",
@@ -2621,7 +2781,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n5",
@@ -2629,7 +2791,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n5",
@@ -2637,7 +2801,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "n_n5",
@@ -2645,7 +2811,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n6",
@@ -2653,7 +2821,9 @@
      "label": "1992",
      "action": "generalize_year",
      "expected": "1992",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1992",
+     "ok_corrected": true
     },
     {
      "page": "n_n6",
@@ -2661,7 +2831,9 @@
      "label": "[PERSON-1]",
      "action": "pseudonymize",
      "expected": "[YEAR]",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "[YEAR]",
+     "ok_corrected": false
     },
     {
      "page": "n_n7",
@@ -2669,7 +2841,9 @@
      "label": "1974",
      "action": "generalize_year",
      "expected": "1974",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1974",
+     "ok_corrected": true
     },
     {
      "page": "n_n7",
@@ -2677,7 +2851,9 @@
      "label": "2023",
      "action": "generalize_year",
      "expected": "2023",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2023",
+     "ok_corrected": true
     },
     {
      "page": "n_n7",
@@ -2685,7 +2861,9 @@
      "label": "[YEAR]",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": false
+     "ok": false,
+     "expected_corrected": "2026",
+     "ok_corrected": false
     },
     {
      "page": "n_n7",
@@ -2693,7 +2871,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n8",
@@ -2701,7 +2881,9 @@
      "label": "1985",
      "action": "generalize_year",
      "expected": "1985",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "1985",
+     "ok_corrected": true
     },
     {
      "page": "n_n8",
@@ -2709,7 +2891,9 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     },
     {
      "page": "n_n8",
@@ -2717,9 +2901,16 @@
      "label": "2026",
      "action": "generalize_year",
      "expected": "2026",
-     "ok": true
+     "ok": true,
+     "expected_corrected": "2026",
+     "ok_corrected": true
     }
    ]
+  },
+  "dates_to_year_corrected": {
+   "ok": 76,
+   "n": 93,
+   "pct": 81.7
   },
   "pseudonyms_within_script": {
    "consistent": 22,

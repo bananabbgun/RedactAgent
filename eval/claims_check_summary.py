@@ -21,7 +21,10 @@ sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "eval"))
 from evaluate import ABLATIONS, mask_of  # noqa: E402
 
-from redactagent.detectors.llm import UNIQUE_CUE  # noqa: E402
+# The uniqueness-cue list the system used when the claim check was run (redactagent/detectors/llm.py at 641d547).
+# The system no longer uses it (2026-11-30); the scorer keeps it to split the phrases as pre-registered.
+UNIQUE_CUE = re.compile(r"\b(?:only|sole|last|first|youngest|oldest|unique|captain|coach|chief|principal|head|champion)\b|"
+                        r"唯一|現任|首位|第一位|最年輕|最年長|隊長|總教練|校長|村長|里長|冠軍", re.I)
 
 CORPUS = ROOT / "data" / "claims_check" / "corpus"
 RUNS = ROOT / "eval" / "results_b70" / "claims_check"
@@ -67,6 +70,14 @@ def pct(a, b):
 
 def script(s):
     return "cjk" if re.search(r"[一-鿿]", s) else "latin"
+
+
+def expected_year_corrected(text):
+    """Scoring fix found after the run: dates written into printed year / month / day blanks are stored as digits
+    only ("65 9 5"); on these Taiwanese forms the first number is the ROC year. The pre-registered parser read them as
+    year-less. Reported next to the pre-registered number, never instead of it."""
+    m = re.fullmatch(r"(\d{2,3}) \d{1,2} \d{1,2}", text.strip())
+    return str(int(m.group(1)) + 1911) if m else expected_year(text)
 
 
 def expected_year(text):
@@ -233,7 +244,7 @@ def policy_research(gt, strict, research):
                     vis += 1
         out[f"clinical_visible_{name}"] = {"visible": vis, "n": tot, "pct": pct(vis, tot), "covered": lost}
     # 2-4 on the research run
-    dates_ok = dates_n = 0
+    dates_ok = dates_n = dates_ok2 = 0
     date_rows = []
     role_ok = role_n = 0
     role_rows = []
@@ -252,8 +263,11 @@ def policy_research(gt, strict, research):
             if it["cat"] in ("DATE", "DATE_OF_BIRTH"):
                 want = expected_year(it["text"])
                 ok = best.get("action") == "generalize_year" and best.get("label") == want
-                dates_ok += ok; dates_n += 1
-                date_rows.append({"page": d, "text": it["text"], "label": best.get("label"), "action": best.get("action"), "expected": want, "ok": ok})
+                want2 = expected_year_corrected(it["text"])
+                ok2 = best.get("action") == "generalize_year" and best.get("label") == want2
+                dates_ok += ok; dates_n += 1; dates_ok2 += ok2
+                date_rows.append({"page": d, "text": it["text"], "label": best.get("label"), "action": best.get("action"),
+                                  "expected": want, "ok": ok, "expected_corrected": want2, "ok_corrected": ok2})
             if it["cat"] == "PERSON_NAME":
                 lab = best.get("label") or ""
                 person = it["pid"].split("_")[0] if it.get("pid") else "name:" + it["text"]   # F2 pages carry no pid
@@ -281,6 +295,7 @@ def policy_research(gt, strict, research):
         if lab and len(ps) > 1:
             collisions.append({"page": d, "label": lab, "persons": sorted(ps)})
     out["dates_to_year"] = {"ok": dates_ok, "n": dates_n, "pct": pct(dates_ok, dates_n), "rows": date_rows}
+    out["dates_to_year_corrected"] = {"ok": dates_ok2, "n": dates_n, "pct": pct(dates_ok2, dates_n)}
     out["pseudonyms_within_script"] = {"consistent": within_ok, "n": within_n, "pct": pct(within_ok, within_n)}
     out["pseudonyms_cross_script"] = {"consistent": cross_ok, "n": cross_n, "pct": pct(cross_ok, cross_n)}
     out["pseudonym_collisions"] = collisions
@@ -335,7 +350,7 @@ def main():
           f"missed items ({t['missed_on_flagged_pct']} %), lift {t['lift']}, Spearman {t['spearman_risk_vs_missed']}")
     P = res["policy"]
     print(f"\nPolicy: clinical visible strict {P['clinical_visible_strict']['pct']} %, research {P['clinical_visible_research']['pct']} %; "
-          f"dates→year {P['dates_to_year']['pct']} %; pseudonyms within {P['pseudonyms_within_script']['pct']} % "
+          f"dates→year {P['dates_to_year']['pct']} % (corrected scoring {P['dates_to_year_corrected']['pct']} %); pseudonyms within {P['pseudonyms_within_script']['pct']} % "
           f"cross {P['pseudonyms_cross_script']['pct']} %; collisions {len(P['pseudonym_collisions'])}; role prefix {P['role_prefix']['pct']} %")
 
 

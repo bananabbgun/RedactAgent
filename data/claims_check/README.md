@@ -91,14 +91,22 @@ python eval/claims_check_summary.py
 The run showed that both the language model and the attacker reported some quasi-identifiers that the code then
 discarded, because a quasi-identifier was kept only if it contained a word from a keyword list (`UNIQUE_CUE`, added
 on 2026-11-07 against over-flagging on development data). The attacker's written reasons named such facts ("unique
-combination of event, location and age"), yet no box reached the reviewer. General change, not tied to any phrase of
-this corpus: **the code no longer discards a quasi-identifier for lack of a keyword.** Whether a phrase singles out a
-person is left to the model; the keyword list now only decides between automatic redaction (explicit uniqueness
-wording) and an unticked suggestion that the reviewer decides on (`auto_accept` in `redactagent/detectors/llm.py`).
+combination of event, location and age"), yet no box reached the reviewer. A keyword list cannot cover the ways
+people describe someone, so the change removes it rather than extending it. General change, not tied to any phrase of
+this corpus:
+
+- **No keyword or length rule on quasi-identifiers.** Whether a phrase singles out a person is the language model's
+  judgement; what it reports is redacted like any other entity.
+- **The attacker's own confidence decides** between automatic redaction (high) and an unticked suggestion for the
+  reviewer (medium or low), as before for every other category.
+
+(A first version that kept the keyword list for "redact automatically or suggest" was committed as 27505c4 and its
+re-run was stopped part-way; its partial results are not used.)
 
 Checks after the change, all reported next to the original numbers:
 
-1. v1, v2 and v3 re-run with the changed code (regression check; automatic redaction should not change).
+1. v1, v2 and v3 re-run with the changed code (regression check; precision may drop because more phrases are
+   redacted).
 2. This corpus re-run (strict and research). **This is not an unseen test**: the pages were looked at before the
    change. It shows what the change does on these pages, not that the problem is solved in general.
 
