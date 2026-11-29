@@ -292,7 +292,11 @@ def policy_research(gt, strict, research):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--corpus-only", action="store_true")
+    ap.add_argument("--runs", help="results directory with strict/ and research/ (default eval/results_b70/claims_check)")
     args = ap.parse_args()
+    global RUNS
+    if args.runs:
+        RUNS = Path(args.runs).resolve()
     gt = load_gt()
     res = {"corpus": {"pages": len(gt), "items": sum(len(g["items"]) for g in gt.values()),
                       "prose_items": sum(i.get("ctx") == "prose" for g in gt.values() for i in g["items"]),
