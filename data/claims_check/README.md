@@ -85,3 +85,22 @@ python eval/claims_check_summary.py
   makes one consequence of that visible instead of hiding it.
 - The narrative pages use a plain letterhead layout of our own; only F1 and F2 use real form layouts.
 - The people are synthetic; this is not a test on real patient records.
+
+## Change made after the run (2026-11-30)
+
+The run showed that both the language model and the attacker reported some quasi-identifiers that the code then
+discarded, because a quasi-identifier was kept only if it contained a word from a keyword list (`UNIQUE_CUE`, added
+on 2026-11-07 against over-flagging on development data). The attacker's written reasons named such facts ("unique
+combination of event, location and age"), yet no box reached the reviewer. General change, not tied to any phrase of
+this corpus: **the code no longer discards a quasi-identifier for lack of a keyword.** Whether a phrase singles out a
+person is left to the model; the keyword list now only decides between automatic redaction (explicit uniqueness
+wording) and an unticked suggestion that the reviewer decides on (`auto_accept` in `redactagent/detectors/llm.py`).
+
+Checks after the change, all reported next to the original numbers:
+
+1. v1, v2 and v3 re-run with the changed code (regression check; automatic redaction should not change).
+2. This corpus re-run (strict and research). **This is not an unseen test**: the pages were looked at before the
+   change. It shows what the change does on these pages, not that the problem is solved in general.
+
+The review-triage result (24 of 28 pages flagged) is not changed: the only quick change would be to refit its
+threshold on these pages, which would be fitting to the test.

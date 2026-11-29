@@ -91,6 +91,7 @@ class LlmHit:
     category: str
     role: str | None
     reason: str
+    suggest: bool = False  # True: shown to the reviewer as an unticked suggestion, not redacted automatically
 
 
 LABEL_PREFIX = re.compile(r"^\s*([^:：\d]{1,24})[:：]\s*(.+)$")
@@ -169,10 +170,11 @@ def plausible(text: str, cat: str) -> bool:
     if cat == "ADDRESS":
         return bool(ADDRESS_LIKE.search(t)) and len(t) >= 6
     if cat == "QUASI_IDENTIFIER":
-        # a quasi-identifier singles out ONE person: require a uniqueness cue ("only", "唯一", "現任", "captain"...)
+        # whether a phrase singles out one person is the model's call; code only checks it is a phrase, not a word.
+        # Without explicit uniqueness wording it is not auto-redacted but shown as a suggestion (see auto_accept).
         words = len(t.split())
         cjk = sum(1 for c in t if "\u4e00" <= c <= "\u9fff")
-        return (words >= 4 or cjk >= 6) and len(t) <= 80 and bool(UNIQUE_CUE.search(t))
+        return (words >= 4 or cjk >= 6) and len(t) <= 80
     if cat == "FINANCIAL_ACCOUNT":
         return "$" not in t and sum(c.isdigit() for c in t) >= 6
     if cat == "PERSON_NAME":
@@ -185,6 +187,13 @@ def plausible(text: str, cat: str) -> bool:
     if cat == "LICENSE_PLATE":
         return digits >= 2
     return True
+
+
+def auto_accept(text: str, cat: str) -> bool:
+    """Redact automatically, or leave the decision to the reviewer? A quasi-identifier is auto-redacted only when it
+    states its uniqueness explicitly ("only", "唯一", "現任" ...); any other quasi-identifier the model reports is kept
+    as an unticked suggestion. Nothing the model reports is discarded for lack of a keyword."""
+    return cat != "QUASI_IDENTIFIER" or bool(UNIQUE_CUE.search(text))
 
 
 def detect(lines: list[OcrLine], client: ModelClient, known: dict[str, list[tuple[int, int, str]]] | None = None
@@ -225,8 +234,11 @@ def detect(lines: list[OcrLine], client: ModelClient, known: dict[str, list[tupl
             used.add(key)
             role = ROLE_ALIASES.get(ent.get("role") or "", ent.get("role"))
             role = role if role in ROLES else None
-            hits.append(LlmHit(ln.id, span[0], span[1], ln.text[span[0]:span[1]], cat,
-                               role, _reason(cat, role)))
+            found = ln.text[span[0]:span[1]]
+            suggest = not auto_accept(found, cat)
+            hits.append(LlmHit(ln.id, span[0], span[1], found, cat, role,
+                               "quasi-identifier without explicit uniqueness wording: suggested, the reviewer decides"
+                               if suggest else _reason(cat, role), suggest))
             break
     hits += propagate(hits, lines, used)
     return hits, out.get("doc_type", ""), stats

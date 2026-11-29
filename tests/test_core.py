@@ -11,7 +11,7 @@ from redactagent import policy as policy_mod
 from redactagent import verifier
 from redactagent.audit import AuditLog
 from redactagent.detectors import rules
-from redactagent.detectors.llm import clean_name, fuzzy_find, parse_output, plausible, strip_label
+from redactagent.detectors.llm import auto_accept, clean_name, fuzzy_find, parse_output, plausible, strip_label
 from redactagent.llm_client import CallStats
 from redactagent.schema import Finding, OcrLine
 
@@ -75,10 +75,22 @@ def test_parse_and_clean():
     ("Riverside Memorial Hospital", "ADDRESS", False), ("No.122,Heping E.Rd.", "ADDRESS", True),
     ("Taipower", "PERSON_NAME", False), ("City Supermarket", "PERSON_NAME", False), ("Yang Shu-hsin", "PERSON_NAME", True),
     ("the only licensed ferry captain on Green Island", "QUASI_IDENTIFIER", True),
-    ("worked as a software engineer for three years", "QUASI_IDENTIFIER", False),
+    ("worked as a software engineer for three years", "QUASI_IDENTIFIER", True),   # kept, but only suggested
+    ("56-year-old", "QUASI_IDENTIFIER", False),
 ])
 def test_plausibility(text, cat, ok):
     assert plausible(text, cat) is ok
+
+
+@pytest.mark.parametrize("text,cat,auto", [
+    ("the only licensed ferry captain on Green Island", "QUASI_IDENTIFIER", True),
+    ("是全村唯一的接骨師", "QUASI_IDENTIFIER", True),
+    ("worked as a software engineer for three years", "QUASI_IDENTIFIER", False),
+    ("a retired lighthouse keeper on a small island", "QUASI_IDENTIFIER", False),
+    ("Hsu Chih-wei", "PERSON_NAME", True),
+])
+def test_quasi_identifiers_without_uniqueness_wording_are_suggested_not_dropped(text, cat, auto):
+    assert auto_accept(text, cat) is auto
 
 
 def test_fuzzy_find_tolerates_ocr_spacing():
@@ -142,6 +154,21 @@ def test_verifier_adds_residual_clue_and_score():
     v = verifier.verify(0, [l1, l2], [f], FakeAttacker(), lambda: f"a{next(ids)}")
     assert v.risk == 85
     assert [(a.category, a.accepted) for a in v.added] == [("QUASI_IDENTIFIER", True)]
+
+
+class FakeAttackerNoCue(FakeAttacker):
+    def chat_text(self, system, user, max_tokens=900):
+        return ("P1L2 | retired lighthouse keeper on Dongji Island | QUASI_IDENTIFIER | high | rare job + small island\n"
+                "RISK | 80 | rare job on a small island"), CallStats(0.1)
+
+
+def test_verifier_suggests_quasi_identifier_without_uniqueness_wording():
+    l1, l2 = line("Patient Name:Hsu Chih-wei", "P1L1"), line("He is a retired lighthouse keeper on Dongji Island.", "P1L2")
+    f = Finding("f1", 0, "PERSON_NAME", "Hsu Chih-wei", [0, 0, 1, 1], ["rule"], line_id="P1L1", span=(13, 25),
+                label="[PERSON-1]", action="pseudonymize")
+    ids = iter(range(10))
+    v = verifier.verify(0, [l1, l2], [f], FakeAttackerNoCue(), lambda: f"a{next(ids)}")
+    assert [(a.category, a.accepted) for a in v.added] == [("QUASI_IDENTIFIER", False)]
 
 
 def test_reasoning_runaway_is_retried_with_sampling(monkeypatch):
