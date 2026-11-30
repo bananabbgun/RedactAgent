@@ -8,7 +8,7 @@ Theme **Workplace AI** · Global Online Track · Yu-Tsen Tsai (蔡侑岑), CSIE,
 
 | | |
 |---|---|
-| Final demo video (≤ 10 min) | _to be added_ |
+| Final video (≤ 10 min) | https://youtu.be/DL2JfLQttfw |
 | Stage I demo (3 min) | https://youtu.be/LxvyFA2Zhrc |
 | Engineering log (Stage II) | [`docs/STAGE2_LOG.md`](docs/STAGE2_LOG.md) |
 | Model information | [`docs/MODELS.md`](docs/MODELS.md) |
