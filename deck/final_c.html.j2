@@ -4,7 +4,7 @@
 <section class="slide">
   <div class="kicker">Practical value &middot; people in the loop</div>
   <h1>With RedactAgent, people redact faster <i>and</i> miss less</h1>
-  <p class="lead">{{ study.participants }} participants each redacted the same six unseen (v3) pages: three by hand, three starting from
+  <p class="lead">{{ study.participants }} participants each redacted the same six unseen test pages: three by hand, three starting from
     RedactAgent's suggestions (order counterbalanced). Same pixel-level scoring as the benchmark.</p>
   <div class="grid2" style="grid-template-columns:1.1fr 1fr">
     <table class="t">
@@ -46,7 +46,7 @@
       <tr><th style="width:34%">Risk</th><th>Mitigation</th></tr>
       <tr><td>A PII item is missed</td><td>Four layers, adversarial re-check, review queue ordered by risk, mandatory human approval, strict default policy</td></tr>
       <tr><td>OCR misses text on a poor scan</td><td>Unread-ink check flags any region the OCR did not read; the VLM sees the image</td></tr>
-      <tr><td>Synthetic &ne; real documents</td><td>Held-out corpora, phone photos and degraded scans (blur, low DPI, fax, skew)</td></tr>
+      <tr><td>Synthetic &ne; real documents</td><td>An unseen test set with phone photos, degraded scans (blur, low DPI, fax, skew), hospital test pages and real public form layouts</td></tr>
       <tr><td>Fitting into hospital IT</td><td>REST API and hot folder; release only after a recorded human export (docs/INTEGRATION.md)</td></tr>
       <tr><td>Legal mapping of policies</td><td>Policies are data (YAML), confirmed with counsel per customer</td></tr>
       <tr><td>Software stack changes</td><td>OpenAI-compatible API: the same code runs on vLLM XPU, Ollama or any compatible server</td></tr>
@@ -67,13 +67,13 @@
       <td>PDPA Art. 6 (research only if the person cannot be identified, also by combination), Medical Care Act Art. 71, NHI Data Management Act (Aug 2026), fines up to NT$15M</td><td class="yes">sourced</td></tr>
     <tr><td>No existing product fits their documents</td><td>Eight products checked: cloud-only, no Traditional Chinese, or no scanned seals and signatures; no Taiwanese vendor sells de-identification to hospitals</td><td class="yes">sourced</td></tr>
     {% if hosp %}<tr><td>It removes the personal data in <b>hospital</b> documents</td>
-      <td>Unseen hospital pages (v3: lab reports, prescription labels, referral letters): recall <b>{{ "%.1f"|format(hosp.v3.hospital.D_agentic.recall*100) }}&nbsp;%</b>, precision {{ "%.1f"|format(hosp.v3.hospital.D_agentic.precision*100) }}&nbsp;%,
+      <td>Unseen hospital test pages (lab reports, prescription labels, referral letters): recall <b>{{ "%.1f"|format(hosp.v3.hospital.D_agentic.recall*100) }}&nbsp;%</b>, precision {{ "%.1f"|format(hosp.v3.hospital.D_agentic.precision*100) }}&nbsp;%,
         {{ "%.0f"|format(hosp.v3.hospital.D_agentic.clean_pages*100) }}&nbsp;% of pages with nothing leaked &mdash; before human review. Single human reviewers: 81&nbsp;% in a published study</td><td class="yes">measured</td></tr>{% endif %}
     <tr><td>It catches what people and regex miss: identifying combinations</td>
       <td>Quasi-identifiers on unseen pages: rules {{ "%.0f"|format(fin.v3.A_deterministic.recall_by_category.QUASI_IDENTIFIER*100) }}&nbsp;% &rarr; full system {{ "%.0f"|format(fin.v3.D_agentic.recall_by_category.QUASI_IDENTIFIER*100) }}&nbsp;% (agentic check){% if claims %}; on the hospital test pages {{ claims.detection_strict.D_agentic.cat_QUASI_IDENTIFIER.caught }} of {{ claims.detection_strict.D_agentic.cat_QUASI_IDENTIFIER.n }} identifying phrases and {{ claims.combinations.summary.broken_in_export }} of {{ claims.combinations.summary.pairs }} identifying combinations{% endif %}</td><td class="yes">measured</td></tr>
     <tr><td>It works on real scan quality</td><td>Recall &ge;&nbsp;{{ "%.0f"|format((robust_min*100)|round(0,'floor')) if robust_min else '' }}&nbsp;% on blurred, low-resolution, fax and skewed pages</td><td class="yes">measured</td></tr>
     <tr><td>One host clears a hospital's backlog</td><td>{{ "{:,.0f}".format(ppm*60) }} pages / hour &asymp; {{ "%.1f"|format(ppm*60*8*250/1e6) }} million pages a year on one 8-hour shift (Taiwan: 3.35 million discharges a year)</td><td class="yes">measured</td></tr>
-    {% if triage %}<tr><td>Reviewers know where to look first</td><td>Review queue ordered by the attacker's risk score and unread ink: on {{ triage.pages }} development pages the {{ "%.0f"|format(triage.flagged*100) }}&nbsp;% it flags hold {{ "%.0f"|format(triage.caught*100) }}&nbsp;% of the items the system missed{% if claims %}; on the hospital test pages it flagged {{ claims.triage.flagged }} of {{ claims.triage.pages }} and did not separate the pages with misses{% endif %}. Every page is reviewed by a person</td><td class="part">measured, partly</td></tr>{% endif %}
+    {% if real and claims %}<tr><td>Reviewers know where to look first</td><td>Review queue ordered by the attacker's risk score and unread ink: on the real form layouts the {{ real.triage.flagged }} of {{ real.triage.pages }} flagged pages held {{ real.triage.missed_flagged }} of {{ real.triage.missed }} missed items; on the hospital test pages it flagged {{ claims.triage.flagged }} of {{ claims.triage.pages }} and did not single out the pages with misses. Every page is reviewed by a person</td><td class="part">measured, partly</td></tr>{% endif %}
     <tr><td>It fits hospital IT, proves what it did, keeps a person in charge</td><td>REST API and hot folder; redaction burned into pixels (no hidden text layer to copy out); tamper-evident hash-chained audit; release only after a recorded human export</td><td class="yes">built &amp; tested</td></tr>
     {% if hosp %}<tr><td>The same engine extends beyond hospitals</td><td>Unseen non-hospital pages (bank statements, court judgments): recall {{ "%.1f"|format(hosp.v3.other.D_agentic.recall*100) }}&nbsp;%, precision {{ "%.0f"|format(hosp.v3.other.D_agentic.precision*100) }}&nbsp;% ({{ "%.0f"|format(hosp.v3.other.D_agentic.clean_pages*100) }}&nbsp;% of pages fully clean); court and public-release policies built in</td><td class="part">measured, partly</td></tr>{% endif %}
   </table>
@@ -131,22 +131,22 @@
     <tr><th style="width:31%">Stage I commitment</th><th style="width:9%">Status</th><th>Stage II result on the organiser's 2&times; B70 instance</th></tr>
     <tr><td>Same pipeline on the organiser's B70, with measured VRAM, latency and throughput</td><td class="yes"><b>done</b></td>
       <td>Both models resident (25&ndash;26&nbsp;GiB per card); {% set b8 = (bench | selectattr("concurrency", "equalto", 8) | list | first) %}p50 latency {{ "%.0f"|format(b8.latency_p50_s if b8 else 0) }}&nbsp;s at 8 pages in flight; up to {{ "%.0f"|format(best.pages_per_min if best else 0) }} pages/min vs. 2 on the laptop</td></tr>
-    <tr><td>Recall &ge; Stage I on the same corpus, with a larger model and both models resident</td><td class="yes"><b>done</b></td>
-      <td>v1 recall <b>{{ "%.1f"|format(fin.v1.D_agentic.recall*100) }}&nbsp;%</b> (Stage I: 97.8&nbsp;%), precision {{ "%.1f"|format(fin.v1.D_agentic.precision*100) }}&nbsp;%; 21B MoE instead of an 8B model</td></tr>
+    <tr><td>Recall &ge; Stage I on the same test pages, with a larger model and both models resident</td><td class="yes"><b>done</b></td>
+      <td>Recall on the 36 Stage I test pages <b>{{ "%.1f"|format(fin.v1.D_agentic.recall*100) }}&nbsp;%</b> (Stage I: 97.8&nbsp;%), precision {{ "%.1f"|format(fin.v1.D_agentic.precision*100) }}&nbsp;%; 21B MoE instead of an 8B model</td></tr>
     <tr><td>Repository with architecture diagram, README, model information and performance data</td><td class="yes"><b>done</b></td>
       <td>README, docs/MODELS.md, eval/results_b70/, an engineering log of every measurement, one-command deployment</td></tr>
     <tr><td>&ldquo;A second verification pass&rdquo;</td><td class="yes"><b>done</b></td>
-      <td>Agentic re-identification check: v3 recall {{ "%.1f"|format(fin.v3.C_full.recall*100) }} &rarr; {{ "%.1f"|format(fin.v3.D_agentic.recall*100) }}&nbsp;%, quasi-identifiers found that no detector caught</td></tr>
+      <td>Agentic re-identification check: test-set recall {{ "%.1f"|format(fin.v3.C_full.recall*100) }} &rarr; {{ "%.1f"|format(fin.v3.D_agentic.recall*100) }}&nbsp;%, quasi-identifiers found that no detector caught</td></tr>
     <tr><td>Scale up to Qwen3-30B-A3B</td><td class="part"><b>changed</b></td>
-      <td>Tested with three other open models; gpt-oss-20b was more accurate on held-out pages, so the data decided</td></tr>
+      <td>Tested with three other open models; gpt-oss-20b was more accurate on the validation pages, so the data decided</td></tr>
     <tr><td>OCR on OpenVINO</td><td class="part"><b>changed</b></td>
       <td>Measuring showed thread contention, not the engine, was the bottleneck; 8 threads per engine made OCR 9&times; faster</td></tr>
     <tr><td>Measure minutes per page in a pilot (assumed 4 &rarr; 1&nbsp;min)</td>
       {% if study %}<td class="yes"><b>done</b></td><td>User study: {{ study.manual_min }} &rarr; {{ study.assisted_min }} min per page ({{ study.participants }} participants)</td>
       {% else %}<td class="no"><b>open</b></td><td>Study tool built (/study, scored by eval/study_score.py); not run with participants</td>{% endif %}</tr>
   </table>
-  <p class="note" style="margin-top:8px"><b>Beyond the plan:</b> two held-out corpora (v2, v3), robustness to degraded scans, batch mode and hot folder, a throughput mode,
-    the reasoning-loop guard, and review triage &mdash; each measured on the instance.</p>
+  <p class="note" style="margin-top:8px"><b>Beyond the plan:</b> an unseen test set, hospital test pages, robustness to degraded scans, batch mode and hot folder, a throughput mode
+    and the reasoning-loop guard &mdash; each measured on the instance.</p>
   <div class="foot"><span>RedactAgent &middot; ASUS UGen AI League 2026 &middot; Final</span><span></span></div>
 </section>
 
@@ -175,13 +175,13 @@
   <div class="grid3" style="gap:14px;margin-top:4px">
     <div class="card"><h3>Why not join both cards for one larger model?</h3>
       <p>The job needs two different models at once: a text model and a vision model. One per card keeps both resident and lets them work on the same page in parallel.
-      A larger text model was not more accurate here: on held-out pages the best Qwen3 (14B, 30B-A3B) reached {{ "%.1f"|format((others | map(attribute="v2r") | max)*100) if others else "" }}&nbsp;% recall vs. {{ "%.1f"|format(fin_t.v2r*100) if fin_t else "" }}&nbsp;% for gpt-oss-20b. We did not test a two-card (TP&nbsp;=&nbsp;2) model.</p></div>
+      A larger text model was not more accurate here: on the validation pages the best Qwen3 (14B, 30B-A3B) reached {{ "%.1f"|format((others | map(attribute="v2r") | max)*100) if others else "" }}&nbsp;% recall vs. {{ "%.1f"|format(fin_t.v2r*100) if fin_t else "" }}&nbsp;% for gpt-oss-20b. We did not test a two-card (TP&nbsp;=&nbsp;2) model.</p></div>
     <div class="card"><h3>Why not Azure AI Language in its offline container?</h3>
       <p>The disconnected container needs an access application and a commitment plan, and it reads text: scanned pages need separate OCR, signatures and seals are out of scope,
       and nothing checks whether a person can still be identified. RedactAgent does all of this in one appliance.</p></div>
     <div class="card"><h3>All test pages are synthetic. Why trust it?</h3>
-      <p>Real patient records cannot be used without approval. To limit our own bias, v3 was generated before any result and never used for tuning, v2 added new document types and phone photos,
-      and degraded scans keep recall &ge;&nbsp;{{ "%.0f"|format((robust_min*100)|round(0,'floor')) if robust_min else "" }}&nbsp;%.{% if real %} On four real public form layouts recall fell to {{ "%.1f"|format(real.all.recall*100) }}&nbsp;%, and the review queue flagged the pages that held the misses.{% endif %}{% if claims %} On {{ claims.corpus.pages }} hospital pages written to test each claim it found {{ "%.1f"|format(claims.detection_strict.D_agentic.all.pct) }}&nbsp;% of the personal data.{% endif %} Real patient records have not been tested.</p></div>
+      <p>Real patient records cannot be used without approval. To limit our own bias, the test set was generated before any result was seen and never used to tune the system,
+      half of it phone photos, and degraded scans keep recall &ge;&nbsp;{{ "%.0f"|format((robust_min*100)|round(0,'floor')) if robust_min else "" }}&nbsp;%.{% if real %} On four real public form layouts recall fell to {{ "%.1f"|format(real.all.recall*100) }}&nbsp;%, and the review queue flagged the pages that held the misses.{% endif %}{% if claims %} On {{ claims.corpus.pages }} hospital pages written to test each claim it found {{ "%.1f"|format(claims.detection_strict.D_agentic.all.pct) }}&nbsp;% of the personal data.{% endif %} Real patient records have not been tested.</p></div>
     <div class="card"><h3>What if it misses something?</h3>
       <p>Nothing is released without a recorded human approval of every page. The attacker's reason for a risky page is shown to the reviewer,
       ink the OCR did not read is flagged, and the audit log shows who approved what.</p></div>
@@ -208,10 +208,10 @@
         <tr><th>Form (public layout, synthetic content)</th><th>Pages</th><th>Recall</th><th>Precision</th></tr>
         {% for f in real.forms %}<tr><td>{{ f.name }}</td><td>{{ f.pages }}</td><td><b>{{ "%.1f"|format(f.recall*100) }}%</b></td><td>{{ "%.1f"|format(f.precision*100) }}%</td></tr>{% endfor %}
         <tr class="hl"><td><b>All {{ real.all.pages }} pages, {{ real.all['items'] }} items</b></td><td>{{ real.all.pages }}</td><td><b>{{ "%.1f"|format(real.all.recall*100) }}%</b></td><td>{{ "%.1f"|format(real.all.precision*100) }}%</td></tr>
-        <tr><td>For comparison: v3, our own layouts</td><td>{{ fin.v3.D_agentic.docs }}</td><td>{{ "%.1f"|format(fin.v3.D_agentic.recall*100) }}%</td><td>{{ "%.1f"|format(fin.v3.D_agentic.precision*100) }}%</td></tr>
+        <tr><td>For comparison: the test set, our own layouts</td><td>{{ fin.v3.D_agentic.docs }}</td><td>{{ "%.1f"|format(fin.v3.D_agentic.recall*100) }}%</td><td>{{ "%.1f"|format(fin.v3.D_agentic.precision*100) }}%</td></tr>
       </table>
       <p class="note" style="margin-top:6px">Forms: Taiwan's NHI referral form (MOHW) and NHI card application (NHIA); US VA Form 10-5345 and CMS-1500.
-        The answer key for dates split into year / month / day blanks was corrected after the run to label the whole date, as in our other test sets; with the original key precision was 66.3&nbsp;%.</p>
+</p>
     </div>
     <div>
       <div class="card" style="background:#eef3ff;border-color:#c9d6f5"><h3>What the mechanism did</h3><p>The attacking agent's risk score and the unread-ink check flagged

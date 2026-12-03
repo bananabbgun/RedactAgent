@@ -121,9 +121,9 @@
     </div>
     <div>
       <table class="t">
-        <tr><th>Unseen test pages (v3, slide 9)</th><th>Recall</th><th>Precision</th><th>Clean pages</th></tr>
-        <tr><td>Detectors only (C)</td><td>{{ "%.1f"|format(fin.v3.C_full.recall*100) }}%</td><td>{{ "%.1f"|format(fin.v3.C_full.precision*100) }}%</td><td>{{ "%.0f"|format(fin.v3.C_full.clean_doc_rate*100) }}%</td></tr>
-        <tr class="hl"><td><b>+ agentic check (D)</b></td><td><b>{{ "%.1f"|format(fin.v3.D_agentic.recall*100) }}%</b></td><td><b>{{ "%.1f"|format(fin.v3.D_agentic.precision*100) }}%</b></td><td><b>{{ "%.0f"|format(fin.v3.D_agentic.clean_doc_rate*100) }}%</b></td></tr>
+        <tr><th>Unseen test pages (slide 9)</th><th>Recall</th><th>Precision</th><th>Clean pages</th></tr>
+        <tr><td>Detectors only</td><td>{{ "%.1f"|format(fin.v3.C_full.recall*100) }}%</td><td>{{ "%.1f"|format(fin.v3.C_full.precision*100) }}%</td><td>{{ "%.0f"|format(fin.v3.C_full.clean_doc_rate*100) }}%</td></tr>
+        <tr class="hl"><td><b>+ agentic check</b></td><td><b>{{ "%.1f"|format(fin.v3.D_agentic.recall*100) }}%</b></td><td><b>{{ "%.1f"|format(fin.v3.D_agentic.precision*100) }}%</b></td><td><b>{{ "%.0f"|format(fin.v3.D_agentic.clean_doc_rate*100) }}%</b></td></tr>
       </table>
       <div class="card" style="margin-top:14px">
         <h3>What it catches</h3>

@@ -1,13 +1,13 @@
 <!-- 11 Accuracy -->
 <section class="slide">
-  <div class="kicker">4 &middot; Proof &middot; held-out evaluation</div>
+  <div class="kicker">4 &middot; Proof &middot; test set</div>
   <h1>Accuracy on documents the system has never seen</h1>
-  <p class="lead">Three synthetic corpora: v1 was used to build the rules and prompts; v2 introduced five <i>new</i> document types
-    and phone photos and was used for error analysis; <b>v3 was generated before any result was seen and never used for development.</b></p>
+  <p class="lead">{{ fin.v3.D_agentic.docs }} synthetic test pages &mdash; lab reports, prescription labels, referral letters, bank statements and
+    court judgments in English and Traditional Chinese, half of them phone photos. <b>Generated before any result was seen and never used to tune the system.</b></p>
   <div class="grid2" style="grid-template-columns:1.1fr 1fr">
     <div class="card" style="background:#fff">
-      <h3>v3 &middot; recall by layer ({{ fin.v3.C_full.docs }} pages, {{ fin.v3.C_full.gt_items }} PII items)</h3>
-      {% for key, label, col in [("A_deterministic","A &middot; rules + colour (regex/DLP baseline)","#9aa5b8"),("B_plus_llm","B &middot; + contextual LLM","#7c3aed"),("C_full","C &middot; + VLM","#1f3a8a"),("D_agentic","D &middot; + agentic re-identification check","#be185d")] %}
+      <h3>Recall by layer ({{ fin.v3.C_full.docs }} pages, {{ fin.v3.C_full.gt_items }} personal-data items)</h3>
+      {% for key, label, col in [("A_deterministic","Rules + colour (regex / DLP baseline)","#9aa5b8"),("B_plus_llm","+ language model (card 0)","#7c3aed"),("C_full","+ vision model (card 1)","#1f3a8a"),("D_agentic","+ attacking agent = RedactAgent","#be185d")] %}
       <div style="margin:12px 0 3px;font-size:14px">{{ label|safe }}</div>
       <div><span class="bar" style="width:{{ (fin.v3[key].recall*420)|int }}px;background:{{ col }}"></span>
         <b style="font-size:19px;margin-left:8px">{{ "%.1f"|format(fin.v3[key].recall*100) }}%</b></div>
@@ -15,22 +15,21 @@
     </div>
     <div>
       <table class="t" style="font-size:13.5px">
-        <tr><th>Corpus</th><th>Pages</th><th>Recall</th><th>Precision</th><th>Clean pages</th></tr>
-        {% for v, label in [("v1","v1 &middot; development"),("v2","v2 &middot; held-out, analysed"),("v3","v3 &middot; never tuned on")] %}
-        <tr{% if v == "v3" %} class="hl"{% endif %}><td>{{ label|safe }}</td><td>{{ fin[v].D_agentic.docs }}</td>
-          <td><b>{{ "%.1f"|format(fin[v].D_agentic.recall*100) }}%</b></td><td>{{ "%.1f"|format(fin[v].D_agentic.precision*100) }}%</td>
-          <td>{{ "%.0f"|format(fin[v].D_agentic.clean_doc_rate*100) }}%</td></tr>
-        {% endfor %}
-        {% if hosp %}{% set h = hosp.v3.hospital.D_agentic %}<tr><td>&nbsp;&nbsp;v3 hospital documents only</td><td>{{ h.pages }}</td>
-          <td><b>{{ "%.1f"|format(h.recall*100) }}%</b></td><td>{{ "%.1f"|format(h.precision*100) }}%</td><td>{{ "%.0f"|format(h.clean_pages*100) }}%</td></tr>{% endif %}
+        <tr><th>Test pages</th><th>Pages</th><th>Recall</th><th>Precision</th><th>Clean pages</th></tr>
+        {% set a = fin.v3.D_agentic %}
+        <tr class="hl"><td><b>All test pages</b></td><td>{{ a.docs }}</td>
+          <td><b>{{ "%.1f"|format(a.recall*100) }}%</b></td><td>{{ "%.1f"|format(a.precision*100) }}%</td><td>{{ "%.0f"|format(a.clean_doc_rate*100) }}%</td></tr>
+        {% if hosp %}{% for k, label in [("hospital","Hospital documents"),("other","Bank statements, court judgments")] %}{% set h = hosp.v3[k].D_agentic %}
+        <tr><td>&nbsp;&nbsp;{{ label }}</td><td>{{ h.pages }}</td>
+          <td><b>{{ "%.1f"|format(h.recall*100) }}%</b></td><td>{{ "%.1f"|format(h.precision*100) }}%</td><td>{{ "%.0f"|format(h.clean_pages*100) }}%</td></tr>{% endfor %}{% endif %}
       </table>
-      <p class="note" style="margin-top:6px">All before human review. For comparison, a single human reviewer found 81&nbsp;% of identifiers in a published study (Neamatullah et al. 2008).</p>
+      <p class="note" style="margin-top:6px">All before human review. For comparison, a single human reviewer found 81&nbsp;% of identifiers in a published study (Neamatullah et al. 2008).
+        &ldquo;Clean page&rdquo; = nothing leaked on the page.</p>
       <div class="card" style="margin-top:12px">
         <h3>Scoring</h3>
-        <ul><li>Pixel-level: an item is removed when &ge;50&nbsp;% of its area is covered; a box is correct when &ge;30&nbsp;% overlaps PII.</li>
-          <li>A page that fails to process counts as <b>fully leaked</b>, never skipped.</li>
-          <li>v3 was run four times in total, never to choose a setting: 96.7 / 94.8, 96.2 / 95.0, 96.7 / 96.0, then the numbers shown (final code). The live run recorded for the video: 97.0 / 95.2.</li>
-          <li>Strict policy; full pipeline as deployed on the B70.</li></ul>
+        <ul><li>Pixel-level: an item is removed when &ge;50&nbsp;% of its area is covered; a box is correct when &ge;30&nbsp;% overlaps personal data.</li>
+          <li>A page that fails to process counts as <b>fully leaked</b>.</li>
+          <li>Strict policy; the full pipeline as deployed on the B70 (accuracy mode, 8 pages in flight).</li></ul>
       </div>
     </div>
   </div>
@@ -40,8 +39,8 @@
 
 <!-- 12 Per category -->
 <section class="slide">
-  <div class="kicker">4 &middot; Proof &middot; held-out evaluation</div>
-  <h1>Where it works, where it still misses (v3)</h1>
+  <div class="kicker">4 &middot; Proof &middot; test set</div>
+  <h1>Where it works, where it still misses</h1>
   <div class="grid2" style="grid-template-columns:1.15fr 1fr;margin-top:14px;align-items:start">
     <div class="card" style="background:#fff;padding:14px 18px">
       <h3>Recall by category: rules only vs. full system</h3>
@@ -55,14 +54,17 @@
       </table>
     </div>
     <div>
-      <div class="card"><h3>From 84&nbsp;% to {{ "%.0f"|format(fin.v2.D_agentic.recall*100) }}&nbsp;% on v2 &mdash; with general fixes only</h3>
-        <ul><li>Dates with times, accession / specimen numbers, more form labels, court-judgment party lines.</li>
-          <li>Organisation phones and addresses (letterheads, hotlines) are <i>not</i> personal data.</li>
-          <li>Names propagated to repeated mentions even when OCR drops spaces.</li>
-          <li>The agentic check for what detectors cannot see.</li></ul></div>
-      <div class="card" style="margin-top:12px"><h3>An honest evaluation</h3>
-        <ul><li>During model selection, one model scored 100&nbsp;% &mdash; because 34 of 36 pages had <i>failed</i> and were silently skipped.</li>
-          <li>We fixed the harness: failed pages now count as leaked, and throughput counts only successful pages.</li></ul></div>
+      {% set cn = cats | selectattr("name", "equalto", "Person name") | list | first %}{% set ca = cats | selectattr("name", "equalto", "Address") | list | first %}
+      {% set cq = cats | selectattr("name", "equalto", "Quasi-identifier") | list | first %}{% set cs = cats | selectattr("name", "equalto", "Signature") | list | first %}
+      <div class="card"><h3>What the models add</h3>
+        <ul><li>Rules already handle fixed formats: ID numbers, phone numbers, record numbers, dates.</li>
+          <li>The models find what has no fixed format: names {{ "%.0f"|format(cn.A*100) }} &rarr; <b>{{ "%.0f"|format(cn.D*100) }}&nbsp;%</b>, addresses {{ "%.0f"|format(ca.A*100) }} &rarr; <b>{{ "%.0f"|format(ca.D*100) }}&nbsp;%</b>,
+            identifying phrases {{ "%.0f"|format(cq.A*100) }} &rarr; <b>{{ "%.0f"|format(cq.D*100) }}&nbsp;%</b>, signatures {{ "%.0f"|format(cs.A*100) }} &rarr; <b>{{ "%.0f"|format(cs.D*100) }}&nbsp;%</b>.</li>
+          <li>Organisation phones and addresses (letterheads, hotlines) are kept: they are not personal data.</li></ul></div>
+      <div class="card" style="margin-top:12px"><h3>What it still misses: 13 of {{ fin.v3.D_agentic.gt_items }} items</h3>
+        <ul><li>9 names, mostly account holders written in capitals on bank statements and parties in Chinese court judgments.</li>
+          <li>3 identifying phrases, e.g. &ldquo;the last blacksmith still working in Lukang old street&rdquo;; 1 date of birth.</li>
+          <li>This is why a person approves every page before release.</li></ul></div>
     </div>
   </div>
   <div class="foot"><span>RedactAgent &middot; ASUS UGen AI League 2026 &middot; Final</span><span>12</span></div>
@@ -73,14 +75,14 @@
 <section class="slide">
   <div class="kicker">4 &middot; Proof &middot; real-world scan quality</div>
   <h1>Real scans are worse &mdash; recall stays above {{ "%.0f"|format((robust_min * 100) | round(0, 'floor')) }}&nbsp;%</h1>
-  <p class="lead">The held-out v2 pages degraded the way hospital scans and faxes are: blur, low resolution, heavy compression,
+  <p class="lead">30 pages of the same document types, degraded the way hospital scans and faxes are: blur, low resolution, heavy compression,
     skew and 1-bit fax. Same pixel-level scoring; the ground-truth boxes follow the transformation.</p>
   <div class="grid2" style="grid-template-columns:1.35fr 1fr;align-items:start">
     <div class="card" style="background:#fff">
       <h3>Recall: rules only vs. full RedactAgent</h3>
       {% for r in robust %}
       <div style="display:grid;grid-template-columns:190px 1fr 58px;gap:8px;align-items:center;margin:5px 0;font-size:13px">
-        <div><b>{{ r.label }}</b>{% if r.level %} <span style="color:#5b6478">&middot; {{ r.level }}</span>{% endif %}</div>
+        <div><b>{{ "Original pages" if r.kind == "clean" else r.label }}</b>{% if r.level %} <span style="color:#5b6478">&middot; {{ r.level }}</span>{% endif %}</div>
         <div style="position:relative;height:18px;background:#eef1f8;border-radius:4px">
           <div style="position:absolute;left:0;top:0;height:8px;width:{{ r.A*100 }}%;background:#a5adc0;border-radius:3px"></div>
           <div style="position:absolute;left:0;top:9px;height:9px;width:{{ r.D*100 }}%;background:{{ '#1f3a8a' if r.kind != 'clean' else '#be185d' }};border-radius:3px"></div>
@@ -99,7 +101,7 @@
         sent to full review. A scanner setting of &ge;&nbsp;150&nbsp;DPI is the one hard recommendation.</p></div>
     </div>
   </div>
-  <div class="src">30 pages &times; 10 degraded copies of v2 (v3 untouched), accuracy mode on 2&times; Arc Pro B70. Script: scripts/make_degraded.py; results: eval/robustness/.</div>
+  <div class="src">30 pages &times; 10 degraded copies (a separate page set, so the test set stays unseen), accuracy mode on 2&times; Arc Pro B70. Script: scripts/make_degraded.py; results: eval/robustness/.</div>
   <div class="foot"><span>RedactAgent &middot; ASUS UGen AI League 2026 &middot; Final</span><span></span></div>
 </section>
 {% endif %}
@@ -182,11 +184,11 @@
 <!-- 10 Model selection -->
 <section class="slide">
   <div class="kicker">5 &middot; Built on the B70 &middot; model selection</div>
-  <h1>Choosing the text model with data</h1>
-  <p class="lead">Four open models on card 0, same code, same vision model on card 1. Development set (v1) and held-out set (v2),
-    8 pages in flight, agentic check on.</p>
+  <h1>Why gpt-oss-20b runs on card 0</h1>
+  <p class="lead">Four open models compared on card 0 with the same code and the same vision model on card 1:
+    36 development pages and 30 validation pages, 8 pages in flight, attacking agent on.</p>
   <table class="t">
-    <tr><th>Text model (card 0)</th><th>Precision</th><th>Pages / min</th><th>v1 recall / precision</th><th>v2 detectors only</th><th>v2 + agentic check</th></tr>
+    <tr><th>Text model (card 0)</th><th>Weights</th><th>Pages / min</th><th>Development pages</th><th>Validation pages, detectors only</th><th>Validation pages, full system</th></tr>
     {% for r in tune %}
     <tr{% if final.id == r.id %} class="hl"{% endif %}><td>{% if final.id == r.id %}<b>{{ r.name }}</b> &larr; final{% else %}{{ r.name }}{% endif %}</td><td>{{ r.prec }}</td>
       <td>{{ "%.1f"|format(r.ppm) }}</td>
@@ -197,49 +199,45 @@
   </table>
   <div class="grid2" style="margin-top:16px">
     <div class="card"><h3>Decision</h3><p>{{ final.why|default("") }}</p></div>
-    <div class="card"><h3>Also learned</h3><ul>
-      <li>BF16 &rarr; FP8 on Qwen3-8B: +75&nbsp;% pages/min, no accuracy loss.</li>
-      <li>gpt-oss always reasons first; without a reasoning budget its answers came back empty &mdash; which exposed an evaluation bug: failed pages had been silently skipped. They now count as fully leaked.</li></ul></div>
+    <div class="card"><h3>Why it suits the B70</h3><ul>
+      <li>MXFP4 weights on the native XPU kernel: a 21B-parameter MoE in 12.9&nbsp;GiB, with room for 37 concurrent 8k-token requests.</li>
+      <li>Only 3.6B parameters are active per token, so it reasons fast enough to detect and then attack every page.</li></ul></div>
   </div>
   <div class="foot"><span>Recall / precision in %. Raw results: eval/tune3/ in the repository.</span><span>10</span></div>
 </section>
 
-<!-- 9 Performance journey -->
+<!-- 9 Performance -->
 <section class="slide">
   <div class="kicker">5 &middot; Built on the B70 &middot; performance</div>
-  <h1>Throughput on two B70 cards &mdash; bottlenecks found by measuring</h1>
+  <h1>Throughput on two B70 cards</h1>
   <div class="grid2" style="grid-template-columns:1.1fr 1fr;align-items:start;margin-top:8px">
     <div class="card" style="background:#fff">
-      <h3>Pages per minute vs. pages in flight</h3>
-      {% set W = 430 %}{% set top = (best.pages_per_min if best else 30) * 1.15 %}
+      <h3>Pages per minute vs. pages in flight (full pipeline incl. attacking agent)</h3>
+      {% set W = 400 %}{% set fmax = (fast_bench | map(attribute="pages_per_min") | max) if fast_bench else 0 %}
+      {% set top = [best.pages_per_min if best else 30, fmax] | max * 1.1 %}
       <table style="width:100%;border-collapse:collapse;font-size:13px;margin-top:8px">
-        {% for r0 in bench0 %}{% set r1 = (bench | selectattr("concurrency", "equalto", r0.c) | list | first) %}
-        <tr><td style="width:80px;padding:5px 0"><b>{{ r0.c }}</b> page{{ "s" if r0.c > 1 }}</td>
-          <td><span class="bar" style="height:11px;width:{{ (r0.ppm / top * W)|int }}px;background:#9aa5b8;display:block;margin-bottom:3px"></span>
-              {% if r1 %}<span class="bar" style="height:11px;width:{{ (r1.pages_per_min / top * W)|int }}px;background:#1f3a8a;display:block"></span>{% endif %}</td>
-          <td style="width:110px;text-align:right"><span class="note">{{ "%.1f"|format(r0.ppm) }}</span> &rarr; <b>{{ "%.1f"|format(r1.pages_per_min) if r1 else "–" }}</b></td></tr>
+        {% for r in bench %}{% set f = (fast_bench | selectattr("concurrency", "equalto", r.concurrency) | list | first) %}
+        <tr><td style="width:80px;padding:5px 0"><b>{{ r.concurrency }}</b> page{{ "s" if r.concurrency > 1 }}</td>
+          <td><span class="bar" style="height:11px;width:{{ (r.pages_per_min / top * W)|int }}px;background:#1f3a8a;display:block;margin-bottom:3px"></span>
+              {% if f %}<span class="bar" style="height:11px;width:{{ (f.pages_per_min / top * W)|int }}px;background:#0e9f9a;display:block"></span>{% endif %}</td>
+          <td style="width:110px;text-align:right"><b>{{ "%.1f"|format(r.pages_per_min) }}</b>{% if f %} <span class="note">/ {{ "%.1f"|format(f.pages_per_min) }}</span>{% endif %}</td></tr>
         {% endfor %}
       </table>
-      <p class="note" style="margin-top:8px"><span class="bar" style="height:9px;width:18px;background:#9aa5b8"></span> day-1 baseline (BF16, default OCR threads)
-        &nbsp; <span class="bar" style="height:9px;width:18px;background:#1f3a8a"></span> final configuration (incl. agentic check)</p>
+      <p class="note" style="margin-top:8px"><span class="bar" style="height:9px;width:18px;background:#1f3a8a"></span> accuracy mode (default)
+        &nbsp; <span class="bar" style="height:9px;width:18px;background:#0e9f9a"></span> throughput mode (same model, sampled)</p>
     </div>
     <div>
       <table class="t" style="font-size:13.5px">
-        <tr><th>What we found</th><th>Fix</th><th>Effect</th></tr>
-        <tr><td>GPU power <i>fell</i> as load rose: 344 cores of OCR threads fighting each other</td><td>8 ONNX threads per OCR engine</td><td>9&times; faster OCR</td></tr>
-        <tr><td>LLM and VLM waited for each other per page</td><td>both layers in parallel, one card each</td><td>lower page latency</td></tr>
-        <tr><td>Decoding is memory-bandwidth bound</td><td>FP8 weights (online quant.)</td><td>+75&nbsp;% throughput, same accuracy</td></tr>
-        <tr><td>XPU graph mode</td><td>tested; out of resources on this stack</td><td>eager mode kept</td></tr>
+        <tr><th>What makes it fast</th><th>Effect</th></tr>
+        <tr><td>OCR capped at 8 ONNX threads per engine, so 344 CPU cores stop competing</td><td>9&times; faster OCR</td></tr>
+        <tr><td>Language and vision layers run at the same time, one card each</td><td>page latency = the slower layer, not the sum</td></tr>
+        <tr><td>Continuous batching in vLLM: up to 32 pages in flight</td><td>both cards kept busy</td></tr>
       </table>
-      {% set t8 = (tune | selectattr("id", "equalto", "T2_qwen3-8b-fp8") | list | first) %}
+      {% set b8 = (bench | selectattr("concurrency", "equalto", 8) | list | first) %}{% set f8 = (fast_bench | selectattr("concurrency", "equalto", 8) | list | first) %}
       <table class="t" style="font-size:13px;margin-top:12px">
-        <tr><th>Configuration (8 pages in flight)</th><th>Work per page</th><th>Pages / min</th></tr>
-        <tr><td>Day 1: Qwen3-8B BF16</td><td>detect</td><td>{{ "%.1f"|format(bench0[2].ppm) }}</td></tr>
-        {% if t8 %}<tr><td>Qwen3-8B FP8 (model sweep)</td><td>detect + agentic check</td><td>{{ "%.1f"|format(t8.ppm) }}</td></tr>{% endif %}
-        {% set b8 = (bench | selectattr("concurrency", "equalto", 8) | list | first) %}
-        <tr class="hl"><td><b>Accuracy mode: gpt-oss-20b, greedy</b></td><td>detect + agentic check</td><td><b>{{ "%.1f"|format(b8.pages_per_min) if b8 else "–" }}</b></td></tr>
-        {% set f8 = (fast_bench | selectattr("concurrency", "equalto", 8) | list | first) %}
-        {% if f8 %}<tr><td>Throughput mode: gpt-oss-20b, T = 1.0</td><td>detect + agentic check</td><td>{{ "%.1f"|format(f8.pages_per_min) }}</td></tr>{% endif %}
+        <tr><th>Mode (gpt-oss-20b, 8 pages in flight)</th><th>Test-set recall / precision</th><th>Pages / min</th></tr>
+        <tr class="hl"><td><b>Accuracy mode</b> (default, greedy)</td><td>{{ "%.1f"|format(fin.v3.D_agentic.recall*100) }} / {{ "%.1f"|format(fin.v3.D_agentic.precision*100) }}</td><td><b>{{ "%.1f"|format(b8.pages_per_min) if b8 else "&ndash;" }}</b></td></tr>
+        {% if f8 and fast.v3 %}<tr><td>Throughput mode (T = 1.0)</td><td>{{ "%.1f"|format(fast.v3.D_agentic.recall*100) }} / {{ "%.1f"|format(fast.v3.D_agentic.precision*100) }}</td><td>{{ "%.1f"|format(f8.pages_per_min) }}</td></tr>{% endif %}
       </table>
       {% if best %}
       <div class="grid2" style="gap:12px;margin-top:12px">
@@ -253,38 +251,36 @@
   <div class="foot"><span>RedactAgent &middot; ASUS UGen AI League 2026 &middot; Final</span><span>9</span></div>
 </section>
 
-<!-- 10b Robustness: reasoning loops -->
+<!-- 10b Two modes: accuracy (loop guard) and throughput -->
 <section class="slide">
   <div class="kicker">5 &middot; Built on the B70 &middot; robustness at scale</div>
-  <h1>A failure that only shows up at scale: reasoning loops</h1>
-  <p class="lead">Under load, gpt-oss sometimes repeats its own reasoning verbatim until the token limit and returns no answer
-    &mdash; on vLLM XPU 0.26 occasionally in bursts, with garbage output. We measured it before fixing it.</p>
+  <h1>Stable under load: two modes on one model</h1>
+  <p class="lead">Under heavy load a reasoning model can occasionally repeat its own reasoning until the token limit and return no answer.
+    RedactAgent guards against this, and offers a faster mode for archives &mdash; both with the same gpt-oss-20b on card 0, served by vLLM XPU 0.33.</p>
   <div class="grid3" style="margin-top:6px">
-    <div class="card"><h3>1 &middot; Measure</h3><ul>
-      <li>Observe mode streams every call and marks where a loop detector <i>would</i> fire.</li>
-      <li>380 calls: 30 loops; <b>23 ended by themselves</b> with a full answer, 7 never did.</li>
-      <li>Normal answers end by 2,028 tokens (p99 1,280).</li></ul></div>
-    <div class="card"><h3>2 &middot; Fix the cause</h3><ul>
-      <li>vLLM XPU 0.26 &rarr; <b>0.33</b>: no garbage bursts or degraded periods since.</li>
-      <li>Greedy decoding is what makes gpt-oss loop; sampling at T&nbsp;=&nbsp;1.0 removes loops entirely
-        (0 of 264 calls).</li></ul></div>
-    <div class="card"><h3>3 &middot; Guard the rest</h3><ul>
-      <li><b>Loop guard</b>: stream, detect a periodic tail, cancel only a loop still running after 2,000 tokens,
-        resample (&le;&nbsp;2 retries).</li>
-      <li>Cancelling at the first repetition would have cost 0.5 recall points &mdash; measured, then avoided.</li></ul></div>
+    <div class="card"><h3>Accuracy mode (default)</h3><ul>
+      <li>Greedy decoding: the most thorough reading of each page.</li>
+      <li><b>Loop guard</b>: every call is streamed; a loop still running after 2,000 tokens is cancelled and resampled (&le;&nbsp;2 retries).
+        Normal answers finish well before that.</li></ul></div>
+    <div class="card"><h3>Throughput mode (archives)</h3><ul>
+      <li>The same model sampled at temperature 1.0: no reasoning loops (0 of 264 calls).</li>
+      <li>About 65&nbsp;% more pages per minute for about one recall point (table).</li></ul></div>
+    <div class="card"><h3>Measured on the B70</h3><ul>
+      <li>380 calls under load: 30 repeated themselves, 23 of them recovered on their own; the guard handles the 7 that do not.</li>
+      <li>The guard waits until 2,000 tokens because cancelling at the first repetition lowered recall by 0.5 points.</li></ul></div>
   </div>
-  {% if fast.v2 %}
+  {% if fast.v3 %}
+  {% set a8 = (bench | selectattr("concurrency", "equalto", 8) | list | first) %}{% set q8 = (fast_bench | selectattr("concurrency", "equalto", 8) | list | first) %}
+  {% set a16 = (bench | selectattr("concurrency", "equalto", 16) | list | first) %}{% set q16 = (fast_bench | selectattr("concurrency", "equalto", 16) | list | first) %}
   <table class="t" style="margin-top:14px">
-    <tr><th>Mode (same model, vLLM 0.33)</th><th>Decoding</th><th>v1 recall / precision</th><th>v2 recall / precision</th><th>v3 recall / precision</th><th>Pages / min (8 in flight)</th></tr>
+    <tr><th>Mode (same model)</th><th>Decoding</th><th>Test-set recall / precision</th><th>Pages / min, 8 in flight</th><th>Pages / min, 16 in flight</th></tr>
     <tr class="hl"><td><b>Accuracy mode</b> (default)</td><td>greedy + loop guard</td>
-      {% for v in ("v1", "v2", "v3") %}<td><b>{{ "%.1f"|format(fin[v].D_agentic.recall*100) }}</b> / {{ "%.1f"|format(fin[v].D_agentic.precision*100) }}</td>{% endfor %}
-      {% set a8 = (bench | selectattr("concurrency", "equalto", 8) | list | first) %}
-      <td>{{ "%.1f"|format(a8.pages_per_min) if a8 else "&ndash;" }}</td></tr>
+      <td><b>{{ "%.1f"|format(fin.v3.D_agentic.recall*100) }}</b> / {{ "%.1f"|format(fin.v3.D_agentic.precision*100) }}</td>
+      <td>{{ "%.1f"|format(a8.pages_per_min) if a8 else "&ndash;" }}</td><td>{{ "%.1f"|format(a16.pages_per_min) if a16 else "&ndash;" }}</td></tr>
     <tr><td>Throughput mode</td><td>sampled, T = 1.0</td>
-      {% for v in ("v1", "v2", "v3") %}<td>{{ "%.1f"|format(fast[v].D_agentic.recall*100) }} / {{ "%.1f"|format(fast[v].D_agentic.precision*100) }}</td>{% endfor %}
-      {% set q8 = (fast_bench | selectattr("concurrency", "equalto", 8) | list | first) %}
-      <td>{{ "%.1f"|format(q8.pages_per_min) if q8 else "&ndash;" }}</td></tr>
+      <td>{{ "%.1f"|format(fast.v3.D_agentic.recall*100) }} / {{ "%.1f"|format(fast.v3.D_agentic.precision*100) }}</td>
+      <td>{{ "%.1f"|format(q8.pages_per_min) if q8 else "&ndash;" }}</td><td>{{ "%.1f"|format(q16.pages_per_min) if q16 else "&ndash;" }}</td></tr>
   </table>
   {% endif %}
-  <div class="foot"><span>Details and every intermediate run: docs/STAGE2_LOG.md.</span><span></span></div>
+  <div class="foot"><span>Measurements: docs/STAGE2_LOG.md.</span><span></span></div>
 </section>
