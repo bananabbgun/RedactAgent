@@ -165,7 +165,7 @@ Every measurement and what it changed: [`docs/STAGE2_LOG.md`](docs/STAGE2_LOG.md
   documented, dropped.
 - **Two modes, one model**: accuracy mode decodes greedily; throughput mode samples gpt-oss at temperature 1.0
   (`RA_TEMPERATURE=1.0`) – no reasoning loops and ~65 % more pages per minute (34.7 vs 21.0 at 8 pages in flight),
-  ~1 recall point lower on v2.
+  about 1 recall point lower (v3: 96.0 vs 96.7).
 - **Held-out documents exposed a generalisation gap** (84 % recall on new document types); general fixes plus the
   agentic re-identification check closed most of it, confirmed on the v3 corpus that was never used for development.
 - An evaluation bug (failed pages silently skipped) was found and fixed during model selection.
